@@ -13,15 +13,16 @@
 ```mermaid
 flowchart LR
     A["原始 EEG"] --> B["窗口 / 标签"]
-    B --> C["离散小波变换（discrete wavelet transform，DWT） / 快速傅里叶变换（fast Fourier transform，FFT）"]
-    C --> D{"分类任务"}
-    D --> E["伪迹分类器"]
+    B --> C["Artifact：DWT + FFT\n存在窗口/通道错配风险"]
+    B --> D["Seizure 当前训练：仅 DWT"]
+    B -.-> H["Seizure FFT：每记录生成，但不聚合、不被训练消费"]
+    C --> E["伪迹分类器"]
     D --> F["癫痫分类器"]
     E --> G["指标"]
     F --> G
 ```
 
-同一张 EEG 记录可被切成固定时长窗口；窗口先获得标签，再被转成特征。伪迹检测与癫痫检测都使用这种“信号 → 窗口 → 特征 → 分类 → 指标”的概念链路，但它们的数据集、通道选择、标签和训练脚本不同。
+同一张 EEG 记录可被切成固定时长窗口；窗口先获得标签，再被转成特征。伪迹检测与癫痫检测都使用这种“信号 → 窗口 → 特征 → 分类 → 指标”的概念链路，但它们的数据集、通道选择、标签和训练脚本不同。这里的 DWT 是离散小波变换（discrete wavelet transform），FFT 是快速傅里叶变换（fast Fourier transform）。Artifact 会拼接 DWT 与 FFT，不过当前列布局和窗口顺序存在静态已证实的错配风险；Seizure 的 FFT 只生成每记录文件，当前训练脚本实际只消费 DWT。
 
 ## 推荐学习路线
 
