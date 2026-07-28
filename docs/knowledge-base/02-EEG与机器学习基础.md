@@ -34,7 +34,7 @@
 
 **解释**：离散小波变换（discrete wavelet transform，DWT）把局部时间变化拆到多个尺度；多尺度能量可直观理解为“这个窗口在不同快慢变化尺度上有多强”。
 
-**代码事实**：两个特征实现中的 [`dwt_calc`](../../Artifact_Detection/data_making/utils/feature_extraction.py)（基线约第 53 行）和 [`dwt_calc`](../../Seizure_Detection/utils/feature_processing.py)（基线约第 20 行）均采用 Haar 小波、`level=4`，并对 `cD1` 至 `cD4` 的系数平方求和。
+**代码事实**：两个特征实现中的 [`dwt_calc`](../../Artifact_Detection/data_making/utils/feature_extraction.py) 和 [`dwt_calc`](../../Seizure_Detection/utils/feature_processing.py) 均采用 Haar 小波、`level=4`，并对 `cD1` 至 `cD4` 的系数平方求和。
 
 **待验证**：这些能量特征不是完整的临床频带解释，也不是对信号的唯一描述；其任务适用性需用数据验证。
 
@@ -42,7 +42,7 @@
 
 **解释**：快速傅里叶变换（fast Fourier transform，FFT）把一个窗口从时间序列表示转换到频率成分表示。
 
-**代码事实**：[`fft_power_calc`](../../Artifact_Detection/data_making/utils/feature_extraction.py)（基线约第 20 行）与 [`fft_power_calc`](../../Seizure_Detection/utils/feature_processing.py)（基线约第 98 行）计算每个通道窗口的 FFT 功率 `|X|²`，并汇总高于 80 Hz 到正频率 Nyquist 端之间的功率后开平方。
+**代码事实**：[`fft_power_calc`](../../Artifact_Detection/data_making/utils/feature_extraction.py) 与 [`fft_power_calc`](../../Seizure_Detection/utils/feature_processing.py) 计算每个通道窗口的 FFT 功率 `|X|²`，并汇总高于 80 Hz 到正频率 Nyquist 端之间的功率后开平方。
 
 **待验证**：这个“高频高于 80 Hz”是仓库实现的特征定义；是否适合某数据集和采样率，仍需结合数据验证。
 
@@ -68,7 +68,7 @@
 - **Extreme Gradient Boosting（XGBoost，极端梯度提升）**：工程化的梯度提升实现。
 - **Tree-based Pipeline Optimization Tool（TPOT，基于树的管线优化工具）**：自动化机器学习工具。
 
-**代码事实**：发作目录的 [`train_xgboost.py`](../../Seizure_Detection/train_xgboost.py) 使用 `XGBClassifier`（基线约第 62 行）训练二元分类器；伪迹目录的 [`TPOT_search.py`](../../Artifact_Detection/TPOT_search.py) 使用 `TPOTClassifier`（基线约第 67 行）搜索候选管线，并将管线导出为 Python 文件。
+**代码事实**：发作目录的 [`train_xgboost.py`](../../Seizure_Detection/train_xgboost.py) 使用 `XGBClassifier` 训练二元分类器；伪迹目录的 [`TPOT_search.py`](../../Artifact_Detection/TPOT_search.py) 使用 `TPOTClassifier` 搜索候选管线，并将管线导出为 Python 文件。
 
 **风险**：模型名称不等于结果可信；数据切分、标签、类别比例和后处理同样会影响指标。
 
@@ -82,7 +82,7 @@
 
 **解释**：二元分类中，正类通常指当前任务定义的“事件存在”。混淆矩阵统计预测与真值的四种组合。
 
-**代码事实**：[`metric_calc`](../../Seizure_Detection/utils/metrics_EEG.py)（基线约第 21 行）返回五个指标：准确率、灵敏度、特异度、精确率和 F1 分数。
+**代码事实**：[`metric_calc`](../../Seizure_Detection/utils/metrics_EEG.py) 返回五个指标：准确率、灵敏度、特异度、精确率和 F1 分数。
 
 | 真值 \ 预测 | 预测为正 | 预测为负 |
 | --- | ---: | ---: |
@@ -91,7 +91,7 @@
 
 - **标准比值公式**：准确率（accuracy）为 `(TP + TN) / (TP + TN + FP + FN)`；灵敏度（sensitivity / recall）为 `TP / (TP + FN)`；特异度（specificity）为 `TN / (TN + FP)`；精确率（precision）为 `TP / (TP + FP)`；F1 分数（F1-score）是精确率与灵敏度的调和平均。这些标准写法的范围均为 0–1。
 
-**代码事实**：仓库 [`metric_calc`](../../Seizure_Detection/utils/metrics_EEG.py)（基线约第 47–51 行）将准确率、灵敏度、特异度和精确率乘以 100，F1 也基于这些百分数计算；该函数返回的五项数值单位是百分比，范围为 0–100，而不是 0–1 比值。
+**代码事实**：仓库 [`metric_calc`](../../Seizure_Detection/utils/metrics_EEG.py) 将准确率、灵敏度、特异度和精确率乘以 100，F1 也基于这些百分数计算；该函数返回的五项数值单位是百分比，范围为 0–100，而不是 0–1 比值。
 
 **风险**：类别很不平衡时，只看准确率可能掩盖漏检或误报；应结合任务目标查看五个指标与混淆矩阵。
 
