@@ -1,6 +1,6 @@
 # Artifact-Seizure 代码知识库
 
-这套中文知识库面向准备阅读本仓库的新人。你需要能读懂基本 Python；不要求已有 EEG、数字信号处理或机器学习背景。它解释当前仓库的实验脚本、输入输出与风险，但不替代 Python 教程。
+这套中文知识库面向准备阅读本仓库的新人。你需要能读懂基本 Python；不要求已有脑电图（electroencephalography，EEG）、数字信号处理或机器学习背景。它解释当前仓库的实验脚本、输入输出与风险，但不替代 Python 教程。
 
 ## 这套知识库适合谁
 
@@ -13,7 +13,7 @@
 ```mermaid
 flowchart LR
     A["原始 EEG"] --> B["窗口 / 标签"]
-    B --> C["DWT / FFT"]
+    B --> C["离散小波变换（discrete wavelet transform，DWT） / 快速傅里叶变换（fast Fourier transform，FFT）"]
     C --> D{"分类任务"}
     D --> E["伪迹分类器"]
     D --> F["癫痫分类器"]
