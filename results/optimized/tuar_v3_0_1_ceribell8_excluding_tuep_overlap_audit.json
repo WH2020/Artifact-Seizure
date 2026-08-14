@@ -1,0 +1,47 @@
+{
+  "all_features_finite": true,
+  "excluded_overlap_patients": [
+    "aaaaagxr",
+    "aaaaajqo",
+    "aaaaakfq",
+    "aaaaalzg",
+    "aaaaamhb",
+    "aaaaamoa",
+    "aaaaapre"
+  ],
+  "excluded_patient_count": 7,
+  "excluded_patients_present": [
+    "aaaaagxr",
+    "aaaaajqo",
+    "aaaaakfq",
+    "aaaaalzg",
+    "aaaaamhb",
+    "aaaaamoa",
+    "aaaaapre"
+  ],
+  "excluded_positive_windows": 9470,
+  "excluded_record_count": 18,
+  "excluded_window_count": 31396,
+  "feature_dim": 80,
+  "feature_schema_id": "ceribell8_robust80_v1",
+  "format_version": 1,
+  "input": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuar_v3_0_1_ceribell8_windows.npz",
+  "input_counts": {
+    "patients": 213,
+    "positive_windows": 124379,
+    "records": 310,
+    "windows": 350157
+  },
+  "input_sha256": "c90c33140c61d88406ad8438ecdbaa28aef6e260679bc82804c559ab1cac46bd",
+  "output": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuar_v3_0_1_ceribell8_excluding_tuep_overlap_windows.npz",
+  "output_counts": {
+    "patients": 206,
+    "positive_windows": 114909,
+    "records": 292,
+    "windows": 318761
+  },
+  "output_sha256": "a0cb1d8c962c05babdb6067149a0b7ba6a9e45abd7d84292dcde0735d7832d50",
+  "remaining_overlap_tokens": [],
+  "row_alignment_verified": true,
+  "window_seconds": 1.0
+}

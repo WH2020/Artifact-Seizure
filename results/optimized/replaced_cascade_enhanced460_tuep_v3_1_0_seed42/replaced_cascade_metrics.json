@@ -1,0 +1,102 @@
+{
+  "dataset_counts": {
+    "tuep_test_windows": 292345,
+    "tuep_train_windows": 1472442,
+    "tuep_validation_windows": 491572,
+    "tuep_windows": 2256359
+  },
+  "experiment": "80-D candidate + independently trained 460-D confirmation + filtered TUAR artifact gate",
+  "selected_alarm_config": {
+    "artifact_suppression": 0.75,
+    "merge_gap_seconds": 5.0,
+    "min_alarm_seconds": 1.0,
+    "refractory_seconds": 60.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.05,
+    "vote_window": 5,
+    "votes_required": 3
+  },
+  "selected_candidate_threshold": 0.02,
+  "selection_policy": "candidate threshold, alarm threshold, voting and artifact suppression selected on TUEP validation only; test evaluated once",
+  "test": {
+    "alarms": 707,
+    "artifact_positive_fraction": 0.3231729634507175,
+    "event": {
+      "alarm_duty_cycle": 0.049368249088389986,
+      "censored_alarms": 0,
+      "detected_events": 4,
+      "event_sensitivity": 0.15384615384615385,
+      "events": 26,
+      "false_alarms": 703,
+      "false_alarms_per_hour": 8.722505221509172,
+      "median_detection_latency_seconds": 2.0,
+      "missed_events": 22,
+      "nonseizure_hours": 80.59611111111111
+    },
+    "gate_suppression_fraction": 0.03148677076741521,
+    "window": {
+      "f1": 0.12893910406815148,
+      "false_negatives": 413,
+      "false_positives": 23718,
+      "precision": 0.07002823086574655,
+      "sensitivity": 0.81218735788995,
+      "specificity": 0.918254947509185,
+      "true_negatives": 266428,
+      "true_positives": 1786
+    }
+  },
+  "test_ungated": {
+    "alarms": 843,
+    "artifact_positive_fraction": 0.0,
+    "event": {
+      "alarm_duty_cycle": 0.07746100239189925,
+      "censored_alarms": 0,
+      "detected_events": 5,
+      "event_sensitivity": 0.19230769230769232,
+      "events": 26,
+      "false_alarms": 838,
+      "false_alarms_per_hour": 10.397524005156024,
+      "median_detection_latency_seconds": 2.0,
+      "missed_events": 21,
+      "nonseizure_hours": 80.59611111111111
+    },
+    "gate_suppression_fraction": 0.0,
+    "window": {
+      "f1": 0.0986777934323182,
+      "false_negatives": 378,
+      "false_positives": 32888,
+      "precision": 0.05246477858768619,
+      "sensitivity": 0.8281036834924966,
+      "specificity": 0.8866501692251487,
+      "true_negatives": 257258,
+      "true_positives": 1821
+    }
+  },
+  "validation": {
+    "alarms": 311,
+    "artifact_positive_fraction": 0.3006477179334869,
+    "event": {
+      "alarm_duty_cycle": 0.008377884189639057,
+      "censored_alarms": 0,
+      "detected_events": 35,
+      "event_sensitivity": 0.3645833333333333,
+      "events": 96,
+      "false_alarms": 276,
+      "false_alarms_per_hour": 2.036766755768379,
+      "median_detection_latency_seconds": 11.0,
+      "missed_events": 61,
+      "nonseizure_hours": 135.5088888888889
+    },
+    "gate_suppression_fraction": 0.009569300122871115,
+    "window": {
+      "f1": 0.21111637454602872,
+      "false_negatives": 2403,
+      "false_positives": 7589,
+      "precision": 0.14978713869594443,
+      "sensitivity": 0.3574866310160428,
+      "specificity": 0.984443414946129,
+      "true_negatives": 480243,
+      "true_positives": 1337
+    }
+  }
+}

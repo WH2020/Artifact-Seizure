@@ -1,0 +1,521 @@
+{
+  "candidate_config": {
+    "artifact_suppression": 0.1,
+    "merge_gap_seconds": 0.0,
+    "min_alarm_seconds": 1.0,
+    "refractory_seconds": 0.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.03,
+    "vote_window": 1,
+    "votes_required": 1
+  },
+  "candidate_counts": {
+    "dev": {
+      "candidates": 82725,
+      "censored_candidates": 4084,
+      "false_alarm_candidates": 78168,
+      "matched_event_candidates": 473
+    },
+    "eval": {
+      "candidates": 27263,
+      "censored_candidates": 2633,
+      "false_alarm_candidates": 24292,
+      "matched_event_candidates": 338
+    },
+    "train": {
+      "candidates": 173225,
+      "censored_candidates": 11680,
+      "false_alarm_candidates": 159902,
+      "matched_event_candidates": 1643
+    }
+  },
+  "candidate_selection": {
+    "grid": [
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.002,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.7751469588934432,
+          "censored_alarms": 746,
+          "detected_events": 237,
+          "event_sensitivity": 0.4817073170731707,
+          "events": 492,
+          "false_alarms": 129691,
+          "false_alarms_per_hour": 302.9383449576998,
+          "median_detection_latency_seconds": -24.02870000000007,
+          "missed_events": 255,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.005,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.5234368182291927,
+          "censored_alarms": 1430,
+          "detected_events": 341,
+          "event_sensitivity": 0.693089430894309,
+          "events": 492,
+          "false_alarms": 171108,
+          "false_alarms_per_hour": 399.68212388694747,
+          "median_detection_latency_seconds": -24.020700000000033,
+          "missed_events": 151,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.01,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.3401491009518458,
+          "censored_alarms": 2402,
+          "detected_events": 430,
+          "event_sensitivity": 0.8739837398373984,
+          "events": 492,
+          "false_alarms": 143494,
+          "false_alarms_per_hour": 335.18004234187555,
+          "median_detection_latency_seconds": -23.01075000000003,
+          "missed_events": 62,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.02,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.2022429144273408,
+          "censored_alarms": 3629,
+          "detected_events": 465,
+          "event_sensitivity": 0.9451219512195121,
+          "events": 492,
+          "false_alarms": 104137,
+          "false_alarms_per_hour": 243.2481084181631,
+          "median_detection_latency_seconds": -22.456099999999992,
+          "missed_events": 27,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.03,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.13899959972671214,
+          "censored_alarms": 4084,
+          "detected_events": 473,
+          "event_sensitivity": 0.9613821138211383,
+          "events": 492,
+          "false_alarms": 78168,
+          "false_alarms_per_hour": 182.5884953362491,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 19,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.04,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10094588952851352,
+          "censored_alarms": 4201,
+          "detected_events": 467,
+          "event_sensitivity": 0.9491869918699187,
+          "events": 492,
+          "false_alarms": 60688,
+          "false_alarms_per_hour": 141.75788820190212,
+          "median_detection_latency_seconds": -19.982799999999997,
+          "missed_events": 25,
+          "nonseizure_hours": 428.11021502777777
+        }
+      },
+      {
+        "config": {
+          "artifact_suppression": 0.1,
+          "merge_gap_seconds": 0.0,
+          "min_alarm_seconds": 1.0,
+          "refractory_seconds": 0.0,
+          "seizure_override_threshold": 0.9,
+          "seizure_threshold": 0.05,
+          "vote_window": 1,
+          "votes_required": 1
+        },
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.07680739947637553,
+          "censored_alarms": 4015,
+          "detected_events": 457,
+          "event_sensitivity": 0.9288617886178862,
+          "events": 492,
+          "false_alarms": 48394,
+          "false_alarms_per_hour": 113.04098407663544,
+          "median_detection_latency_seconds": -18.224000000000046,
+          "missed_events": 35,
+          "nonseizure_hours": 428.11021502777777
+        }
+      }
+    ],
+    "maximum_dev_duty_cycle": 0.2,
+    "minimum_dev_sensitivity": 0.95,
+    "selected_dev_metrics": {
+      "alarm_duty_cycle": 0.13899959972671214,
+      "censored_alarms": 4084,
+      "detected_events": 473,
+      "event_sensitivity": 0.9613821138211383,
+      "events": 492,
+      "false_alarms": 78168,
+      "false_alarms_per_hour": 182.5884953362491,
+      "median_detection_latency_seconds": -21.083000000000027,
+      "missed_events": 19,
+      "nonseizure_hours": 428.11021502777777
+    }
+  },
+  "confirmation": {
+    "calibrator": {
+      "fitted": true,
+      "intercept": -4.70451788359496,
+      "slope": 0.6095762565221405
+    },
+    "grid": [
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.04291994689557273,
+          "censored_alarms": 489,
+          "detected_events": 468,
+          "event_sensitivity": 0.9512195121951219,
+          "events": 492,
+          "false_alarms": 18909,
+          "false_alarms_per_hour": 44.16853262605074,
+          "median_detection_latency_seconds": -5.000800000000027,
+          "missed_events": 24,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.0
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.04291994689557273,
+          "censored_alarms": 489,
+          "detected_events": 468,
+          "event_sensitivity": 0.9512195121951219,
+          "events": 492,
+          "false_alarms": 18909,
+          "false_alarms_per_hour": 44.16853262605074,
+          "median_detection_latency_seconds": -5.000800000000027,
+          "missed_events": 24,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.001
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.042787293036289004,
+          "censored_alarms": 489,
+          "detected_events": 468,
+          "event_sensitivity": 0.9512195121951219,
+          "events": 492,
+          "false_alarms": 18899,
+          "false_alarms_per_hour": 44.14517415515008,
+          "median_detection_latency_seconds": -4.9945,
+          "missed_events": 24,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.002
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.02992089606917897,
+          "censored_alarms": 399,
+          "detected_events": 434,
+          "event_sensitivity": 0.8821138211382114,
+          "events": 492,
+          "false_alarms": 14706,
+          "false_alarms_per_hour": 34.350967306504955,
+          "median_detection_latency_seconds": -2.015449999999948,
+          "missed_events": 58,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.005
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.008356997442796554,
+          "censored_alarms": 65,
+          "detected_events": 152,
+          "event_sensitivity": 0.3089430894308943,
+          "events": 492,
+          "false_alarms": 2542,
+          "false_alarms_per_hour": 5.937723302946797,
+          "median_detection_latency_seconds": 1.0086000000000013,
+          "missed_events": 340,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.01
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0052416753238518216,
+          "censored_alarms": 1,
+          "detected_events": 35,
+          "event_sensitivity": 0.07113821138211382,
+          "events": 492,
+          "false_alarms": 503,
+          "false_alarms_per_hour": 1.174931086303005,
+          "median_detection_latency_seconds": 0.9889,
+          "missed_events": 457,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.02
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00023607926392946892,
+          "censored_alarms": 0,
+          "detected_events": 6,
+          "event_sensitivity": 0.012195121951219513,
+          "events": 492,
+          "false_alarms": 54,
+          "false_alarms_per_hour": 0.1261357428635433,
+          "median_detection_latency_seconds": 1.0,
+          "missed_events": 486,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.05
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.5
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.7
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 492,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 492,
+          "nonseizure_hours": 428.11021502777777
+        },
+        "threshold": 0.9
+      }
+    ],
+    "maximum_dev_duty_cycle": 0.1,
+    "minimum_dev_sensitivity": 0.8,
+    "refractory_seconds": 30.0,
+    "selected_dev_metrics": {
+      "alarm_duty_cycle": 0.02992089606917897,
+      "censored_alarms": 399,
+      "detected_events": 434,
+      "event_sensitivity": 0.8821138211382114,
+      "events": 492,
+      "false_alarms": 14706,
+      "false_alarms_per_hour": 34.350967306504955,
+      "median_detection_latency_seconds": -2.015449999999948,
+      "missed_events": 58,
+      "nonseizure_hours": 428.11021502777777
+    },
+    "threshold": 0.005
+  },
+  "detector_type": "TUSZ causal candidate-level 460-D confirmation experiment",
+  "eval": {
+    "confirmed_duration_strata": {
+      "gt_10_le_30_seconds": {
+        "detected_events": 54,
+        "event_sensitivity": 0.627906976744186,
+        "events": 86,
+        "median_detection_latency_seconds": -4.474999999999994,
+        "missed_events": 32
+      },
+      "gt_30_le_60_seconds": {
+        "detected_events": 60,
+        "event_sensitivity": 0.821917808219178,
+        "events": 73,
+        "median_detection_latency_seconds": -4.999700000000011,
+        "missed_events": 13
+      },
+      "gt_60_seconds": {
+        "detected_events": 132,
+        "event_sensitivity": 0.8979591836734694,
+        "events": 147,
+        "median_detection_latency_seconds": 0.9719999999999871,
+        "missed_events": 15
+      },
+      "le_10_seconds": {
+        "detected_events": 32,
+        "event_sensitivity": 0.5925925925925926,
+        "events": 54,
+        "median_detection_latency_seconds": 0.7679499999999848,
+        "missed_events": 22
+      }
+    },
+    "confirmed_event": {
+      "alarm_duty_cycle": 0.02176934737468542,
+      "censored_alarms": 257,
+      "detected_events": 278,
+      "event_sensitivity": 0.7722222222222223,
+      "events": 360,
+      "false_alarms": 3776,
+      "false_alarms_per_hour": 30.971558409578954,
+      "median_detection_latency_seconds": -0.03269999999997708,
+      "missed_events": 82,
+      "nonseizure_hours": 121.91830808333333
+    },
+    "raw_candidate_event": {
+      "alarm_duty_cycle": 0.14987054773284667,
+      "censored_alarms": 2633,
+      "detected_events": 338,
+      "event_sensitivity": 0.9388888888888889,
+      "events": 360,
+      "false_alarms": 24292,
+      "false_alarms_per_hour": 199.24817184467477,
+      "median_detection_latency_seconds": -13.91715000000005,
+      "missed_events": 22,
+      "nonseizure_hours": 121.91830808333333
+    }
+  },
+  "feature_dim": 460,
+  "feature_schema_id": "candidate_causal_temporal_spatial460_v1",
+  "format_version": 1,
+  "frozen_at_utc": "2026-08-07T07:27:38.891471+00:00",
+  "random_state": 42,
+  "status": "post-baseline comparative benchmark; not untouched confirmation"
+}

@@ -1,0 +1,721 @@
+{
+  "base_output_config": {
+    "burden_window_seconds": 300.0,
+    "epoch_seconds": 10.0,
+    "minimum_evidence_seconds": 1.0,
+    "minimum_history_seconds": 60.0,
+    "notification_cooldown_seconds": 300.0,
+    "notification_persistence_epochs": 1,
+    "notification_threshold": 0.1,
+    "reset_threshold": 0.08
+  },
+  "burden_levels": [
+    0.1,
+    0.3,
+    0.9
+  ],
+  "candidate_confirmation_threshold": 0.005,
+  "data": {
+    "dev": {
+      "patients": 53,
+      "records": 2203,
+      "short_events": 32,
+      "target_events": 460
+    },
+    "eval": {
+      "patients": 43,
+      "records": 880,
+      "short_events": 54,
+      "target_events": 306
+    }
+  },
+  "dev_selection": {
+    "confirmation460": {
+      "grid": [
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 1.0,
+          "short_event_ignore": {
+            "censored_notifications": 170,
+            "detected_events": 347,
+            "event_sensitivity": 0.7543478260869565,
+            "events": 460,
+            "false_notifications": 12757,
+            "false_notifications_per_hour": 30.13197242357172,
+            "ignored_notifications": 17,
+            "median_detection_latency_seconds": 3.2424,
+            "missed_events": 113,
+            "notifications": 13291,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 170,
+            "detected_events": 347,
+            "event_sensitivity": 0.7543478260869565,
+            "events": 460,
+            "false_notifications": 12774,
+            "false_notifications_per_hour": 30.146442824176063,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 3.2424,
+            "missed_events": 113,
+            "notifications": 13291,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 2.0,
+          "short_event_ignore": {
+            "censored_notifications": 144,
+            "detected_events": 350,
+            "event_sensitivity": 0.7608695652173914,
+            "events": 460,
+            "false_notifications": 8105,
+            "false_notifications_per_hour": 19.14397087818835,
+            "ignored_notifications": 16,
+            "median_detection_latency_seconds": 7.134649999999965,
+            "missed_events": 110,
+            "notifications": 8615,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 144,
+            "detected_events": 350,
+            "event_sensitivity": 0.7608695652173914,
+            "events": 460,
+            "false_notifications": 8121,
+            "false_notifications_per_hour": 19.16543464655815,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 7.134649999999965,
+            "missed_events": 110,
+            "notifications": 8615,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 3.0,
+          "short_event_ignore": {
+            "censored_notifications": 135,
+            "detected_events": 333,
+            "event_sensitivity": 0.7239130434782609,
+            "events": 460,
+            "false_notifications": 5631,
+            "false_notifications_per_hour": 13.30039481987398,
+            "ignored_notifications": 14,
+            "median_detection_latency_seconds": 7.996399999999994,
+            "missed_events": 127,
+            "notifications": 6113,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 135,
+            "detected_events": 333,
+            "event_sensitivity": 0.7239130434782609,
+            "events": 460,
+            "false_notifications": 5645,
+            "false_notifications_per_hour": 13.322112865388593,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 7.996399999999994,
+            "missed_events": 127,
+            "notifications": 6113,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 5.0,
+          "short_event_ignore": {
+            "censored_notifications": 112,
+            "detected_events": 294,
+            "event_sensitivity": 0.6391304347826087,
+            "events": 460,
+            "false_notifications": 3188,
+            "false_notifications_per_hour": 7.530040611926522,
+            "ignored_notifications": 12,
+            "median_detection_latency_seconds": 9.674549999999982,
+            "missed_events": 166,
+            "notifications": 3606,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 112,
+            "detected_events": 294,
+            "event_sensitivity": 0.6391304347826087,
+            "events": 460,
+            "false_notifications": 3200,
+            "false_notifications_per_hour": 7.551950605711868,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 9.674549999999982,
+            "missed_events": 166,
+            "notifications": 3606,
+            "scored_non_target_hours": 423.731585
+          }
+        }
+      ],
+      "selected_minimum_evidence_seconds": 2.0,
+      "selected_strict_metrics": {
+        "censored_notifications": 144,
+        "detected_events": 350,
+        "event_sensitivity": 0.7608695652173914,
+        "events": 460,
+        "false_notifications": 8121,
+        "false_notifications_per_hour": 19.16543464655815,
+        "ignored_notifications": 0,
+        "median_detection_latency_seconds": 7.134649999999965,
+        "missed_events": 110,
+        "notifications": 8615,
+        "scored_non_target_hours": 423.731585
+      },
+      "sensitivity_constraint_met": false,
+      "sensitivity_floor": 0.9060869565217391,
+      "source_evidence_metrics": {
+        "censored_notifications": 2653,
+        "detected_events": 426,
+        "event_sensitivity": 0.9260869565217391,
+        "events": 460,
+        "false_notifications": 44901,
+        "false_notifications_per_hour": 105.71982605408124,
+        "ignored_notifications": 0,
+        "median_detection_latency_seconds": -14.000599999999991,
+        "missed_events": 34,
+        "notifications": 47980,
+        "scored_non_target_hours": 424.7169303611111
+      }
+    },
+    "gate80": {
+      "grid": [
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 1.0,
+          "short_event_ignore": {
+            "censored_notifications": 122,
+            "detected_events": 330,
+            "event_sensitivity": 0.717391304347826,
+            "events": 460,
+            "false_notifications": 4126,
+            "false_notifications_per_hour": 9.745592084318956,
+            "ignored_notifications": 10,
+            "median_detection_latency_seconds": 7.134649999999965,
+            "missed_events": 130,
+            "notifications": 4588,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 122,
+            "detected_events": 330,
+            "event_sensitivity": 0.717391304347826,
+            "events": 460,
+            "false_notifications": 4136,
+            "false_notifications_per_hour": 9.76089615788259,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 7.134649999999965,
+            "missed_events": 130,
+            "notifications": 4588,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 2.0,
+          "short_event_ignore": {
+            "censored_notifications": 119,
+            "detected_events": 323,
+            "event_sensitivity": 0.7021739130434783,
+            "events": 460,
+            "false_notifications": 3278,
+            "false_notifications_per_hour": 7.742620177507885,
+            "ignored_notifications": 10,
+            "median_detection_latency_seconds": 7.960100000000011,
+            "missed_events": 137,
+            "notifications": 3730,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 119,
+            "detected_events": 323,
+            "event_sensitivity": 0.7021739130434783,
+            "events": 460,
+            "false_notifications": 3288,
+            "false_notifications_per_hour": 7.759629247368944,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 7.960100000000011,
+            "missed_events": 137,
+            "notifications": 3730,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 3.0,
+          "short_event_ignore": {
+            "censored_notifications": 118,
+            "detected_events": 308,
+            "event_sensitivity": 0.6695652173913044,
+            "events": 460,
+            "false_notifications": 2712,
+            "false_notifications_per_hour": 6.405730909518422,
+            "ignored_notifications": 11,
+            "median_detection_latency_seconds": 9.262599999999978,
+            "missed_events": 152,
+            "notifications": 3149,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 118,
+            "detected_events": 308,
+            "event_sensitivity": 0.6695652173913044,
+            "events": 460,
+            "false_notifications": 2723,
+            "false_notifications_per_hour": 6.426237968547943,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 9.262599999999978,
+            "missed_events": 152,
+            "notifications": 3149,
+            "scored_non_target_hours": 423.731585
+          }
+        },
+        {
+          "eligible": false,
+          "minimum_evidence_seconds": 5.0,
+          "short_event_ignore": {
+            "censored_notifications": 112,
+            "detected_events": 272,
+            "event_sensitivity": 0.591304347826087,
+            "events": 460,
+            "false_notifications": 2205,
+            "false_notifications_per_hour": 5.208199356743407,
+            "ignored_notifications": 9,
+            "median_detection_latency_seconds": 11.840899999999976,
+            "missed_events": 188,
+            "notifications": 2598,
+            "scored_non_target_hours": 423.37089058333333
+          },
+          "strict": {
+            "censored_notifications": 112,
+            "detected_events": 272,
+            "event_sensitivity": 0.591304347826087,
+            "events": 460,
+            "false_notifications": 2214,
+            "false_notifications_per_hour": 5.225005825326899,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 11.840899999999976,
+            "missed_events": 188,
+            "notifications": 2598,
+            "scored_non_target_hours": 423.731585
+          }
+        }
+      ],
+      "selected_minimum_evidence_seconds": 1.0,
+      "selected_strict_metrics": {
+        "censored_notifications": 122,
+        "detected_events": 330,
+        "event_sensitivity": 0.717391304347826,
+        "events": 460,
+        "false_notifications": 4136,
+        "false_notifications_per_hour": 9.76089615788259,
+        "ignored_notifications": 0,
+        "median_detection_latency_seconds": 7.134649999999965,
+        "missed_events": 130,
+        "notifications": 4588,
+        "scored_non_target_hours": 423.731585
+      },
+      "sensitivity_constraint_met": false,
+      "sensitivity_floor": 0.8039130434782609,
+      "source_evidence_metrics": {
+        "censored_notifications": 1008,
+        "detected_events": 379,
+        "event_sensitivity": 0.8239130434782609,
+        "events": 460,
+        "false_notifications": 12385,
+        "false_notifications_per_hour": 29.160598776860116,
+        "ignored_notifications": 0,
+        "median_detection_latency_seconds": 1.3412999999999897,
+        "missed_events": 81,
+        "notifications": 13772,
+        "scored_non_target_hours": 424.7169303611111
+      }
+    }
+  },
+  "eval": {
+    "confirmation460": {
+      "burden_accuracy": {
+        "bias": 0.05029253722707976,
+        "epochs": 46091,
+        "mae": 0.09289087529741885,
+        "p95_absolute_error": 0.43333333333333335,
+        "rmse": 0.1832399665475664
+      },
+      "tiers": {
+        "burden_10pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 41,
+            "false_predicted_notifications": 350,
+            "median_crossing_latency_seconds": 0.0,
+            "missed_reference_notifications": 124,
+            "reference_notifications": 165,
+            "reference_sensitivity": 0.24848484848484848
+          },
+          "notifications": 391,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 72,
+            "event_sensitivity": 0.23529411764705882,
+            "events": 306,
+            "false_notifications": 316,
+            "false_notifications_per_hour": 2.69893516971957,
+            "ignored_notifications": 3,
+            "median_detection_latency_seconds": 35.99560000000001,
+            "missed_events": 234,
+            "notifications": 391,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 72,
+            "event_sensitivity": 0.23529411764705882,
+            "events": 306,
+            "false_notifications": 319,
+            "false_notifications_per_hour": 2.7141500874752094,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 35.99560000000001,
+            "missed_events": 234,
+            "notifications": 391,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 165
+        },
+        "burden_30pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 5,
+            "false_predicted_notifications": 211,
+            "median_crossing_latency_seconds": 0.0,
+            "missed_reference_notifications": 89,
+            "reference_notifications": 94,
+            "reference_sensitivity": 0.05319148936170213
+          },
+          "notifications": 216,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 47,
+            "event_sensitivity": 0.15359477124183007,
+            "events": 306,
+            "false_notifications": 167,
+            "false_notifications_per_hour": 1.4263359915923044,
+            "ignored_notifications": 2,
+            "median_detection_latency_seconds": 39.06849999999997,
+            "missed_events": 259,
+            "notifications": 216,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 47,
+            "event_sensitivity": 0.15359477124183007,
+            "events": 306,
+            "false_notifications": 169,
+            "false_notifications_per_hour": 1.4379039648379635,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 39.06849999999997,
+            "missed_events": 259,
+            "notifications": 216,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 94
+        },
+        "burden_90pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 1,
+            "false_predicted_notifications": 8,
+            "median_crossing_latency_seconds": 0.0,
+            "missed_reference_notifications": 12,
+            "reference_notifications": 13,
+            "reference_sensitivity": 0.07692307692307693
+          },
+          "notifications": 9,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 2,
+            "event_sensitivity": 0.006535947712418301,
+            "events": 306,
+            "false_notifications": 7,
+            "false_notifications_per_hour": 0.05978653856973731,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 314.0,
+            "missed_events": 304,
+            "notifications": 9,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 2,
+            "event_sensitivity": 0.006535947712418301,
+            "events": 306,
+            "false_notifications": 7,
+            "false_notifications_per_hour": 0.059558152389738134,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 314.0,
+            "missed_events": 304,
+            "notifications": 9,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 13
+        },
+        "event_marker": {
+          "notifications": 2667,
+          "short_event_ignore": {
+            "censored_notifications": 124,
+            "detected_events": 224,
+            "event_sensitivity": 0.7320261437908496,
+            "events": 306,
+            "false_notifications": 2288,
+            "false_notifications_per_hour": 19.307487786393647,
+            "ignored_notifications": 31,
+            "median_detection_latency_seconds": 8.99495,
+            "missed_events": 82,
+            "notifications": 2667,
+            "scored_non_target_hours": 118.50324730555556
+          },
+          "strict": {
+            "censored_notifications": 124,
+            "detected_events": 224,
+            "event_sensitivity": 0.7320261437908496,
+            "events": 306,
+            "false_notifications": 2319,
+            "false_notifications_per_hour": 19.49944366604512,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 8.99495,
+            "missed_events": 82,
+            "notifications": 2667,
+            "scored_non_target_hours": 118.92646988888889
+          }
+        }
+      },
+      "trace": {
+        "epochs": 46091,
+        "maximum_burden": 1.0,
+        "positive_epochs": 5923
+      }
+    },
+    "gate80": {
+      "burden_accuracy": {
+        "bias": 0.06731755295683177,
+        "epochs": 46091,
+        "mae": 0.10199532808285057,
+        "p95_absolute_error": 0.6,
+        "rmse": 0.22296511225756802
+      },
+      "tiers": {
+        "burden_10pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 51,
+            "false_predicted_notifications": 284,
+            "median_crossing_latency_seconds": 0.0,
+            "missed_reference_notifications": 114,
+            "reference_notifications": 165,
+            "reference_sensitivity": 0.3090909090909091
+          },
+          "notifications": 335,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 91,
+            "event_sensitivity": 0.2973856209150327,
+            "events": 306,
+            "false_notifications": 242,
+            "false_notifications_per_hour": 2.0669060476966328,
+            "ignored_notifications": 2,
+            "median_detection_latency_seconds": 37.80219999999997,
+            "missed_events": 215,
+            "notifications": 335,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 91,
+            "event_sensitivity": 0.2973856209150327,
+            "events": 306,
+            "false_notifications": 244,
+            "false_notifications_per_hour": 2.0760270261565865,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 37.80219999999997,
+            "missed_events": 215,
+            "notifications": 335,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 165
+        },
+        "burden_30pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 15,
+            "false_predicted_notifications": 179,
+            "median_crossing_latency_seconds": 10.0,
+            "missed_reference_notifications": 79,
+            "reference_notifications": 94,
+            "reference_sensitivity": 0.1595744680851064
+          },
+          "notifications": 194,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 57,
+            "event_sensitivity": 0.18627450980392157,
+            "events": 306,
+            "false_notifications": 136,
+            "false_notifications_per_hour": 1.161567035069182,
+            "ignored_notifications": 1,
+            "median_detection_latency_seconds": 61.97989999999999,
+            "missed_events": 249,
+            "notifications": 194,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 57,
+            "event_sensitivity": 0.18627450980392157,
+            "events": 306,
+            "false_notifications": 137,
+            "false_notifications_per_hour": 1.1656381253420178,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 61.97989999999999,
+            "missed_events": 249,
+            "notifications": 194,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 94
+        },
+        "burden_90pct": {
+          "crossing_metrics": {
+            "detected_reference_notifications": 2,
+            "false_predicted_notifications": 39,
+            "median_crossing_latency_seconds": 5.0,
+            "missed_reference_notifications": 11,
+            "reference_notifications": 13,
+            "reference_sensitivity": 0.15384615384615385
+          },
+          "notifications": 41,
+          "short_event_ignore": {
+            "censored_notifications": 0,
+            "detected_events": 12,
+            "event_sensitivity": 0.0392156862745098,
+            "events": 306,
+            "false_notifications": 29,
+            "false_notifications_per_hour": 0.24768708836034029,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 71.56224999999999,
+            "missed_events": 294,
+            "notifications": 41,
+            "scored_non_target_hours": 117.0832125
+          },
+          "strict": {
+            "censored_notifications": 0,
+            "detected_events": 12,
+            "event_sensitivity": 0.0392156862745098,
+            "events": 306,
+            "false_notifications": 29,
+            "false_notifications_per_hour": 0.24674091704320084,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 71.56224999999999,
+            "missed_events": 294,
+            "notifications": 41,
+            "scored_non_target_hours": 117.53218861111111
+          },
+          "truth_burden_crossings": 13
+        },
+        "event_marker": {
+          "notifications": 2069,
+          "short_event_ignore": {
+            "censored_notifications": 84,
+            "detected_events": 217,
+            "event_sensitivity": 0.7091503267973857,
+            "events": 306,
+            "false_notifications": 1729,
+            "false_notifications_per_hour": 14.5903174749452,
+            "ignored_notifications": 39,
+            "median_detection_latency_seconds": 12.93870000000004,
+            "missed_events": 89,
+            "notifications": 2069,
+            "scored_non_target_hours": 118.50324730555556
+          },
+          "strict": {
+            "censored_notifications": 84,
+            "detected_events": 217,
+            "event_sensitivity": 0.7091503267973857,
+            "events": 306,
+            "false_notifications": 1768,
+            "false_notifications_per_hour": 14.86632876307364,
+            "ignored_notifications": 0,
+            "median_detection_latency_seconds": 12.93870000000004,
+            "missed_events": 89,
+            "notifications": 2069,
+            "scored_non_target_hours": 118.92646988888889
+          }
+        }
+      },
+      "trace": {
+        "epochs": 46091,
+        "maximum_burden": 1.0,
+        "positive_epochs": 6869
+      }
+    }
+  },
+  "false_notification_rate_definition": {
+    "denominator": "recording time excluding the same clipped early/post-event matching support",
+    "numerator": "unmatched notifications outside target and ignored-event matching support"
+  },
+  "format_version": 2,
+  "frozen_at_utc": "2026-08-07T08:32:11.030683+00:00",
+  "frozen_configs": {
+    "confirmation460": {
+      "burden_window_seconds": 300.0,
+      "epoch_seconds": 10.0,
+      "minimum_evidence_seconds": 2.0,
+      "minimum_history_seconds": 60.0,
+      "notification_cooldown_seconds": 300.0,
+      "notification_persistence_epochs": 1,
+      "notification_threshold": 0.1,
+      "reset_threshold": 0.08
+    },
+    "gate80": {
+      "burden_window_seconds": 300.0,
+      "epoch_seconds": 10.0,
+      "minimum_evidence_seconds": 1.0,
+      "minimum_history_seconds": 60.0,
+      "notification_cooldown_seconds": 300.0,
+      "notification_persistence_epochs": 1,
+      "notification_threshold": 0.1,
+      "reset_threshold": 0.08
+    }
+  },
+  "missing_terminal_candidate_runs": {
+    "dev": 159,
+    "eval": 48
+  },
+  "refractory_strategy": {
+    "interpretation": "not a replay of legacy final alarm intervals",
+    "output_replacement": "burden hysteresis plus notification cooldown",
+    "primary_burden_evidence": "does not apply the legacy 30-second alarm refractory",
+    "reason": "refractory suppresses repeated notifications, not continuing physiologic seizure evidence"
+  },
+  "scope": "post-baseline Ceribell-inspired simulation; not a reproduction of proprietary Ceribell software",
+  "short_event_views": {
+    "short_event_ignore": "notifications matching events <= 10 seconds are ignored",
+    "strict": "events <= 10 seconds are non-target and their notifications count false"
+  },
+  "status": "best-effort fallback; dev sensitivity retention constraints not met",
+  "target_definition": "exact TUSZ events with duration > 10.0 seconds",
+  "timing_definition": {
+    "burden": "fixed 300-second denominator, record-local, causal",
+    "epoch_available": "at ten-second epoch end",
+    "evidence": "pre-notification-refractory physiologic one-second evidence",
+    "window_available": "at window end"
+  },
+  "truth_output_config": {
+    "burden_window_seconds": 300.0,
+    "epoch_seconds": 10.0,
+    "minimum_evidence_seconds": 1.0,
+    "minimum_history_seconds": 60.0,
+    "notification_cooldown_seconds": 300.0,
+    "notification_persistence_epochs": 1,
+    "notification_threshold": 0.1,
+    "reset_threshold": 0.08
+  }
+}

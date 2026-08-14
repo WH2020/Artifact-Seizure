@@ -1,0 +1,41 @@
+[
+  {
+    "tier": "burden_10pct",
+    "truth_crossings": 145,
+    "predicted_crossings": 337,
+    "crossing_sensitivity": 0.2896551724137931,
+    "error_escalations_per_hour": 2.294638497206245,
+    "median_crossing_latency_seconds": 0.0,
+    "burden_mae": 0.09460369700760704,
+    "burden_rmse": 0.19852694189653808,
+    "burden_bias": 0.06573865176592095,
+    "strict_event_coverage_auxiliary": 0.3366013071895425,
+    "short_ignore_event_coverage_auxiliary": 0.3366013071895425
+  },
+  {
+    "tier": "burden_30pct",
+    "truth_crossings": 82,
+    "predicted_crossings": 179,
+    "crossing_sensitivity": 0.06097560975609756,
+    "error_escalations_per_hour": 1.3534477915724972,
+    "median_crossing_latency_seconds": 4.0,
+    "burden_mae": 0.09460369700760704,
+    "burden_rmse": 0.19852694189653808,
+    "burden_bias": 0.06573865176592095,
+    "strict_event_coverage_auxiliary": 0.1895424836601307,
+    "short_ignore_event_coverage_auxiliary": 0.1895424836601307
+  },
+  {
+    "tier": "burden_90pct",
+    "truth_crossings": 13,
+    "predicted_crossings": 17,
+    "crossing_sensitivity": 0.0,
+    "error_escalations_per_hour": 0.13223340492374971,
+    "median_crossing_latency_seconds": null,
+    "burden_mae": 0.09460369700760704,
+    "burden_rmse": 0.19852694189653808,
+    "burden_bias": 0.06573865176592095,
+    "strict_event_coverage_auxiliary": 0.026143790849673203,
+    "short_ignore_event_coverage_auxiliary": 0.026143790849673203
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "artifacts": {
+    "artifact_model.ubj": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\artifact_model.ubj",
+      "sha256": "d93bab3c53d245b560fcb5e3aad69f97259d2b765c788ef7c61b45e5ef05033a",
+      "size_bytes": 351574
+    },
+    "artifact_split_indices.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\artifact_split_indices.npz",
+      "sha256": "5de9e27cc9d54f1bb65f0cd12946bf1f6ee62c4e249fb3531bc97c4a5f6dc1c2",
+      "size_bytes": 531058
+    },
+    "detector.json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\detector.json",
+      "sha256": "48c2a90143a1c43abd47e8a933b7e9a7b80abae444f2fbe8bb7bcbaa22c36ef7",
+      "size_bytes": 644
+    },
+    "metrics.json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\metrics.json",
+      "sha256": "8bef9b39fcd94e2660ae604803c24e25e78de61174fb0cdc267cb3d5188e9353",
+      "size_bytes": 20963
+    },
+    "seizure_model.ubj": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\seizure_model.ubj",
+      "sha256": "80624fbf1cfa846b902cf94da09d336a4433265cf26184ffbb22f37ec7ed735e",
+      "size_bytes": 350291
+    },
+    "seizure_split_indices.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout\\seizure_split_indices.npz",
+      "sha256": "93b0df5f8994dd3b01d78d73023dc823c209008270d487867df8bf5fe9ffbd57",
+      "size_bytes": 5308288
+    }
+  },
+  "command": [
+    "E:\\WorkSpace\\Epilepsy Detection\\.worktrees\\chbmit-dwt-benchmark\\CHB-MIT\\dwt_xgboost_benchmark\\.venv\\Scripts\\python.exe",
+    "Seizure_Detection\\train_optimized.py",
+    "--seizure-data",
+    "results\\optimized\\chbmit_all_ceribell8_windows.npz",
+    "--artifact-data",
+    "results\\optimized\\tuar_v3_0_1_ceribell8_windows.npz",
+    "--record-durations",
+    "results\\optimized\\chbmit_all_ceribell8_durations.json",
+    "--output-dir",
+    "results\\optimized\\artifact_aware_chbmit_tuar_v3_0_1_ceribell8_holdout",
+    "--split-unit",
+    "patient",
+    "--minimum-event-sensitivity",
+    "0.8",
+    "--maximum-alarm-duty-cycle",
+    "0.1",
+    "--early-detection-tolerance-seconds",
+    "30",
+    "--positive-class-weight",
+    "4.20896092208696",
+    "--random-state",
+    "42",
+    "--seizure-audit",
+    "results\\optimized\\chbmit_all_ceribell8_audit.json",
+    "--artifact-audit",
+    "results\\optimized\\tuar_v3_0_1_ceribell8_audit.json",
+    "--baseline-metrics",
+    "results\\optimized\\seizure_only_chbmit_optimized_holdout\\metrics.json"
+  ],
+  "created_at_utc": "2026-08-05T07:30:26.390139+00:00",
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.17.1",
+    "xgboost": "3.2.0"
+  },
+  "format_version": 1,
+  "inputs": {
+    "artifact_audit": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuar_v3_0_1_ceribell8_audit.json",
+      "sha256": "5533488dcd2e896710313fb3455ddee38560de6a1aaac9c1a93031a11d58a367",
+      "size_bytes": 370172
+    },
+    "artifact_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuar_v3_0_1_ceribell8_windows.npz",
+      "sha256": "c90c33140c61d88406ad8438ecdbaa28aef6e260679bc82804c559ab1cac46bd",
+      "size_bytes": 103099695
+    },
+    "baseline_metrics": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_chbmit_optimized_holdout\\metrics.json",
+      "sha256": "0e7bee4b207acea7e09593362eb6cfbea198a3f4ff0a399914921f4454a74ccd",
+      "size_bytes": 5628
+    },
+    "record_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\chbmit_all_ceribell8_durations.json",
+      "sha256": "dd053979a0ef7f306809594abe01f4d6a37eab9c797c5ca53580edcab4bf0e5b",
+      "size_bytes": 28796
+    },
+    "seizure_audit": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\chbmit_all_ceribell8_audit.json",
+      "sha256": "82d6d2a1aca7b14ce301d60d559c02f3cb6d72b9c5771af83ab600d595b1a626",
+      "size_bytes": 1699617
+    },
+    "seizure_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\chbmit_all_ceribell8_windows.npz",
+      "sha256": "e07a7a8baa794f5805e923293f2bf1e792b43f7808b766f171522ddb03ab4472",
+      "size_bytes": 1021421543
+    }
+  },
+  "source_files": {
+    "Seizure_Detection\\optimized_pipeline\\__init__.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\__init__.py",
+      "sha256": "c0fda110ca4277fc753d30b6d9b16350bd2332e7c261481ef27d347e4d343f70",
+      "size_bytes": 839
+    },
+    "Seizure_Detection\\optimized_pipeline\\calibration.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\calibration.py",
+      "sha256": "4c8d70f89d4902d865b84b767d3f227c266514b8658bdc8baf47ec336d353ae9",
+      "size_bytes": 3890
+    },
+    "Seizure_Detection\\optimized_pipeline\\contracts.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\contracts.py",
+      "sha256": "9484dbb90c1f920a66c05083f89559df30a44a3eac8a21d5b8dc168509bf91a0",
+      "size_bytes": 3770
+    },
+    "Seizure_Detection\\optimized_pipeline\\features.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\features.py",
+      "sha256": "ae3d187bb02dbb35ff7c584b574ac7103fd56cc25ed4e310f54dc4770dc0441a",
+      "size_bytes": 8840
+    },
+    "Seizure_Detection\\optimized_pipeline\\metrics.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\metrics.py",
+      "sha256": "5768b1372015d16f8fdaf9dca849242c60a5a7f24101dd50901dbd1773276aae",
+      "size_bytes": 10625
+    },
+    "Seizure_Detection\\optimized_pipeline\\modeling.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\modeling.py",
+      "sha256": "f6d05cdaddcaa1ffdc9a3b6af097691bb5ccfa3452828a89b1c6e81a71475c22",
+      "size_bytes": 5396
+    },
+    "Seizure_Detection\\optimized_pipeline\\postprocessing.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\postprocessing.py",
+      "sha256": "992c9a16f9b5694b64c1ce4f4ee595e7dd6d1cf4f23de5ac436d2777d14c09ff",
+      "size_bytes": 8143
+    },
+    "Seizure_Detection\\optimized_pipeline\\selection.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\selection.py",
+      "sha256": "7fbfa0c00f4af2d266eb49564fdc7d83068bf1611e04705efa62403cae7a358c",
+      "size_bytes": 4275
+    },
+    "Seizure_Detection\\optimized_pipeline\\splitting.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\splitting.py",
+      "sha256": "b633fb31f30c7b2b282149f49c83412e79f985dbd40ee2b7f36c445e5f4d594f",
+      "size_bytes": 5188
+    },
+    "Seizure_Detection\\optimized_pipeline\\train.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\train.py",
+      "sha256": "a9ed939b32970de18c8969fb893e91ddb2eb351b9e658ef38421f5231e878d92",
+      "size_bytes": 13446
+    },
+    "Seizure_Detection\\prepare_chbmit_optimized.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\prepare_chbmit_optimized.py",
+      "sha256": "6122b9f1e2b0f406526b304f275abe531c2f5a689a506b39892d9e6f8e531f19",
+      "size_bytes": 27047
+    },
+    "Seizure_Detection\\prepare_tuar_optimized.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\prepare_tuar_optimized.py",
+      "sha256": "41fc4ef20605d58cb2d1c0cc26a6b06d0348de4a491fcb332f8e5554a0aa2f62",
+      "size_bytes": 23141
+    },
+    "Seizure_Detection\\train_optimized.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_optimized.py",
+      "sha256": "50201ca607defff97c2876e0cf04660d0fd8c660615ca17b3f57fbb96cff7119",
+      "size_bytes": 14100
+    }
+  }
+}

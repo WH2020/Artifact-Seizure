@@ -1,0 +1,18 @@
+{
+  "acceptance_checks": {
+    "validation_event_sensitivity_not_lower": false,
+    "validation_false_alarm_rate_not_higher": false
+  },
+  "accepted": false,
+  "decision_source": "validation only",
+  "experiment": "event_balanced_460d_confirmation",
+  "test_policy": "post-hoc diagnostic only; not used for acceptance or tuning",
+  "training_event_count": 188,
+  "training_event_length_quantiles_windows": [
+    7.0,
+    36.0,
+    55.0,
+    87.0,
+    201.0
+  ]
+}

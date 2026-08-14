@@ -1,0 +1,7 @@
+﻿target_patient_id,rank,reference_patient_id,standardized_profile_distance,matching_fields
+tuep::aaaaaoom,1,tuep::aaaaamoa,1.1150220026390842,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"
+tuep::aaaaaoom,2,tuep::aaaaaovm,1.207635694100832,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"
+tuep::aaaaaooo,1,tuep::aaaaamoa,0.8295293851537556,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"
+tuep::aaaaaooo,2,tuep::aaaaandx,0.9759053236996726,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"
+tuep::aaaaapkm,1,tuep::aaaaaovm,1.98378429847093,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"
+tuep::aaaaapkm,2,tuep::aaaaandx,2.015207248171188,"records,total_hours,windowized_events,positive_windows,montage_fractions,sampling_rate_fractions"

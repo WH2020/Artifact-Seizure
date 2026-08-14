@@ -1,0 +1,110 @@
+{
+  "audit_type": "tuep_event_label_structure",
+  "audited_splits": [
+    "test"
+  ],
+  "command": [
+    "C:\\Users\\99675\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "Artifact-Seizure\\Seizure_Detection\\audit_tuep_event_label_structure.py",
+    "--data",
+    "Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+    "--split-indices",
+    "Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "--output-dir",
+    "Artifact-Seizure\\results\\optimized\\tuep_event_label_structure_audit_v3_1_0_test_diagnostic",
+    "--include-splits",
+    "test"
+  ],
+  "created_at_utc": "2026-08-06T11:56:35.855054+00:00",
+  "data_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+    "sha256": "a4a5c056cb83026d7b4dda42b5bb190e046549107b8b55bc6979ce67b6940ff1",
+    "size_bytes": 661966445
+  },
+  "feature_schema_id": "ceribell8_robust80_v1",
+  "format_version": 1,
+  "interpretation_limit": "near-full coverage is a structural flag, not proof of annotation error",
+  "near_full_events": [
+    {
+      "event_class": "near_full_record",
+      "event_duration_seconds": 601.0,
+      "event_end_seconds": 601.0,
+      "event_id": "test-event-0002",
+      "event_start_seconds": 0.0,
+      "event_window_count": 601,
+      "near_full_record": true,
+      "patient_id": "tuep::aaaaaoom",
+      "record_id": "s004_2013::01_tcp_ar::aaaaaoom_s004_t004.edf",
+      "record_positive_coverage": 1.0,
+      "record_positive_window_count": 601,
+      "record_span_seconds": 601.0,
+      "record_window_count": 601,
+      "split": "test"
+    },
+    {
+      "event_class": "near_full_record",
+      "event_duration_seconds": 601.0,
+      "event_end_seconds": 601.0,
+      "event_id": "test-event-0003",
+      "event_start_seconds": 0.0,
+      "event_window_count": 601,
+      "near_full_record": true,
+      "patient_id": "tuep::aaaaaoom",
+      "record_id": "s005_2013::01_tcp_ar::aaaaaoom_s005_t003.edf",
+      "record_positive_coverage": 1.0,
+      "record_positive_window_count": 601,
+      "record_span_seconds": 601.0,
+      "record_window_count": 601,
+      "split": "test"
+    },
+    {
+      "event_class": "near_full_record",
+      "event_duration_seconds": 601.0,
+      "event_end_seconds": 601.0,
+      "event_id": "test-event-0004",
+      "event_start_seconds": 0.0,
+      "event_window_count": 601,
+      "near_full_record": true,
+      "patient_id": "tuep::aaaaaoom",
+      "record_id": "s006_2013::01_tcp_ar::aaaaaoom_s006_t000.edf",
+      "record_positive_coverage": 1.0,
+      "record_positive_window_count": 601,
+      "record_span_seconds": 601.0,
+      "record_window_count": 601,
+      "split": "test"
+    }
+  ],
+  "split_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "sha256": "ffb04f0fe03bb673c6dafa95ed5dda275e2dbc1d84cbd54073eb0f36062f8c65",
+    "size_bytes": 3416637
+  },
+  "split_summaries": [
+    {
+      "event_duration_p0_seconds": 8.0,
+      "event_duration_p100_seconds": 601.0,
+      "event_duration_p25_seconds": 10.25,
+      "event_duration_p50_seconds": 15.5,
+      "event_duration_p75_seconds": 26.25,
+      "events": 26,
+      "near_full_positive_windows": 1803,
+      "near_full_record_events": 3,
+      "patients": 40,
+      "positive_windows": 2199,
+      "records": 348,
+      "regular_events": 16,
+      "regular_positive_windows": 333,
+      "short_events": 7,
+      "short_positive_windows": 63,
+      "split": "test",
+      "windows": 292345
+    }
+  ],
+  "test_policy": "post-hoc label-structure diagnostic only; no test-derived tuning",
+  "thresholds": {
+    "near_full_coverage": 0.99,
+    "near_record_boundary_tolerance_seconds": 1.0,
+    "short_event_seconds": 10.0
+  },
+  "window_seconds": 1.0
+}

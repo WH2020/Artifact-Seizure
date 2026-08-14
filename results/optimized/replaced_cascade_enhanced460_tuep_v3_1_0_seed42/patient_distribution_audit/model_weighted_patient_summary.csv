@@ -1,0 +1,7 @@
+﻿patient_id,model,feature_dimension,importance_gain_total,importance_weighted_absolute_train_shift,importance_weighted_absolute_positive_negative_difference,top20_gain_feature_median_absolute_positive_negative_difference,top20_gain_features_with_absolute_difference_ge_1
+tuep::aaaaaoom,candidate_model,80,573718.264831543,0.9966151593569785,0.5759521716190534,0.47374723794559803,1
+tuep::aaaaaooo,candidate_model,80,573718.264831543,0.8835082287818321,0.32911616389587334,0.23405370643447526,0
+tuep::aaaaapkm,candidate_model,80,573718.264831543,0.9461342942234292,0.5756331267852142,0.44120934875356704,3
+tuep::aaaaaoom,confirmation_model,460,44141.68605995178,1.0096352940708162,0.6935917165500267,0.6860882213975434,1
+tuep::aaaaaooo,confirmation_model,460,44141.68605995178,0.9441874198393213,0.4054547768691867,0.43233180092645074,0
+tuep::aaaaapkm,confirmation_model,460,44141.68605995178,0.8914631475504672,0.5524186371642378,0.4498717251331871,3

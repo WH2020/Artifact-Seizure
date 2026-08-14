@@ -1,0 +1,120 @@
+{
+  "artifacts": {
+    "confirmation_model.ubj": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42\\confirmation_model.ubj",
+      "sha256": "c42331d4f7046c9e0bc5e50d899abe65a9d5f65d98d53cd71d2f7f42b386f782",
+      "size_bytes": 350710
+    },
+    "dev_sequential_candidates.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42\\dev_sequential_candidates.npz",
+      "sha256": "3447bac2eb4039f8bda04fe5e69435a7cdf515fb5c89f7cf5a31fdd129137b5e",
+      "size_bytes": 381841462
+    },
+    "eval_sequential_candidates.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42\\eval_sequential_candidates.npz",
+      "sha256": "e3175606227e39b60a7564efadf215084b75264b6ff8ee28a028875d08683e92",
+      "size_bytes": 132528062
+    },
+    "metrics.json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42\\metrics.json",
+      "sha256": "c4da092780f65a3d25705a2168eb70b7a7bd1622e2ee6513667702d2a058b470",
+      "size_bytes": 94255
+    },
+    "train_samples.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42\\train_samples.npz",
+      "sha256": "6c3fe4cdd9127d5419507f3e6720127d54b78409fee53fb2d25b015d4d4ce15b",
+      "size_bytes": 77422323
+    }
+  },
+  "command": [
+    "E:\\WorkSpace\\Epilepsy Detection\\.worktrees\\chbmit-dwt-benchmark\\CHB-MIT\\dwt_xgboost_benchmark\\.venv\\Scripts\\python.exe",
+    "Seizure_Detection\\train_tusz_sequential_confirmation.py",
+    "--train-data",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_windows.npz",
+    "--train-durations",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_durations.json",
+    "--train-runs",
+    "results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\train_candidates.npz",
+    "--dev-data",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_windows.npz",
+    "--dev-durations",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_durations.json",
+    "--dev-runs",
+    "results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\dev_candidates.npz",
+    "--eval-data",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_windows.npz",
+    "--eval-durations",
+    "results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_durations.json",
+    "--eval-runs",
+    "results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\eval_candidates.npz",
+    "--events-csv",
+    "results\\optimized\\tusz_v2_0_6_integration_audit\\tusz_events.csv",
+    "--output-dir",
+    "results\\optimized\\tusz_v2_0_6_sequential_confirmation460_v6_seed42"
+  ],
+  "created_at_utc": "2026-08-07T10:12:19.887414+00:00",
+  "elapsed_seconds": 507.25,
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "xgboost": "3.2.0"
+  },
+  "format_version": 1,
+  "inputs": {
+    "dev_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_windows.npz",
+      "sha256": "4619d3b5f7ad096981c742a1e005a97bb639cd208a60b24533fca0a985946a0a",
+      "size_bytes": 459782118
+    },
+    "dev_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_durations.json",
+      "sha256": "06ac9c4e5dec0ffcb400fdb0d67e64bcfa07b578661b90cc1a613af2f16fb52c",
+      "size_bytes": 163471
+    },
+    "dev_runs": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\dev_candidates.npz",
+      "sha256": "5c4c4e09563e349185b36adf06e3119041f6ff76fdb624ffccc2f0e1a5baf2fd",
+      "size_bytes": 137886284
+    },
+    "eval_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_windows.npz",
+      "sha256": "4b28a70a56d9b28c8965327b03f13c7dcaf37dab97cab1e4e7d81b0075912b4e",
+      "size_bytes": 135001940
+    },
+    "eval_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_durations.json",
+      "sha256": "5fd0c603245620848d75637cc913c2172b9709fdbf59d7000b4a8f1eb72eb4a0",
+      "size_bytes": 65264
+    },
+    "eval_runs": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\eval_candidates.npz",
+      "sha256": "d12b292995df0999909f49aef0f4c609f31eb6cc9bfac03ee3d45b625d7f3683",
+      "size_bytes": 45449731
+    },
+    "events_csv": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_integration_audit\\tusz_events.csv",
+      "sha256": "cb5a080cded50fb770d2fef94b060ad9befb3da6645533b892f2b9c23e4f0a22",
+      "size_bytes": 369625
+    },
+    "train_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_windows.npz",
+      "sha256": "afa0f8dff987ca6d8aa9b9ccb6c6042082b7ef10c97652e8da20d39d522abe28",
+      "size_bytes": 958097084
+    },
+    "train_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_durations.json",
+      "sha256": "f41ea429ae61c01e499973fe7eada72af48c5e535fff50125f1701e87c89cc53",
+      "size_bytes": 377054
+    },
+    "train_runs": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_candidate_confirmation460_seed42\\train_candidates.npz",
+      "sha256": "4c564f6b962a3b523e9b9161caf5d62e8e46892a5ccbec0f7df6a7b4a4e3f132",
+      "size_bytes": 288054128
+    }
+  },
+  "source": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_tusz_sequential_confirmation.py",
+    "sha256": "5ee3c87bd459062ba8d881da364539e2e3dc627474795d0ab4441d891da77ede",
+    "size_bytes": 44547
+  }
+}

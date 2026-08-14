@@ -1,0 +1,116 @@
+{
+  "artifacts": {
+    "detector.json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_siena_fixed_holdout\\detector.json",
+      "sha256": "ea65e5815dd18b3569374d232c3c2806e1eb6361ac47d9f9f1e347f4d092de2a",
+      "size_bytes": 611
+    },
+    "metrics.json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_siena_fixed_holdout\\metrics.json",
+      "sha256": "6470bcb991e4e2115f6eb0dbbb1adfb8246fc4ea053d051fe127f098ed2f2bec",
+      "size_bytes": 4313
+    },
+    "seizure_model.ubj": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_siena_fixed_holdout\\seizure_model.ubj",
+      "sha256": "0e44175526a37b49a409822a53ff929dbf4ca750612beb63f1dc004343809e77",
+      "size_bytes": 349668
+    },
+    "seizure_split_indices.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_siena_fixed_holdout\\seizure_split_indices.npz",
+      "sha256": "f8e372986feb7ff75045d664eed37742ffbb79bfb66ae46e8eb1e81da686efc9",
+      "size_bytes": 766489
+    }
+  },
+  "command": [
+    "E:\\WorkSpace\\Epilepsy Detection\\.worktrees\\chbmit-dwt-benchmark\\CHB-MIT\\dwt_xgboost_benchmark\\.venv\\Scripts\\python.exe",
+    "Seizure_Detection\\train_seizure_only_optimized.py",
+    "--seizure-data",
+    "results\\optimized\\siena_all_windows.npz",
+    "--record-durations",
+    "results\\optimized\\siena_all_durations.json",
+    "--output-dir",
+    "results\\optimized\\seizure_only_siena_fixed_holdout",
+    "--split-unit",
+    "patient",
+    "--minimum-event-sensitivity",
+    "0.8",
+    "--random-state",
+    "42"
+  ],
+  "created_at_utc": "2026-08-03T07:02:25.813644+00:00",
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.11.9",
+    "xgboost": "3.2.0"
+  },
+  "format_version": 1,
+  "inputs": {
+    "record_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\siena_all_durations.json",
+      "sha256": "2090d6a5f98ea2d7f3855651eeec057aea1b7fab5d6e575c2cb7131541987d7b",
+      "size_bytes": 2039
+    },
+    "seizure_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\siena_all_windows.npz",
+      "sha256": "3703410764c6689f53e43e592b85ad6394724623a6707d0fa4395fa3924735fd",
+      "size_bytes": 75308233
+    }
+  },
+  "source_files": {
+    "Seizure_Detection\\optimized_pipeline\\__init__.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\__init__.py",
+      "sha256": "c2708b584dfb82c1d186679f1ca83cccf9a1bc06af4208c452f01825ecfa3893",
+      "size_bytes": 561
+    },
+    "Seizure_Detection\\optimized_pipeline\\calibration.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\calibration.py",
+      "sha256": "4c8d70f89d4902d865b84b767d3f227c266514b8658bdc8baf47ec336d353ae9",
+      "size_bytes": 3890
+    },
+    "Seizure_Detection\\optimized_pipeline\\contracts.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\contracts.py",
+      "sha256": "9484dbb90c1f920a66c05083f89559df30a44a3eac8a21d5b8dc168509bf91a0",
+      "size_bytes": 3770
+    },
+    "Seizure_Detection\\optimized_pipeline\\features.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\features.py",
+      "sha256": "71753b9d08eb2d55160e4424d5c6e80acf1e60256450bdc272892093eeda9d45",
+      "size_bytes": 7191
+    },
+    "Seizure_Detection\\optimized_pipeline\\metrics.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\metrics.py",
+      "sha256": "a042bcc133101030856804e4aa375c3185a62db97bab99f3a71aca51d2036927",
+      "size_bytes": 7894
+    },
+    "Seizure_Detection\\optimized_pipeline\\modeling.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\modeling.py",
+      "sha256": "f6d05cdaddcaa1ffdc9a3b6af097691bb5ccfa3452828a89b1c6e81a71475c22",
+      "size_bytes": 5396
+    },
+    "Seizure_Detection\\optimized_pipeline\\postprocessing.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\postprocessing.py",
+      "sha256": "a16d1e0ed4534781c56118b135ef4a3526e4f9bd4229110f0cd86bf0ff42beee",
+      "size_bytes": 7038
+    },
+    "Seizure_Detection\\optimized_pipeline\\selection.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\selection.py",
+      "sha256": "65e2c60b9bf82cdd405d3c2899670a69d42995f128faf7526d4edaa54f3a084f",
+      "size_bytes": 2554
+    },
+    "Seizure_Detection\\optimized_pipeline\\splitting.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\splitting.py",
+      "sha256": "b633fb31f30c7b2b282149f49c83412e79f985dbd40ee2b7f36c445e5f4d594f",
+      "size_bytes": 5188
+    },
+    "Seizure_Detection\\optimized_pipeline\\train.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\train.py",
+      "sha256": "9e2e68ed14d784e2a98b06347f7c94528c4eb6dd3602fdd5e13d142afce554d5",
+      "size_bytes": 8239
+    },
+    "Seizure_Detection\\train_seizure_only_optimized.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_seizure_only_optimized.py",
+      "sha256": "807fa8364f2804a86a40b1fce31677afc5a3390cb1688a09d48f8ce22f32c3f3",
+      "size_bytes": 6063
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "artifact_batch": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuar_v3_0_1_ceribell8_excluding_tuep_overlap_windows.npz",
+  "artifact_patient_overlaps": {
+    "dev": [
+      "aaaaakcy"
+    ],
+    "eval": [
+      "aaaaaarq",
+      "aaaaafcf",
+      "aaaaaijh"
+    ],
+    "train": [
+      "aaaaaaju",
+      "aaaaaayg",
+      "aaaaabiw",
+      "aaaaabms",
+      "aaaaabnn",
+      "aaaaabuv",
+      "aaaaacby",
+      "aaaaachj",
+      "aaaaacyf",
+      "aaaaadao",
+      "aaaaadmi",
+      "aaaaaelb",
+      "aaaaafsb",
+      "aaaaafwz",
+      "aaaaagcs",
+      "aaaaagqb",
+      "aaaaagsc",
+      "aaaaaiat",
+      "aaaaaike",
+      "aaaaaimu",
+      "aaaaajns",
+      "aaaaajoe",
+      "aaaaajqb",
+      "aaaaajqh",
+      "aaaaajqu",
+      "aaaaajrj",
+      "aaaaakbz",
+      "aaaaaktz",
+      "aaaaalnt",
+      "aaaaalth",
+      "aaaaaltw",
+      "aaaaambs",
+      "aaaaamhj",
+      "aaaaammu",
+      "aaaaampz",
+      "aaaaamtj",
+      "aaaaamyc",
+      "aaaaamyy",
+      "aaaaanbp",
+      "aaaaanhb",
+      "aaaaanji",
+      "aaaaankc",
+      "aaaaanrc",
+      "aaaaaogd",
+      "aaaaaogk",
+      "aaaaaora",
+      "aaaaaosa",
+      "aaaaaouk",
+      "aaaaaovn",
+      "aaaaaoxr",
+      "aaaaaozv",
+      "aaaaapas",
+      "aaaaapcr",
+      "aaaaapks",
+      "aaaaapkv",
+      "aaaaapnl",
+      "aaaaappv",
+      "aaaaapqh",
+      "aaaaaprj",
+      "aaaaatjz"
+    ]
+  },
+  "audit_type": "tusz_v2.0.6_ceribell8_integration",
+  "checks": {
+    "all_edf_csv_bi_paired_and_supported": false,
+    "artifact_gate_independent_for_eval": false,
+    "eval_disjoint_from_tuep": true,
+    "official_splits_patient_disjoint": true
+  },
+  "created_at_utc": "2026-08-07T02:40:38.948854+00:00",
+  "fixed_experiment_roles": {
+    "test": "TUSZ official eval; sealed until configuration is frozen",
+    "training": "TUSZ official train",
+    "tuar_artifact": "retrain/exclude every patient overlapping TUSZ dev or eval before using the artifact gate in validation or test",
+    "tuep": "auxiliary training or post-hoc diagnostic only after patient-token exclusion; the old TUEP test is not independent once TUSZ train is used",
+    "validation": "TUSZ official dev"
+  },
+  "format_version": 1,
+  "internal_patient_overlaps": {
+    "dev_eval": [],
+    "train_dev": [],
+    "train_eval": []
+  },
+  "pairing_and_layout_anomalies": [
+    {
+      "path": "train/aaaaapks/s016_2014/03_tcp_ar_a/aaaaapks_s016_t000.csv_bi",
+      "row": {
+        "channel": "TERM",
+        "confidence": "1.0000",
+        "label": "seiz",
+        "start_time": "0.0000",
+        "stop_time": "0.0000"
+      },
+      "split": "train",
+      "type": "invalid_seizure_interval"
+    }
+  ],
+  "split_summaries": [
+    {
+      "duration_hours": 910.6788888888889,
+      "events": 1811,
+      "montage_counts": {
+        "01_tcp_ar": 3412,
+        "02_tcp_le": 522,
+        "03_tcp_ar_a": 1123
+      },
+      "near_full_record_events": 30,
+      "patients": 579,
+      "records": 5057,
+      "regular_events": 1625,
+      "seizure_records": 715,
+      "short_events": 156,
+      "split": "train"
+    },
+    {
+      "duration_hours": 435.54777777777775,
+      "events": 492,
+      "montage_counts": {
+        "01_tcp_ar": 1868,
+        "02_tcp_le": 51,
+        "03_tcp_ar_a": 284
+      },
+      "near_full_record_events": 0,
+      "patients": 53,
+      "records": 2203,
+      "regular_events": 460,
+      "seizure_records": 217,
+      "short_events": 32,
+      "split": "dev"
+    },
+    {
+      "duration_hours": 128.56055555555557,
+      "events": 360,
+      "montage_counts": {
+        "01_tcp_ar": 821,
+        "03_tcp_ar_a": 59
+      },
+      "near_full_record_events": 0,
+      "patients": 43,
+      "records": 880,
+      "regular_events": 306,
+      "seizure_records": 165,
+      "short_events": 54,
+      "split": "eval"
+    }
+  ],
+  "supported_montages": [
+    "01_tcp_ar",
+    "02_tcp_le",
+    "03_tcp_ar_a",
+    "04_tcp_le_a"
+  ],
+  "thresholds": {
+    "near_full_coverage": 0.99,
+    "short_event_seconds": 10.0
+  },
+  "tuep_patient_overlaps": {
+    "dev": [
+      "aaaaaewf",
+      "aaaaandx",
+      "aaaaaovm"
+    ],
+    "eval": [],
+    "train": [
+      "aaaaabhz",
+      "aaaaaelp",
+      "aaaaaeph",
+      "aaaaagxr",
+      "aaaaaint",
+      "aaaaajat",
+      "aaaaajqo",
+      "aaaaajud",
+      "aaaaaklv",
+      "aaaaalim",
+      "aaaaalzg",
+      "aaaaamhb",
+      "aaaaamoa",
+      "aaaaanog",
+      "aaaaaooo",
+      "aaaaapkm",
+      "aaaaapwy"
+    ]
+  },
+  "tuep_root": "\\\\192.168.31.24\\home\\TUH_EEG\\TUEP\\v3.1.0",
+  "tusz_root": "\\\\192.168.31.24\\home\\TUH_EEG\\TUSZ\\v2.0.6\\edf"
+}

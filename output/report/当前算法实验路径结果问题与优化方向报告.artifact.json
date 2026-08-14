@@ -1,0 +1,359 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "当前癫痫检测算法：已尝试路径、结果、问题与优化方向",
+    "description": "汇总 CHB-MIT、Siena、TUAR、TUEP、TUSZ v1-v16 的实验路径、可比较边界、已证实问题、资源约束和下一步验收顺序。",
+    "generatedAt": "2026-08-14T12:00:00+08:00",
+    "cards": [
+      {
+        "id": "chb_card",
+        "description": "CHB-MIT 40维后验优化测试基准",
+        "dataset": "headline_metrics",
+        "sourceId": "report_snapshot_sql",
+        "metrics": [
+          { "label": "事件灵敏度", "field": "chb_event_sensitivity", "format": "percent" },
+          { "label": "误报/小时", "field": "chb_false_per_hour", "format": "number" }
+        ]
+      },
+      {
+        "id": "tusz_card",
+        "description": "TUSZ official baseline80 eval",
+        "dataset": "headline_metrics",
+        "sourceId": "report_snapshot_sql",
+        "metrics": [
+          { "label": "事件灵敏度", "field": "tusz_event_sensitivity", "format": "percent" },
+          { "label": "误报/小时", "field": "tusz_false_per_hour", "format": "number" }
+        ]
+      },
+      {
+        "id": "v15_card",
+        "description": "v15 train OOF tier30 选定工作点",
+        "dataset": "headline_metrics",
+        "sourceId": "report_snapshot_sql",
+        "metrics": [
+          { "label": "tier30灵敏度", "field": "v15_tier30_sensitivity", "format": "percent" },
+          { "label": "tier30误报/小时", "field": "v15_tier30_false_per_hour", "format": "number" }
+        ]
+      },
+      {
+        "id": "v16_card",
+        "description": "v16 单 outer fold 真实资源基准",
+        "dataset": "headline_metrics",
+        "sourceId": "report_snapshot_sql",
+        "metrics": [
+          { "label": "峰值RSS (GiB)", "field": "v16_peak_rss_gib", "format": "number" },
+          { "label": "每fold拟合数", "field": "v16_fits_per_fold", "format": "number" }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "resource_chart",
+        "title": "80维主线与460维分支的内存量级",
+        "subtitle": "仅80维单fold峰值为实测；460维峰值为当前数据布局与复制路径下的工程估算",
+        "headerMarkdown": "**结论：** 当前 16 GB 主机可完成单fold基准，但不能稳定承载正式五折或460维全量训练。",
+        "intent": "comparison",
+        "question": "当前方案为什么被内存阻断，460维需要多大内存？",
+        "rationale": "所有数值统一为GiB；类别标签显式区分实测、门禁和估算。",
+        "type": "bar",
+        "dataset": "resource_budget",
+        "sourceId": "report_snapshot_sql",
+        "valueFormat": "number",
+        "unit": "GiB",
+        "layout": "full",
+        "maxRows": 8,
+        "encodings": {
+          "x": { "field": "item", "type": "nominal", "label": "资源项" },
+          "y": { "field": "gib", "type": "quantitative", "label": "内存 (GiB)" },
+          "tooltip": [
+            { "field": "item", "type": "text", "label": "项目" },
+            { "field": "gib", "type": "quantitative", "label": "GiB" },
+            { "field": "evidence_type", "type": "text", "label": "证据类型" },
+            { "field": "note", "type": "text", "label": "说明" }
+          ]
+        }
+      }
+    ],
+    "tables": [
+      {
+        "id": "route_table",
+        "title": "已尝试路线总览",
+        "subtitle": "结果必须连同数据集、事件定义和验证状态阅读",
+        "dataset": "route_summary",
+        "sourceId": "report_snapshot_sql",
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          { "field": "route", "label": "路线", "type": "text" },
+          { "field": "dataset", "label": "数据集", "type": "text" },
+          { "field": "result", "label": "核心结果", "type": "text" },
+          { "field": "status", "label": "状态/决策", "type": "text" }
+        ]
+      },
+      {
+        "id": "tusz_table",
+        "title": "TUSZ 路线演进与决策",
+        "subtitle": "v6/v7与其他阶段的事件真值处理不同，不能把灵敏度增量当作同口径提升",
+        "dataset": "tusz_milestones",
+        "sourceId": "report_snapshot_sql",
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          { "field": "stage", "label": "阶段", "type": "text" },
+          { "field": "design", "label": "设计", "type": "text" },
+          { "field": "evidence", "label": "结果证据", "type": "text" },
+          { "field": "decision", "label": "决策", "type": "text" }
+        ]
+      },
+      {
+        "id": "problem_table",
+        "title": "已证实问题、影响与修复抓手",
+        "subtitle": "根因尚未被目标域证据验证的内容不写成确定结论",
+        "dataset": "problem_register",
+        "sourceId": "report_snapshot_sql",
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          { "field": "problem", "label": "问题", "type": "text" },
+          { "field": "evidence", "label": "证据", "type": "text" },
+          { "field": "optimization", "label": "优化抓手", "type": "text" }
+        ]
+      },
+      {
+        "id": "action_table",
+        "title": "下一阶段优化与验收顺序",
+        "subtitle": "先解决可信性与可执行性，再扩展特征和模型复杂度",
+        "dataset": "priority_actions",
+        "sourceId": "report_snapshot_sql",
+        "density": "dense",
+        "layout": "full",
+        "columns": [
+          { "field": "priority", "label": "优先级", "type": "text" },
+          { "field": "action", "label": "动作", "type": "text" },
+          { "field": "acceptance", "label": "验收标准", "type": "text" }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "evidence_summary",
+        "label": "当前算法实验路径证据摘要",
+        "path": "output/report/当前算法实验路径证据摘要.md"
+      },
+      {
+        "id": "report_snapshot_sql",
+        "label": "便携报告数值快照",
+        "path": "output/report/当前算法实验路径快照.sql"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "# 当前癫痫检测算法：已尝试路径、结果、问题与优化方向\n\n**技术评审摘要｜2026-08-14**\n\n本报告覆盖 CHB-MIT、Siena、TUAR、TUEP 和 TUSZ v1-v16。结论按“已证实事实、基于证据的判断、待验证假设、当前未知”分层；不同数据集和事件定义下的结果不作虚假横向排名。"
+      },
+      {
+        "id": "technical_summary",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 技术摘要\n\n目前最清晰的主线不是继续堆叠特征或更换模型，而是先完成 **TUSZ train-only v16 nested OOF**：它首次把患者级隔离、上游概率校准、连续负荷、tier 选择和阈值搜索全部放进嵌套交叉验证。\n\n已有证据说明三件事：\n\n1. **40/80维 XGBoost 能形成可用候选，但误报仍高。** CHB-MIT 优化后达到 92.86% 事件灵敏度和 10.99 次/小时误报；TUSZ baseline80 为 75.00% 和 16.86 次/小时，均不足以作临床可用性声明。\n2. **460维、二级确认和伪迹门控没有自动解决误报。** 460维把候选灵敏度推到 93.89%，同时制造 199.25 次/小时候选误报；确认后仍为 30.97 次/小时。TUAR 门控在 TUSZ 只改善约 0.47 次/小时。\n3. **当前最大阻断是验证可信性与内存，而不是模型容量。** v16 单fold已实测成功，但正式五折因外部内存压力失败；隔离双fold资源门禁尚未得到真实通过结果，因此 v16 还没有性能指标。"
+      },
+      {
+        "id": "headline_strip",
+        "type": "metric-strip",
+        "layout": "full",
+        "cardIds": ["chb_card", "tusz_card", "v15_card", "v16_card"]
+      },
+      {
+        "id": "findings_heading",
+        "type": "markdown",
+        "layout": "full",
+        "body": "## 已尝试的路径与结果\n\n路线可分为四类：基础 seizure-only、跨数据集伪迹抑制、多尺度/二级确认、连续负荷与分层报警。下表保留每条路线的核心口径和决策状态。"
+      },
+      {
+        "id": "route_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "route_table"
+      },
+      {
+        "id": "tusz_heading",
+        "type": "markdown",
+        "layout": "full",
+        "body": "## TUSZ v1-v16 的关键演进\n\nTUSZ 阶段的核心变化不是单一模型升级，而是逐步把输出从窗口概率扩展为候选事件、连续负荷和 10%/30%/90% 通知，再把被反复查看的 dev/eval 迁回 train-only nested OOF。"
+      },
+      {
+        "id": "tusz_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "tusz_table"
+      },
+      {
+        "id": "scope_definitions",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 范围、数据与指标定义\n\n- **窗口灵敏度**：达到概率阈值的阳性窗口比例；不能替代事件检出。\n- **事件灵敏度**：按事件匹配、投票/持续时间和不应期后的检出事件数/真值事件数。\n- **误报/小时**：非匹配报警事件数除以监测小时；不同不应期、事件合并和忽略短事件规则会改变该值。\n- **报警占空比**：处于报警状态的时间比例；可识别“事件灵敏度高但近乎持续报警”的伪工作点。\n- **连续负荷**：滑动时间窗内估计的发作占比，使用 MAE 和 bias 评价；与离散 tier 通知分开报告。\n\nCHB-MIT 结果来自后验优化固定留出；TUSZ 早期结果多次使用 dev/eval，只能视为开发基准。v16 的目的正是建立只使用 train 的可复现选择与外层评估。"
+      },
+      {
+        "id": "methodology",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 方法学概览\n\n主线输入从 4导联×10特征的40维，扩展到 Ceribell 风格8导联及80维，再增加2秒/5秒、时序与空间特征形成460维实验分支。分类器仍以 XGBoost 为主，之后依次进行 Platt 校准、因果投票/持续时间、冷却/不应期和负荷分层。\n\n这一路线的有效经验是：**模型评分、事件确认和产品报警必须分层优化和分层验收。** TUEP 已证明 AUC/AP 变好时，事件灵敏度和误报仍可能变差；v6/v7 也证明修改短事件与匹配规则可以提高表面灵敏度，却不代表报警可用。"
+      },
+      {
+        "id": "resource_heading",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 资源约束与当前阻断\n\n当前主机只有 15.62 GiB 内存。v16 单 outer fold 实测峰值 4.55 GiB，但正式进程与外部 GGN/TUEP 作业叠加后，可用内存降到不足 2.5 GiB，最终连 157 MiB Unicode 数组都无法分配。图中将实测值、预注册门禁和460维估算分开标注。"
+      },
+      {
+        "id": "resource_chart_block",
+        "type": "chart",
+        "layout": "full",
+        "chartId": "resource_chart"
+      },
+      {
+        "id": "problems_heading",
+        "type": "markdown",
+        "layout": "full",
+        "body": "## 遇到的问题及根因判断\n\n下表只把有直接证据的内容列为已证实问题。尚未获得目标域伪迹标签，因此“误报主要由伪迹造成”仍是待验证假设，不是根因。"
+      },
+      {
+        "id": "problem_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "problem_table"
+      },
+      {
+        "id": "limitations",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 限制、不确定性与稳健性\n\n- 不同阶段使用的患者队列、事件合并、短事件排除和不应期不同，因此没有绘制跨版本性能趋势图。\n- CHB-MIT 的优化测试集被再次使用，TUSZ 早期 dev/eval 也被反复查看，均不是严格未解封确认性测试。\n- TUAR 的伪迹真值不等于 CHB-MIT/TUSZ 的误报真值；跨域 AUC 高不能证明硬门控有效。\n- v16 当前只有资源基准，没有外层 OOF 性能；代码测试通过不能替代真实训练。\n- 460维峰值 14–20 GiB 是工程估算，正式采用前需用相同隔离门禁实测。"
+      },
+      {
+        "id": "next_steps_heading",
+        "type": "markdown",
+        "layout": "full",
+        "body": "## 下一步优化方向\n\n优先顺序是 **资源门禁 → v16可信基线 → 患者/事件级误报诊断 → 短事件与tier30优化 → 460维独立分支 → 冻结后确认性验证**。当前不建议立即更换模型；目标函数、采样、事件确认和验证泄漏的影响大于 XGBoost 容量。"
+      },
+      {
+        "id": "action_table_block",
+        "type": "table",
+        "layout": "full",
+        "tableId": "action_table"
+      },
+      {
+        "id": "further_questions",
+        "type": "markdown",
+        "layout": "full",
+        "sourceId": "evidence_summary",
+        "body": "## 需要在下一阶段回答的问题\n\n1. v16 外层 OOF 中，误报是否集中在少数患者/记录，集中度是多少？\n2. ≤10秒事件的漏检来自低候选概率、持续时间门槛，还是冷却/事件合并？\n3. tier30 的 6.1% 灵敏度下限是否真正对应产品使用价值，还是需要重定义负荷/通知目标？\n4. 经专家复核的误报中，伪迹、正常变异、睡眠模式、导联缺失和标签边界各占多少？\n5. 产品场景可接受的误报/小时、报警占空比和延迟上限分别是多少？\n\n在这些问题有答案前，算法仍属于研究验证状态，不作临床可用性声明。"
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-08-14T12:00:00+08:00",
+    "status": "ready",
+    "datasets": {
+      "headline_metrics": [
+        {
+          "chb_event_sensitivity": 0.928571,
+          "chb_false_per_hour": 10.9878,
+          "tusz_event_sensitivity": 0.75,
+          "tusz_false_per_hour": 16.8555,
+          "v15_tier30_sensitivity": 0.066852,
+          "v15_tier30_false_per_hour": 0.637986,
+          "v16_peak_rss_gib": 4.55,
+          "v16_fits_per_fold": 42
+        }
+      ],
+      "resource_budget": [
+        { "item": "80D NPZ", "gib": 1.74, "evidence_type": "文件元数据", "note": "注册train-only输入" },
+        { "item": "80D峰值", "gib": 4.55, "evidence_type": "实测", "note": "2,429,395行、42次拟合" },
+        { "item": "v16启动门", "gib": 7.0, "evidence_type": "预注册门禁", "note": "two-fold隔离基准启动条件" },
+        { "item": "v16上限", "gib": 9.0, "evidence_type": "预注册门禁", "note": "单worker峰值上限" },
+        { "item": "460D特征", "gib": 5.62, "evidence_type": "计算估算", "note": "3,278,444×460×float32" },
+        { "item": "460D基础", "gib": 6.38, "evidence_type": "计算估算", "note": "含标签与身份/时间索引" },
+        { "item": "460D峰值低", "gib": 14.0, "evidence_type": "工程估算", "note": "含切片与训练内部结构" },
+        { "item": "460D峰值高", "gib": 20.0, "evidence_type": "工程估算", "note": "未优化复制路径" }
+      ],
+      "route_summary": [
+        { "route": "40维 seizure-only 优化", "dataset": "CHB-MIT", "input": "4导联×10特征；XGBoost+Platt+2/3投票", "result": "26/28，92.86%；10.99误报/h；占空比0.863%", "status": "后验优化基准", "main_issue": "误报仍高；测试集重复使用" },
+        { "route": "固定留出跨域复现", "dataset": "Siena", "input": "seizure-only固定划分", "result": "9/16，56.25%；10.47误报/h", "status": "完成", "main_issue": "明显域偏移，无伪迹真值" },
+        { "route": "TUAR伪迹门控", "dataset": "TUAR→CHB-MIT", "input": "Ceribell8伪迹模型+癫痫链路", "result": "伪迹AUC0.9299；CHB 85.71%/7.64误报/h", "status": "未证明门控收益", "main_issue": "最终suppression=0，gated=ungated" },
+        { "route": "患者级TUEP基线", "dataset": "TUEP", "input": "Ceribell8 seizure-only", "result": "窗口84.31%，事件50.00%；63.53误报/h", "status": "完成", "main_issue": "窗口与事件目标错位" },
+        { "route": "事件平衡级联", "dataset": "TUEP", "input": "二级确认/事件平衡", "result": "AUC/AP上升，事件灵敏度下降、误报上升", "status": "拒绝", "main_issue": "短事件与因果确认不匹配" },
+        { "route": "official baseline80", "dataset": "TUSZ", "input": "80维XGBoost+事件后处理", "result": "eval 75.00%；16.86误报/h", "status": "开发基准", "main_issue": "短事件仅53.70%，高误报" },
+        { "route": "460维候选+二级确认", "dataset": "TUSZ", "input": "2s/5s、时序/空间特征；二级模型", "result": "候选93.89%/199.25误报/h；确认77.22%/30.97误报/h", "status": "保留实验分支", "main_issue": "候选爆炸、确认牺牲灵敏度" },
+        { "route": "Ceribell式负荷/分层通知", "dataset": "TUSZ v4-v12", "input": "10/30/90% tiers、滞回、冷却、持续时间", "result": "多轮受控拒绝；高灵敏度点伴随约139误报/h", "status": "输出框架保留", "main_issue": "输出优化不能修复检测器" },
+        { "route": "独立tier heads细搜索", "dataset": "TUSZ v13-v15", "input": "OOF tier heads+persistence+细网格", "result": "v15 dev因bias超0.00032、tier30少0.01037而拒绝", "status": "受控拒绝", "main_issue": "工作点脆弱，尚无确认性eval" },
+        { "route": "train-only nested OOF", "dataset": "TUSZ v16", "input": "5×4患者嵌套OOF；54联合候选", "result": "单fold 30.57min/4.55GiB；尚无性能指标", "status": "工程门禁中", "main_issue": "正式运行被RAM阻断，two-fold未通过" }
+      ],
+      "tusz_milestones": [
+        { "stage": "baseline80", "design": "80维官方train/dev/eval基线", "evidence": "eval 75.00%，16.86误报/h；≤10s仅53.70%", "decision": "保留基准，不临床声明" },
+        { "stage": "TUAR fine gate", "design": "伪迹分数细门控", "evidence": "灵敏度不变；误报仅降低0.47/h", "decision": "不作为主要优化方向" },
+        { "stage": "460D confirmation", "design": "多尺度/时空特征+二级确认", "evidence": "候选93.89%/199.25/h；确认77.22%/30.97/h", "decision": "保留实验分支" },
+        { "stage": "v4-v7", "design": "负荷tier、滞回、冷却、短事件策略", "evidence": "事件灵敏度约90.85%，误报约139/h", "decision": "拒绝性能点，保留输出思想" },
+        { "stage": "v8-v12", "design": "软占用、OOF难负例、直接概率历史", "evidence": "MAE/bias/tier灵敏度/误报不能同时过门", "decision": "dev拒绝，不读eval" },
+        { "stage": "v13-v14", "design": "独立tier heads+persistence", "evidence": "tier30 AUC0.8139；联合配置无可行解", "decision": "继续细化tier10网格" },
+        { "stage": "v15", "design": "tier10细搜索、376个train OOF可行配置", "evidence": "dev bias超限0.00032；tier30灵敏度低于下限", "decision": "受控拒绝，不读eval" },
+        { "stage": "v16", "design": "train-only 5×4 nested OOF、来源冻结、资源门禁", "evidence": "单fold实测通过；正式五折RAM失败；two-fold待执行", "decision": "当前主线，先通过资源门禁" }
+      ],
+      "problem_register": [
+        { "problem": "短事件漏检", "evidence": "TUSZ≤10s 53.70%；30s以上约86%–88%", "impact": "事件灵敏度受短事件占比显著影响", "optimization": "2s/5s证据头、episode-aware采样、按时长分层验收" },
+        { "problem": "窗口指标与事件指标错位", "evidence": "TUEP AUC/AP/F1上升但事件灵敏度下降、误报上升", "impact": "单看窗口指标会选择错误模型", "optimization": "将事件匹配、延迟和误报/h纳入选择目标" },
+        { "problem": "候选爆炸", "evidence": "460维候选199.25误报/h，确认后仍30.97/h", "impact": "二级模型吞吐和报警负担不可接受", "optimization": "患者/episode难负例、分层阈值、限制候选密度" },
+        { "problem": "伪迹收益证据不足", "evidence": "CHB suppression=0；TUSZ仅改善0.47/h", "impact": "硬门控可能漏掉真实发作且收益小", "optimization": "目标域误报复核、软融合、非劣灵敏度门" },
+        { "problem": "事件定义敏感", "evidence": "短事件忽略/合并后灵敏度提高但误报约139/h", "impact": "可能得到表面优秀但不可部署结果", "optimization": "冻结真值合并、短事件和通知匹配协议" },
+        { "problem": "患者异质性与误报集中", "evidence": "逐患者/记录诊断显示明显集中趋势", "impact": "总体均值掩盖失败患者", "optimization": "patient-cluster bootstrap、逐记录误报分类" },
+        { "problem": "验证泄漏", "evidence": "早期dev/eval多轮查看；CHB测试集再使用", "impact": "泛化性能可能被高估", "optimization": "v16 train-only nested OOF；冻结后再确认" },
+        { "problem": "RAM工程阻断", "evidence": "正式v16在outer0分配157MiB失败；16GB主机外部竞争", "impact": "无v16真实性能，460维更不可控", "optimization": "进程隔离、内存门禁、整数ID、memmap/external-memory" }
+      ],
+      "priority_actions": [
+        { "priority": "P0-1", "action": "完成v16 outer0/1隔离资源门禁", "acceptance": "启动≥7GiB；worker≤9GiB；运行可用≥1GiB；父残留≤512MiB", "why_now": "正式五折曾因RAM失败，当前尚无v16性能" },
+        { "priority": "P0-2", "action": "运行正式5-fold train-only nested OOF", "acceptance": "每fold 42 fits、29 audits、无dev/eval访问、协议冻结通过", "why_now": "先建立可信80维主线" },
+        { "priority": "P1-1", "action": "生成患者/记录/事件级误报诊断", "acceptance": "报告误报集中度、前20高误报记录及误报类型", "why_now": "决定误报来自伪迹、正常变异还是阈值/状态机" },
+        { "priority": "P1-2", "action": "短事件多尺度证据分支", "acceptance": "≤10s、10–30s、30–60s、>60s分别报告；整体误报不得恶化", "why_now": "短事件是已证实主要漏检群体" },
+        { "priority": "P1-3", "action": "patient/episode级OOF难负例挖掘", "acceptance": "nested outer OOF中误报/h下降且事件灵敏度非劣", "why_now": "全局窗口采样未解决集中误报" },
+        { "priority": "P1-4", "action": "伪迹模型改为诊断/软融合", "acceptance": "目标域误报复核；事件灵敏度非劣；证明增量收益", "why_now": "现有硬门控收益不足且因果证据缺失" },
+        { "priority": "P2-1", "action": "460维内存工程化并独立预注册", "acceptance": "整数ID、分块数据、每fold新进程；启动可用内存建议≥24GiB", "why_now": "460维预计14–20GiB峰值，不能混入80维主线" },
+        { "priority": "P3-1", "action": "冻结后确认性验证", "acceptance": "事件/误报/占空比/延迟/负荷/患者簇CI全量报告", "why_now": "只有冻结后结果才支持泛化判断" }
+      ]
+    },
+    "accessIssues": []
+  },
+  "sources": [
+    {
+      "id": "evidence_summary",
+      "label": "当前算法实验路径证据摘要",
+      "path": "output/report/当前算法实验路径证据摘要.md",
+      "query": {
+        "description": "从现有正式报告、metrics.json、comparison_report.md 和 v16 工程报告抽取并核对的汇总证据。",
+        "executed_at": "2026-08-14T12:00:00+08:00",
+        "language": "zh-CN",
+        "metric_definitions": ["事件灵敏度", "误报/小时", "报警占空比", "连续负荷MAE与bias", "峰值RSS"]
+      }
+    },
+    {
+      "id": "report_snapshot_sql",
+      "label": "便携报告数值快照",
+      "path": "output/report/当前算法实验路径快照.sql",
+      "query": {
+        "engine": "portable-sql",
+        "sql": "WITH metric_facts(dataset, metric, value, unit, evidence_type) AS (SELECT * FROM (VALUES ('CHB-MIT','optimized_event_sensitivity',0.928571,'ratio','experiment'),('TUSZ v16','one_outer_fold_peak_rss',4.55,'GiB','measured'),('TUSZ 460D','worker_peak_high',20.0,'GiB','estimate')) AS v(dataset,metric,value,unit,evidence_type)) SELECT * FROM metric_facts",
+        "description": "便携版报告的数值来源声明；完整事实及原始文件索引见同目录证据摘要。",
+        "executed_at": "2026-08-14T12:00:00+08:00"
+      }
+    }
+  ]
+}

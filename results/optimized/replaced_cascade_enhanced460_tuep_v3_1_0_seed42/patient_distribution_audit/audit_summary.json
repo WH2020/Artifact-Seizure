@@ -1,0 +1,282 @@
+{
+  "audit_type": "diagnostic_only_no_test_tuning",
+  "targets": [
+    "tuep::aaaaaoom",
+    "tuep::aaaaaooo",
+    "tuep::aaaaapkm"
+  ],
+  "reference_patients": [
+    "tuep::aaaaamoa",
+    "tuep::aaaaandx",
+    "tuep::aaaaaovm"
+  ],
+  "reference_selection": "metadata-only standardized nearest profiles",
+  "train_positive_patients": [
+    "tuep::aaaaabhz",
+    "tuep::aaaaaewf",
+    "tuep::aaaaajat",
+    "tuep::aaaaakvr",
+    "tuep::aaaaamhb",
+    "tuep::aaaaamoa",
+    "tuep::aaaaamuy",
+    "tuep::aaaaandx",
+    "tuep::aaaaaovm"
+  ],
+  "base_npz": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+  "base_feature_schema_id": "ceribell8_robust80_v1",
+  "enhanced_feature_schema_id": "ceribell8_temporal_spatial460_v1",
+  "enhanced_rebuild": "deterministic per-record 2s/5s causal mean/std plus spatial summaries",
+  "feature_windows_verified": 2256359,
+  "raw_data_root": "Z:\\TUH_EEG\\TUEP\\v3.1.0",
+  "raw_audit_status": "completed",
+  "raw_signal_rows": 72,
+  "raw_annotation_events": 26,
+  "raw_failures": 0,
+  "raw_patient_summary": [
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "raw_records": 4,
+      "channel_record_rows": 32,
+      "raw_annotation_events": 4,
+      "near_full_record_annotation_events": 3,
+      "annotation_duration_p50_seconds": 600.6204499999999,
+      "robust_range_median_uv": 71.1072328867458,
+      "robust_range_max_uv": 143.55295486312446,
+      "rms_median_uv": 22.74428961360308,
+      "rms_max_uv": 84.73728691381736,
+      "maximum_absolute_over_1000uv_ratio": 0.0008319467554076539,
+      "maximum_source_saturation_ratio": 0.0,
+      "maximum_zero_ratio": 0.006551825677267373,
+      "nonfinite_samples": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "raw_records": 4,
+      "channel_record_rows": 32,
+      "raw_annotation_events": 21,
+      "near_full_record_annotation_events": 0,
+      "annotation_duration_p50_seconds": 14.966799999999992,
+      "robust_range_median_uv": 82.33799290444655,
+      "robust_range_max_uv": 317.38922537919245,
+      "rms_median_uv": 55.05533634267012,
+      "rms_max_uv": 117.00559305787688,
+      "maximum_absolute_over_1000uv_ratio": 0.0023333506655574044,
+      "maximum_source_saturation_ratio": 0.0,
+      "maximum_zero_ratio": 0.007943877551020408,
+      "nonfinite_samples": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "raw_records": 1,
+      "channel_record_rows": 8,
+      "raw_annotation_events": 1,
+      "near_full_record_annotation_events": 0,
+      "annotation_duration_p50_seconds": 10.023799999999994,
+      "robust_range_median_uv": 123.81024079103977,
+      "robust_range_max_uv": 165.80533597827082,
+      "rms_median_uv": 68.9259429782741,
+      "rms_max_uv": 218.02929168354248,
+      "maximum_absolute_over_1000uv_ratio": 0.00611328125,
+      "maximum_source_saturation_ratio": 0.0004969618055555555,
+      "maximum_zero_ratio": 0.005264756944444444,
+      "nonfinite_samples": 0
+    }
+  ],
+  "shift_summary": [
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "feature_dimension": 80,
+      "positive_windows": 1814,
+      "median_absolute_z_shift": 0.9003706572161367,
+      "p95_absolute_z_shift": 1.5604244820705695,
+      "maximum_absolute_z_shift": 1.942712699483763,
+      "features_abs_z_ge_2": 0,
+      "features_abs_z_ge_3": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "feature_dimension": 80,
+      "positive_windows": 375,
+      "median_absolute_z_shift": 0.5172744738170185,
+      "p95_absolute_z_shift": 1.2584377672316036,
+      "maximum_absolute_z_shift": 1.51918598533466,
+      "features_abs_z_ge_2": 0,
+      "features_abs_z_ge_3": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "feature_dimension": 80,
+      "positive_windows": 10,
+      "median_absolute_z_shift": 0.6832043124761923,
+      "p95_absolute_z_shift": 2.202478077316699,
+      "maximum_absolute_z_shift": 2.5980783199119126,
+      "features_abs_z_ge_2": 8,
+      "features_abs_z_ge_3": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "feature_dimension": 460,
+      "positive_windows": 1814,
+      "median_absolute_z_shift": 0.7859524405517675,
+      "p95_absolute_z_shift": 1.605547803900787,
+      "maximum_absolute_z_shift": 2.5539489565502276,
+      "features_abs_z_ge_2": 5,
+      "features_abs_z_ge_3": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "feature_dimension": 460,
+      "positive_windows": 375,
+      "median_absolute_z_shift": 0.44202737136615866,
+      "p95_absolute_z_shift": 1.3137090729595056,
+      "maximum_absolute_z_shift": 1.7091658870521949,
+      "features_abs_z_ge_2": 0,
+      "features_abs_z_ge_3": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "feature_dimension": 460,
+      "positive_windows": 10,
+      "median_absolute_z_shift": 0.5729157823544064,
+      "p95_absolute_z_shift": 2.0578443942448343,
+      "maximum_absolute_z_shift": 2.7512614964260855,
+      "features_abs_z_ge_2": 26,
+      "features_abs_z_ge_3": 0
+    }
+  ],
+  "within_patient_separation_summary": [
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "feature_dimension": 80,
+      "positive_windows": 1814,
+      "negative_windows": 39274,
+      "median_absolute_positive_negative_difference": 0.5800204146636846,
+      "p95_absolute_positive_negative_difference": 1.4121699364279212,
+      "maximum_absolute_positive_negative_difference": 1.5392979119300771,
+      "features_absolute_difference_ge_1": 17,
+      "features_absolute_difference_ge_2": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "feature_dimension": 80,
+      "positive_windows": 375,
+      "negative_windows": 33666,
+      "median_absolute_positive_negative_difference": 0.23324361096565643,
+      "p95_absolute_positive_negative_difference": 0.7743415762461054,
+      "maximum_absolute_positive_negative_difference": 0.9334786059724424,
+      "features_absolute_difference_ge_1": 0,
+      "features_absolute_difference_ge_2": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "feature_dimension": 80,
+      "positive_windows": 10,
+      "negative_windows": 29221,
+      "median_absolute_positive_negative_difference": 0.627516016039289,
+      "p95_absolute_positive_negative_difference": 1.536770811397316,
+      "maximum_absolute_positive_negative_difference": 1.8866989668832805,
+      "features_absolute_difference_ge_1": 23,
+      "features_absolute_difference_ge_2": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "feature_dimension": 460,
+      "positive_windows": 1814,
+      "negative_windows": 39274,
+      "median_absolute_positive_negative_difference": 0.6012927002928752,
+      "p95_absolute_positive_negative_difference": 1.4535273756583988,
+      "maximum_absolute_positive_negative_difference": 1.7679867020431872,
+      "features_absolute_difference_ge_1": 92,
+      "features_absolute_difference_ge_2": 0
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "feature_dimension": 460,
+      "positive_windows": 375,
+      "negative_windows": 33666,
+      "median_absolute_positive_negative_difference": 0.23272463649038294,
+      "p95_absolute_positive_negative_difference": 0.7625204278195962,
+      "maximum_absolute_positive_negative_difference": 1.0262151391609795,
+      "features_absolute_difference_ge_1": 3,
+      "features_absolute_difference_ge_2": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "feature_dimension": 460,
+      "positive_windows": 10,
+      "negative_windows": 29221,
+      "median_absolute_positive_negative_difference": 0.5466028699268372,
+      "p95_absolute_positive_negative_difference": 1.5521163454191773,
+      "maximum_absolute_positive_negative_difference": 2.1438276427613796,
+      "features_absolute_difference_ge_1": 98,
+      "features_absolute_difference_ge_2": 1
+    }
+  ],
+  "model_weighted_patient_summary": [
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "model": "candidate_model",
+      "feature_dimension": 80,
+      "importance_gain_total": 573718.264831543,
+      "importance_weighted_absolute_train_shift": 0.9966151593569785,
+      "importance_weighted_absolute_positive_negative_difference": 0.5759521716190534,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.47374723794559803,
+      "top20_gain_features_with_absolute_difference_ge_1": 1
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "model": "candidate_model",
+      "feature_dimension": 80,
+      "importance_gain_total": 573718.264831543,
+      "importance_weighted_absolute_train_shift": 0.8835082287818321,
+      "importance_weighted_absolute_positive_negative_difference": 0.32911616389587334,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.23405370643447526,
+      "top20_gain_features_with_absolute_difference_ge_1": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "model": "candidate_model",
+      "feature_dimension": 80,
+      "importance_gain_total": 573718.264831543,
+      "importance_weighted_absolute_train_shift": 0.9461342942234292,
+      "importance_weighted_absolute_positive_negative_difference": 0.5756331267852142,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.44120934875356704,
+      "top20_gain_features_with_absolute_difference_ge_1": 3
+    },
+    {
+      "patient_id": "tuep::aaaaaoom",
+      "model": "confirmation_model",
+      "feature_dimension": 460,
+      "importance_gain_total": 44141.68605995178,
+      "importance_weighted_absolute_train_shift": 1.0096352940708162,
+      "importance_weighted_absolute_positive_negative_difference": 0.6935917165500267,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.6860882213975434,
+      "top20_gain_features_with_absolute_difference_ge_1": 1
+    },
+    {
+      "patient_id": "tuep::aaaaaooo",
+      "model": "confirmation_model",
+      "feature_dimension": 460,
+      "importance_gain_total": 44141.68605995178,
+      "importance_weighted_absolute_train_shift": 0.9441874198393213,
+      "importance_weighted_absolute_positive_negative_difference": 0.4054547768691867,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.43233180092645074,
+      "top20_gain_features_with_absolute_difference_ge_1": 0
+    },
+    {
+      "patient_id": "tuep::aaaaapkm",
+      "model": "confirmation_model",
+      "feature_dimension": 460,
+      "importance_gain_total": 44141.68605995178,
+      "importance_weighted_absolute_train_shift": 0.8914631475504672,
+      "importance_weighted_absolute_positive_negative_difference": 0.5524186371642378,
+      "top20_gain_feature_median_absolute_positive_negative_difference": 0.4498717251331871,
+      "top20_gain_features_with_absolute_difference_ge_1": 3
+    }
+  ],
+  "limitations": [
+    "percentiles use deterministic stride sampling when a group exceeds the sample limit",
+    "feature shift is evidence of distribution difference, not proof of physiological cause",
+    "test data is used only for post-hoc diagnosis and not for parameter selection"
+  ]
+}

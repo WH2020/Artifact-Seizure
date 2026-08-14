@@ -1,0 +1,43 @@
+{
+  "data_fingerprints": {
+    "artifact_training": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_tuar_v3_0_1_ceribell8_excluding_tuep_overlap_holdout\\artifact_training.json",
+      "sha256": "38b058fe8b52f74066170c0ee66ceb0178631f9ab09844b464050b284b059af8",
+      "size_bytes": 8468
+    },
+    "candidate_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+      "sha256": "a4a5c056cb83026d7b4dda42b5bb190e046549107b8b55bc6979ce67b6940ff1",
+      "size_bytes": 661966445
+    },
+    "confirmation_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_temporal_spatial460_windows.npz",
+      "sha256": "3751686d44491c62c5e1d3c97351ec025951a57ecabf81dc9cb1720576a5b18b",
+      "size_bytes": 3696129581
+    },
+    "enhanced_training": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\event_balanced_confirmation_tuep_v3_1_0_seed42\\enhanced_single_training.json",
+      "sha256": "7eb798c3b78b0367def950b8ffd49a7d1944ece900dc49304cb6f5bd2dd55970",
+      "size_bytes": 3477
+    },
+    "split_indices": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+      "sha256": "ffb04f0fe03bb673c6dafa95ed5dda275e2dbc1d84cbd54073eb0f36062f8c65",
+      "size_bytes": 3416637
+    }
+  },
+  "experiment": "80-D candidate + independently trained 460-D confirmation + filtered TUAR artifact gate",
+  "format_version": 1,
+  "selected_alarm_config": {
+    "artifact_suppression": 0.75,
+    "merge_gap_seconds": 5.0,
+    "min_alarm_seconds": 1.0,
+    "refractory_seconds": 60.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.05,
+    "vote_window": 5,
+    "votes_required": 3
+  },
+  "selected_candidate_threshold": 0.02,
+  "selection_policy": "candidate threshold, alarm threshold, voting and artifact suppression selected on TUEP validation only; test evaluated once"
+}

@@ -1,0 +1,19 @@
+{
+  "event_table_count": 360,
+  "metric_match": true,
+  "passed": true,
+  "probability_match": true,
+  "recomputed_event": {
+    "alarm_duty_cycle": 0.030218519789803392,
+    "censored_alarms": 221,
+    "detected_events": 270,
+    "event_sensitivity": 0.75,
+    "events": 360,
+    "false_alarms": 2055,
+    "false_alarms_per_hour": 16.855548869619902,
+    "median_detection_latency_seconds": 3.787649999999985,
+    "missed_events": 90,
+    "nonseizure_hours": 121.91830808333333
+  },
+  "saved_event_count": 360
+}

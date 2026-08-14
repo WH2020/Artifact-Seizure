@@ -1,0 +1,30 @@
+{
+  "gated_event": {
+    "alarm_duty_cycle": 0.02796144218054684,
+    "censored_alarms": 224,
+    "detected_events": 270,
+    "event_sensitivity": 0.75,
+    "events": 360,
+    "false_alarms": 1998,
+    "false_alarms_per_hour": 16.388022696593946,
+    "median_detection_latency_seconds": 3.8781999999999925,
+    "missed_events": 90,
+    "nonseizure_hours": 121.91830808333333
+  },
+  "gated_event_match": true,
+  "passed": true,
+  "probability_match": true,
+  "ungated_event": {
+    "alarm_duty_cycle": 0.030218519789803392,
+    "censored_alarms": 221,
+    "detected_events": 270,
+    "event_sensitivity": 0.75,
+    "events": 360,
+    "false_alarms": 2055,
+    "false_alarms_per_hour": 16.855548869619902,
+    "median_detection_latency_seconds": 3.787649999999985,
+    "missed_events": 90,
+    "nonseizure_hours": 121.91830808333333
+  },
+  "ungated_event_match": true
+}

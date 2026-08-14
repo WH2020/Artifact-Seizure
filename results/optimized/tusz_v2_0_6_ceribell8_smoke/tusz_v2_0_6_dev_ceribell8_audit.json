@@ -1,0 +1,73 @@
+{
+  "channel_order": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2"
+  ],
+  "data_root": "\\\\192.168.31.24\\home\\TUH_EEG\\TUSZ\\v2.0.6\\edf",
+  "dataset": "TUSZ v2.0.6",
+  "discovered_records": 2203,
+  "discovery_anomalies": [],
+  "feature_dim": 80,
+  "feature_schema_id": "ceribell8_robust80_v1",
+  "format_version": 1,
+  "invalid_annotation_rows": 0,
+  "limit_records": 1,
+  "montage_counts": {
+    "02_tcp_le": 1
+  },
+  "outputs": {
+    "audit": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_smoke\\tusz_v2_0_6_dev_ceribell8_audit.json",
+    "durations": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_smoke\\tusz_v2_0_6_dev_ceribell8_durations.json",
+    "windows": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_smoke\\tusz_v2_0_6_dev_ceribell8_windows.npz"
+  },
+  "positive_patient_ids": [
+    "tusz::aaaaaajy"
+  ],
+  "positive_patients": 1,
+  "positive_windows": 1230,
+  "raw_seizure_rows": 7,
+  "records": [
+    {
+      "annotation": {
+        "annotation_anomalies": [],
+        "annotation_duration_seconds": 1750.0,
+        "duration_difference_seconds": 0.0,
+        "edf_duration_seconds": 1750.0,
+        "events_clipped_to_edf": 0,
+        "raw_label_counts": {
+          "seiz": 7
+        },
+        "raw_seizure_rows": 7,
+        "valid_merged_events": 7,
+        "windowized_events": 7
+      },
+      "duration_seconds": 1750.0,
+      "edf_relative_path": "dev/aaaaaajy/s001_2003/02_tcp_le/aaaaaajy_s001_t000.edf",
+      "feature_sha256": "02be60e2539baa54b73853eecae4c10167c1a6a24ccf6c4827f506e033b7c125",
+      "patient_id": "tusz::aaaaaajy",
+      "positive_windows": 1230,
+      "record_id": "s001_2003::02_tcp_le::aaaaaajy_s001_t000.edf",
+      "source_montage": "02_tcp_le",
+      "source_sampling_rate_hz": 250.0,
+      "split": "dev",
+      "staging_reused": false,
+      "windows": 1750
+    }
+  ],
+  "retained_windows": 1750,
+  "selected_records": 1,
+  "source_sampling_rate_counts": {
+    "250.0": 1
+  },
+  "split": "dev",
+  "target_sampling_rate_hz": 256,
+  "valid_merged_events": 7,
+  "window_seconds": 1.0,
+  "windowized_events": 7
+}

@@ -1,0 +1,26 @@
+{
+  "artifact_calibrator": {
+    "fitted": true,
+    "intercept": -0.9140897967237994,
+    "slope": 0.6482782946750101
+  },
+  "artifact_feature_schema_id": "ceribell8_robust80_v1",
+  "artifact_model_available": true,
+  "artifact_suppression": 0.75,
+  "candidate_calibrator": {
+    "fitted": true,
+    "intercept": -3.345599442649604,
+    "slope": 0.7032598995232616
+  },
+  "candidate_threshold": 0.02,
+  "confirmation_calibrator": {
+    "fitted": true,
+    "intercept": -2.9900075247276745,
+    "slope": 0.9195937080050235
+  },
+  "decision_threshold": 0.5,
+  "detector_type": "two_stage_cascade",
+  "feature_schema_id": "ceribell8_temporal_spatial460_v1",
+  "format_version": 1,
+  "seizure_override_threshold": 0.9
+}

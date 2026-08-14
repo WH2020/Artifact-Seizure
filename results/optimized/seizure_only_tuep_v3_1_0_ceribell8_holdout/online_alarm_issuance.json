@@ -1,0 +1,107 @@
+{
+  "alarm_config": {
+    "artifact_suppression": 0.0,
+    "merge_gap_seconds": 0.0,
+    "min_alarm_seconds": 1.0,
+    "refractory_seconds": 30.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.015,
+    "vote_window": 1,
+    "votes_required": 1
+  },
+  "analysis_type": "strict online final-alarm issuance-time correction",
+  "early_detection_tolerance_seconds": 30.0,
+  "input_fingerprints": {
+    "contracts_source": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\contracts.py",
+      "sha256": "9484dbb90c1f920a66c05083f89559df30a44a3eac8a21d5b8dc168509bf91a0",
+      "size_bytes": 3770
+    },
+    "detector_metadata": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_tuep_v3_1_0_ceribell8_holdout\\detector.json",
+      "sha256": "197ae904121dde4ed48a0bd013b9942217fa4355f0ab8888b8b6f67f2c58daba",
+      "size_bytes": 614
+    },
+    "metrics_source": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\metrics.py",
+      "sha256": "5768b1372015d16f8fdaf9dca849242c60a5a7f24101dd50901dbd1773276aae",
+      "size_bytes": 10625
+    },
+    "modeling_source": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\modeling.py",
+      "sha256": "f6d05cdaddcaa1ffdc9a3b6af097691bb5ccfa3452828a89b1c6e81a71475c22",
+      "size_bytes": 5396
+    },
+    "postprocessing_source": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\postprocessing.py",
+      "sha256": "992c9a16f9b5694b64c1ce4f4ee595e7dd6d1cf4f23de5ac436d2777d14c09ff",
+      "size_bytes": 8143
+    },
+    "record_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_durations.json",
+      "sha256": "298ea9473ae9b5649f3a0d09edcd6d7365a8de78af1b1367dcb2ae0793a4afa4",
+      "size_bytes": 209087
+    },
+    "seizure_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+      "sha256": "a4a5c056cb83026d7b4dda42b5bb190e046549107b8b55bc6979ce67b6940ff1",
+      "size_bytes": 661966445
+    },
+    "seizure_model": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_tuep_v3_1_0_ceribell8_holdout\\seizure_model.ubj",
+      "sha256": "bebb0cc0ec3fb4c3ddec96a966e38566357c307a9a610ff1488a8d80109029f1",
+      "size_bytes": 350698
+    },
+    "source": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\evaluate_online_alarm_issuance.py",
+      "sha256": "97431b7dd341896d68f0f46ecc21ccf6250638af56646a277eb4a531432a24b5",
+      "size_bytes": 10139
+    },
+    "split_indices": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_tuep_v3_1_0_ceribell8_holdout\\seizure_split_indices.npz",
+      "sha256": "ffb04f0fe03bb673c6dafa95ed5dda275e2dbc1d84cbd54073eb0f36062f8c65",
+      "size_bytes": 3416637
+    }
+  },
+  "issuance_time_rule": "Each finalized alarm interval is shifted by window_seconds, then cropped to its record duration and empty intervals are dropped.",
+  "scope": "Applies only to the saved final configuration min_alarm_seconds=1 and merge_gap_seconds=0; not a general future-confirmation state machine.",
+  "test": {
+    "alarms_after_issuance_correction": 5134,
+    "alarms_before_issuance_correction": 5141,
+    "alarms_dropped_after_record_end": 7,
+    "boundary_issuance_policy": "Reported separately and excluded from interval false-alarm and duty-cycle metrics because no positive observation duration remains after record end.",
+    "boundary_issuances_without_observable_duration": 7,
+    "event": {
+      "alarm_duty_cycle": 0.09392512734967913,
+      "censored_alarms": 8,
+      "detected_events": 13,
+      "event_sensitivity": 0.5,
+      "events": 26,
+      "false_alarms": 5113,
+      "false_alarms_per_hour": 63.43978548730639,
+      "median_detection_latency_seconds": 1.0,
+      "missed_events": 13,
+      "nonseizure_hours": 80.59611111111111
+    }
+  },
+  "validation": {
+    "alarms_after_issuance_correction": 6522,
+    "alarms_before_issuance_correction": 6530,
+    "alarms_dropped_after_record_end": 8,
+    "boundary_issuance_policy": "Reported separately and excluded from interval false-alarm and duty-cycle metrics because no positive observation duration remains after record end.",
+    "boundary_issuances_without_observable_duration": 8,
+    "event": {
+      "alarm_duty_cycle": 0.027564817396152772,
+      "censored_alarms": 42,
+      "detected_events": 79,
+      "event_sensitivity": 0.8229166666666666,
+      "events": 96,
+      "false_alarms": 6401,
+      "false_alarms_per_hour": 47.23675363649781,
+      "median_detection_latency_seconds": 2.0,
+      "missed_events": 17,
+      "nonseizure_hours": 135.5088888888889
+    }
+  },
+  "window_seconds": 1.0
+}

@@ -1,1 +1,30 @@
 .worktrees/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local experiment scratch space
+tmp/
+
+# Large generated datasets, feature matrices, predictions and model binaries
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.ubj
+*.xgb
+*.bst
+*.onnx
+
+# Raw EEG data and transient logs stay outside source control
+*.edf
+*.log
+*.pid

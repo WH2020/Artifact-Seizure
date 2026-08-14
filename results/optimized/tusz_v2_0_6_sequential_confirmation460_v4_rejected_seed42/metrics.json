@@ -1,0 +1,275 @@
+{
+  "candidate_rows": {
+    "dev_all": {
+      "candidate_runs": 82725,
+      "ignored_short_event_rows": 221,
+      "negative_rows": 213990,
+      "patients": 53,
+      "positive_rows": 17202,
+      "rows": 231413
+    },
+    "train_sampled": {
+      "candidate_runs": 24753,
+      "ignored_short_event_rows": 0,
+      "negative_rows": 20686,
+      "patients": 528,
+      "positive_rows": 26313,
+      "rows": 46999
+    }
+  },
+  "dev_event_marker_constraint": {
+    "false_alarms_per_hour_ceiling": 127.90309747438356,
+    "grid": [
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13910593780249253,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78236,
+          "false_alarms_per_hour": 182.7187106776908,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.0
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13910593780249253,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78236,
+          "false_alarms_per_hour": 182.7187106776908,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.001
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13910593780249253,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78236,
+          "false_alarms_per_hour": 182.7187106776908,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.002
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13910204533375098,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78232,
+          "false_alarms_per_hour": 182.70936875271113,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.005
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1387964865375404,
+          "censored_alarms": 4041,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 77925,
+          "false_alarms_per_hour": 181.9923760105202,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.01
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13163396804063354,
+          "censored_alarms": 3865,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 71828,
+          "false_alarms_per_hour": 167.75294686023284,
+          "median_detection_latency_seconds": -19.564200000000028,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.02
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.07799077303947384,
+          "censored_alarms": 2937,
+          "detected_events": 419,
+          "event_sensitivity": 0.9269911504424779,
+          "events": 452,
+          "false_alarms": 38436,
+          "false_alarms_per_hour": 89.76655712980883,
+          "median_detection_latency_seconds": -5.414700000000039,
+          "missed_events": 33,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.05
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.03072921125411895,
+          "censored_alarms": 1756,
+          "detected_events": 343,
+          "event_sensitivity": 0.7588495575221239,
+          "events": 452,
+          "false_alarms": 15454,
+          "false_alarms_per_hour": 36.0925271590193,
+          "median_detection_latency_seconds": 4.744800000000055,
+          "missed_events": 109,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00391192089995057,
+          "censored_alarms": 497,
+          "detected_events": 177,
+          "event_sensitivity": 0.3915929203539823,
+          "events": 452,
+          "false_alarms": 3093,
+          "false_alarms_per_hour": 7.223643490542687,
+          "median_detection_latency_seconds": 11.030299999999897,
+          "missed_events": 275,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00031399247848391175,
+          "censored_alarms": 138,
+          "detected_events": 59,
+          "event_sensitivity": 0.13053097345132744,
+          "events": 452,
+          "false_alarms": 307,
+          "false_alarms_per_hour": 0.7169927421909489,
+          "median_detection_latency_seconds": 15.409700000000043,
+          "missed_events": 393,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 2,
+          "event_sensitivity": 0.004424778761061947,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": 28.969750000000005,
+          "missed_events": 450,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.5
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.7
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1772770277778
+        },
+        "threshold": 0.9
+      }
+    ],
+    "maximum_sensitivity_loss": 0.02,
+    "minimum_false_alarm_reduction": 0.3,
+    "sensitivity_floor": 0.9556637168141593,
+    "source_candidate_metrics": {
+      "alarm_duty_cycle": 0.13910593780249253,
+      "censored_alarms": 4048,
+      "detected_events": 441,
+      "event_sensitivity": 0.9756637168141593,
+      "events": 452,
+      "false_alarms": 78236,
+      "false_alarms_per_hour": 182.7187106776908,
+      "median_detection_latency_seconds": -21.083000000000027,
+      "missed_events": 11,
+      "nonseizure_hours": 428.1772770277778
+    }
+  },
+  "eval_accessed": false,
+  "feature_dim": 460,
+  "feature_schema_id": "candidate_sequential_causal_temporal_spatial460_v1",
+  "format_version": 1,
+  "reason": "no threshold met both event sensitivity retention and false-alarm reduction constraints",
+  "sampling": {
+    "ignored_rows": 890,
+    "negative_patients": 525,
+    "negative_rows": 20686,
+    "negative_rows_per_patient_cap": 50,
+    "negative_rows_per_patient_max": 50,
+    "negative_rows_per_patient_min": 1,
+    "positive_events": 1561,
+    "positive_rows": 26313,
+    "positive_rows_per_event_cap": 20,
+    "positive_rows_per_event_max": 20,
+    "positive_rows_per_event_min": 1
+  },
+  "status": "rejected_on_dev",
+  "target_policy": {
+    "ignored": "exact merged event duration <= 10s",
+    "positive": "exact merged event duration > 10s"
+  },
+  "training_weight_sums": {
+    "negative": 23499.5,
+    "positive": 23499.499999999996
+  }
+}

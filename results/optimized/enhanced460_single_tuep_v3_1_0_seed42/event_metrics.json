@@ -1,0 +1,70 @@
+{
+  "experiment": "independent 460-D seizure model",
+  "selected_alarm_config": {
+    "artifact_suppression": 0.0,
+    "merge_gap_seconds": 0.0,
+    "min_alarm_seconds": 3.0,
+    "refractory_seconds": 30.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.2,
+    "vote_window": 3,
+    "votes_required": 3
+  },
+  "selection_policy": "operating point selected on TUEP validation only; test evaluated once",
+  "test": {
+    "alarms": 194,
+    "event": {
+      "alarm_duty_cycle": 0.005569609782661143,
+      "censored_alarms": 8,
+      "detected_events": 3,
+      "event_sensitivity": 0.11538461538461539,
+      "events": 26,
+      "false_alarms": 183,
+      "false_alarms_per_hour": 2.2705810178324017,
+      "median_detection_latency_seconds": 150.0,
+      "missed_events": 23,
+      "nonseizure_hours": 80.59611111111111
+    },
+    "window": {
+      "f1": 0.10655450403084471,
+      "false_negatives": 1743,
+      "false_positives": 5904,
+      "precision": 0.07169811320754717,
+      "sensitivity": 0.2073669849931787,
+      "specificity": 0.9796516236653271,
+      "true_negatives": 284242,
+      "true_positives": 456
+    }
+  },
+  "test_probability_quantiles": [
+    0.004147742560883532,
+    0.06093126374711114,
+    0.2957861190698502,
+    0.5621261579355696
+  ],
+  "validation": {
+    "alarms": 53,
+    "event": {
+      "alarm_duty_cycle": 0.00045712458387313663,
+      "censored_alarms": 1,
+      "detected_events": 18,
+      "event_sensitivity": 0.1875,
+      "events": 96,
+      "false_alarms": 34,
+      "false_alarms_per_hour": 0.25090604962364094,
+      "median_detection_latency_seconds": 7.0,
+      "missed_events": 78,
+      "nonseizure_hours": 135.5088888888889
+    },
+    "window": {
+      "f1": 0.11706006524659376,
+      "false_negatives": 3435,
+      "false_positives": 1166,
+      "precision": 0.20734194425560842,
+      "sensitivity": 0.08155080213903744,
+      "specificity": 0.9976098328932911,
+      "true_negatives": 486666,
+      "true_positives": 305
+    }
+  }
+}

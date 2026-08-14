@@ -1,0 +1,5399 @@
+{
+  "best_ineligible_candidate": {
+    "acceptance_checks": {
+      "absolute_burden_bias_at_most_0_015": false,
+      "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+      "burden_10pct_sensitivity_at_least_0_25": true,
+      "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+      "burden_30pct_sensitivity_at_least_0_061": true,
+      "burden_mae_at_most_0_060": false
+    },
+    "eligible": false,
+    "metrics": {
+      "burden_accuracy": {
+        "bias": 0.05766617544573499,
+        "mae": 0.06912223141739775,
+        "points": 1567972,
+        "rmse": 0.17249669099415776
+      },
+      "probability_diagnostics": {
+        "brier_score": 0.016637632086050964,
+        "log_loss": 0.07763926697730693,
+        "mean_negative_probability": 0.03451353549768571,
+        "mean_positive_probability": 0.1362813430812334,
+        "mean_probability": 0.03623525150670667,
+        "positive_rows": 26523,
+        "rows": 1567731
+      },
+      "tiers": {
+        "burden_10pct": {
+          "error_escalations_per_hour": 1.4648220759044168,
+          "median_crossing_latency_seconds": 0.0,
+          "predicted_crossings": 685,
+          "reference_sensitivity": 0.27325581395348836,
+          "truth_crossings": 172
+        },
+        "burden_30pct": {
+          "error_escalations_per_hour": 0.6290928664542479,
+          "median_crossing_latency_seconds": 3.5,
+          "predicted_crossings": 286,
+          "reference_sensitivity": 0.1518987341772152,
+          "truth_crossings": 79
+        },
+        "burden_90pct": {
+          "error_escalations_per_hour": 0.06887878099864028,
+          "median_crossing_latency_seconds": null,
+          "predicted_crossings": 30,
+          "reference_sensitivity": 0.0,
+          "truth_crossings": 10
+        }
+      }
+    },
+    "occupancy_threshold": 0.085,
+    "positive_weight_multiplier": 3.0
+  },
+  "eval_accessed": false,
+  "format_version": 2,
+  "sampling": {
+    "effective_negative_weight": 279919.67406887555,
+    "effective_positive_weight": 9580.325931124398,
+    "full_positive_rows": 118368,
+    "full_rows": 3277407,
+    "ignored_rows": 1037,
+    "maximum_rows_per_patient": 500,
+    "minimum_positive_rows_per_patient": 100,
+    "patients": 579,
+    "per_patient": [
+      {
+        "full_positive_rows": 590,
+        "full_rows": 3015,
+        "patient_id": "tusz::aaaaaaac",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 15,
+        "full_rows": 4600,
+        "patient_id": "tusz::aaaaaaag",
+        "sampled_positive_rows": 15,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1238,
+        "patient_id": "tusz::aaaaaaar",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1992,
+        "patient_id": "tusz::aaaaaaav",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1226,
+        "patient_id": "tusz::aaaaaabg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1294,
+        "patient_id": "tusz::aaaaaacc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 69,
+        "full_rows": 3792,
+        "patient_id": "tusz::aaaaaacz",
+        "sampled_positive_rows": 69,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1515,
+        "patient_id": "tusz::aaaaaaed",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1279,
+        "patient_id": "tusz::aaaaaafn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1504,
+        "patient_id": "tusz::aaaaaafs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1821,
+        "patient_id": "tusz::aaaaaagt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1436,
+        "patient_id": "tusz::aaaaaahc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1243,
+        "patient_id": "tusz::aaaaaaii",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2451,
+        "patient_id": "tusz::aaaaaajk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 7392,
+        "patient_id": "tusz::aaaaaaju",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1425,
+        "patient_id": "tusz::aaaaaajv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2586,
+        "patient_id": "tusz::aaaaaakm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1198,
+        "full_rows": 1209,
+        "patient_id": "tusz::aaaaaakv",
+        "sampled_positive_rows": 495,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1217,
+        "patient_id": "tusz::aaaaaalb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1402,
+        "patient_id": "tusz::aaaaaald",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5310,
+        "patient_id": "tusz::aaaaaalq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1280,
+        "patient_id": "tusz::aaaaaamp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1225,
+        "patient_id": "tusz::aaaaaapo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3651,
+        "patient_id": "tusz::aaaaaaqc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1504,
+        "patient_id": "tusz::aaaaaaql",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 390,
+        "full_rows": 2504,
+        "patient_id": "tusz::aaaaaasf",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 436,
+        "full_rows": 7369,
+        "patient_id": "tusz::aaaaaasy",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6057,
+        "patient_id": "tusz::aaaaaatf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1200,
+        "patient_id": "tusz::aaaaaati",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5254,
+        "patient_id": "tusz::aaaaaaug",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 167,
+        "full_rows": 5162,
+        "patient_id": "tusz::aaaaaauj",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1544,
+        "patient_id": "tusz::aaaaaavx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 142,
+        "full_rows": 2556,
+        "patient_id": "tusz::aaaaaawc",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1368,
+        "patient_id": "tusz::aaaaaawe",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1537,
+        "patient_id": "tusz::aaaaaawf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1418,
+        "patient_id": "tusz::aaaaaaxa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaaaxg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 34,
+        "full_rows": 1700,
+        "patient_id": "tusz::aaaaaaxl",
+        "sampled_positive_rows": 34,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 102,
+        "full_rows": 1455,
+        "patient_id": "tusz::aaaaaayg",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1233,
+        "patient_id": "tusz::aaaaaazj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1807,
+        "patient_id": "tusz::aaaaabbc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1322,
+        "patient_id": "tusz::aaaaabbd",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaabcy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1564,
+        "patient_id": "tusz::aaaaabdi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 45,
+        "full_rows": 1300,
+        "patient_id": "tusz::aaaaabdv",
+        "sampled_positive_rows": 45,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 21,
+        "full_rows": 1326,
+        "patient_id": "tusz::aaaaabfo",
+        "sampled_positive_rows": 21,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1453,
+        "patient_id": "tusz::aaaaabfv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3453,
+        "patient_id": "tusz::aaaaabgs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 5251,
+        "full_rows": 14709,
+        "patient_id": "tusz::aaaaabhz",
+        "sampled_positive_rows": 178,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1452,
+        "patient_id": "tusz::aaaaabiq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 32,
+        "full_rows": 16169,
+        "patient_id": "tusz::aaaaabiw",
+        "sampled_positive_rows": 32,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1258,
+        "patient_id": "tusz::aaaaabiy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1232,
+        "patient_id": "tusz::aaaaabjm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 694,
+        "patient_id": "tusz::aaaaabjo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1570,
+        "patient_id": "tusz::aaaaabjt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1237,
+        "patient_id": "tusz::aaaaabke",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 26,
+        "full_rows": 3895,
+        "patient_id": "tusz::aaaaabln",
+        "sampled_positive_rows": 26,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 85,
+        "full_rows": 6102,
+        "patient_id": "tusz::aaaaabms",
+        "sampled_positive_rows": 85,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1217,
+        "patient_id": "tusz::aaaaabnm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 365,
+        "full_rows": 4579,
+        "patient_id": "tusz::aaaaabnn",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1317,
+        "patient_id": "tusz::aaaaabnq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 910,
+        "patient_id": "tusz::aaaaabnu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaabog",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1179,
+        "patient_id": "tusz::aaaaabok",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1209,
+        "patient_id": "tusz::aaaaabom",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3509,
+        "patient_id": "tusz::aaaaabpp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2723,
+        "patient_id": "tusz::aaaaabqv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1192,
+        "patient_id": "tusz::aaaaabqy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1182,
+        "patient_id": "tusz::aaaaabsz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1201,
+        "patient_id": "tusz::aaaaabts",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1372,
+        "patient_id": "tusz::aaaaabui",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1513,
+        "patient_id": "tusz::aaaaabuv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 512,
+        "patient_id": "tusz::aaaaabvy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1227,
+        "patient_id": "tusz::aaaaabwt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1348,
+        "patient_id": "tusz::aaaaabxr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1500,
+        "patient_id": "tusz::aaaaabyr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 220,
+        "full_rows": 1288,
+        "patient_id": "tusz::aaaaabyy",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1558,
+        "patient_id": "tusz::aaaaabzf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaabzx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 922,
+        "full_rows": 1207,
+        "patient_id": "tusz::aaaaacaf",
+        "sampled_positive_rows": 382,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1215,
+        "patient_id": "tusz::aaaaacar",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1264,
+        "patient_id": "tusz::aaaaacby",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 27,
+        "full_rows": 3787,
+        "patient_id": "tusz::aaaaaccj",
+        "sampled_positive_rows": 27,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1199,
+        "patient_id": "tusz::aaaaacex",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3630,
+        "patient_id": "tusz::aaaaacfa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1196,
+        "patient_id": "tusz::aaaaacfv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2947,
+        "patient_id": "tusz::aaaaachj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1407,
+        "patient_id": "tusz::aaaaachl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1695,
+        "patient_id": "tusz::aaaaacho",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3721,
+        "patient_id": "tusz::aaaaacjb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1534,
+        "patient_id": "tusz::aaaaacjt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1212,
+        "patient_id": "tusz::aaaaacki",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3437,
+        "patient_id": "tusz::aaaaacle",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1284,
+        "patient_id": "tusz::aaaaaclp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1201,
+        "patient_id": "tusz::aaaaacmr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3510,
+        "patient_id": "tusz::aaaaacna",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1186,
+        "patient_id": "tusz::aaaaacni",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 116,
+        "full_rows": 2284,
+        "patient_id": "tusz::aaaaacpl",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1453,
+        "patient_id": "tusz::aaaaacqn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 33,
+        "full_rows": 1241,
+        "patient_id": "tusz::aaaaacrb",
+        "sampled_positive_rows": 33,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1388,
+        "patient_id": "tusz::aaaaacrd",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1286,
+        "patient_id": "tusz::aaaaacsa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 30,
+        "full_rows": 1346,
+        "patient_id": "tusz::aaaaacsx",
+        "sampled_positive_rows": 30,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaactf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaacts",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1280,
+        "patient_id": "tusz::aaaaacug",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3425,
+        "patient_id": "tusz::aaaaacut",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 624,
+        "patient_id": "tusz::aaaaacwu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1067,
+        "patient_id": "tusz::aaaaacwv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 69,
+        "full_rows": 17149,
+        "patient_id": "tusz::aaaaacyf",
+        "sampled_positive_rows": 69,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaacyk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1230,
+        "patient_id": "tusz::aaaaacyy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1233,
+        "patient_id": "tusz::aaaaaczt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 21,
+        "full_rows": 3231,
+        "patient_id": "tusz::aaaaadao",
+        "sampled_positive_rows": 21,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1240,
+        "patient_id": "tusz::aaaaadaq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1262,
+        "patient_id": "tusz::aaaaadax",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1190,
+        "patient_id": "tusz::aaaaadbc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2540,
+        "patient_id": "tusz::aaaaaddu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3075,
+        "patient_id": "tusz::aaaaadhe",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1853,
+        "patient_id": "tusz::aaaaadhp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1541,
+        "patient_id": "tusz::aaaaadhw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaadhz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1214,
+        "patient_id": "tusz::aaaaadia",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaadiy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1311,
+        "patient_id": "tusz::aaaaadjj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3267,
+        "patient_id": "tusz::aaaaadli",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 25692,
+        "patient_id": "tusz::aaaaadmi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 780,
+        "patient_id": "tusz::aaaaadmz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 148,
+        "full_rows": 5309,
+        "patient_id": "tusz::aaaaadno",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3161,
+        "patient_id": "tusz::aaaaadns",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1496,
+        "patient_id": "tusz::aaaaadoc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2832,
+        "patient_id": "tusz::aaaaadpj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1313,
+        "patient_id": "tusz::aaaaadpr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 70,
+        "full_rows": 1201,
+        "patient_id": "tusz::aaaaadqb",
+        "sampled_positive_rows": 70,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 78,
+        "full_rows": 2182,
+        "patient_id": "tusz::aaaaadqe",
+        "sampled_positive_rows": 78,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1194,
+        "patient_id": "tusz::aaaaadri",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1555,
+        "patient_id": "tusz::aaaaadro",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1297,
+        "patient_id": "tusz::aaaaadrt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 902,
+        "patient_id": "tusz::aaaaadse",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6614,
+        "patient_id": "tusz::aaaaadsz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1236,
+        "patient_id": "tusz::aaaaadtv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 504,
+        "patient_id": "tusz::aaaaaduu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1205,
+        "patient_id": "tusz::aaaaadwo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 82,
+        "full_rows": 2674,
+        "patient_id": "tusz::aaaaadyf",
+        "sampled_positive_rows": 82,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 20,
+        "full_rows": 2193,
+        "patient_id": "tusz::aaaaaead",
+        "sampled_positive_rows": 20,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1137,
+        "patient_id": "tusz::aaaaaeau",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1212,
+        "patient_id": "tusz::aaaaaebw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 199,
+        "full_rows": 1206,
+        "patient_id": "tusz::aaaaaece",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2293,
+        "patient_id": "tusz::aaaaaedo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1060,
+        "full_rows": 4095,
+        "patient_id": "tusz::aaaaaedy",
+        "sampled_positive_rows": 129,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1243,
+        "patient_id": "tusz::aaaaaedz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaaeet",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1188,
+        "patient_id": "tusz::aaaaaefn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 377,
+        "full_rows": 4187,
+        "patient_id": "tusz::aaaaaegi",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1262,
+        "patient_id": "tusz::aaaaaegv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4042,
+        "patient_id": "tusz::aaaaaeha",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1547,
+        "patient_id": "tusz::aaaaaeij",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 676,
+        "full_rows": 10335,
+        "patient_id": "tusz::aaaaaelb",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2387,
+        "patient_id": "tusz::aaaaaelp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1205,
+        "patient_id": "tusz::aaaaaelv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1443,
+        "patient_id": "tusz::aaaaaemu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1504,
+        "patient_id": "tusz::aaaaaemw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 16,
+        "full_rows": 1471,
+        "patient_id": "tusz::aaaaaenl",
+        "sampled_positive_rows": 16,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3117,
+        "patient_id": "tusz::aaaaaent",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6449,
+        "patient_id": "tusz::aaaaaeph",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1433,
+        "patient_id": "tusz::aaaaaeqh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaaeqy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2531,
+        "patient_id": "tusz::aaaaaerk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 334,
+        "full_rows": 1544,
+        "patient_id": "tusz::aaaaaetk",
+        "sampled_positive_rows": 108,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 44,
+        "full_rows": 1411,
+        "patient_id": "tusz::aaaaaetm",
+        "sampled_positive_rows": 44,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2056,
+        "patient_id": "tusz::aaaaaewg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1248,
+        "patient_id": "tusz::aaaaaewi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaaexq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 59,
+        "full_rows": 1214,
+        "patient_id": "tusz::aaaaaexr",
+        "sampled_positive_rows": 59,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaaeys",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1290,
+        "full_rows": 1955,
+        "patient_id": "tusz::aaaaafav",
+        "sampled_positive_rows": 330,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaafbn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1302,
+        "patient_id": "tusz::aaaaafef",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 42,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaafgk",
+        "sampled_positive_rows": 42,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1639,
+        "patient_id": "tusz::aaaaafie",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1189,
+        "patient_id": "tusz::aaaaafjj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1292,
+        "full_rows": 4214,
+        "patient_id": "tusz::aaaaafjw",
+        "sampled_positive_rows": 153,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 200,
+        "full_rows": 1260,
+        "patient_id": "tusz::aaaaaflc",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaafli",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 47,
+        "full_rows": 1205,
+        "patient_id": "tusz::aaaaafoq",
+        "sampled_positive_rows": 47,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1264,
+        "patient_id": "tusz::aaaaafrv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2186,
+        "patient_id": "tusz::aaaaafsb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 68,
+        "full_rows": 1465,
+        "patient_id": "tusz::aaaaaftk",
+        "sampled_positive_rows": 68,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaaftl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaafwi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 847,
+        "full_rows": 1388,
+        "patient_id": "tusz::aaaaafwz",
+        "sampled_positive_rows": 305,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1167,
+        "patient_id": "tusz::aaaaafxk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2571,
+        "patient_id": "tusz::aaaaafxr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1263,
+        "patient_id": "tusz::aaaaafye",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1320,
+        "patient_id": "tusz::aaaaafyv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1200,
+        "patient_id": "tusz::aaaaafza",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaafzl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1150,
+        "patient_id": "tusz::aaaaafzp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1184,
+        "patient_id": "tusz::aaaaafzr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 81,
+        "full_rows": 1338,
+        "patient_id": "tusz::aaaaafzt",
+        "sampled_positive_rows": 81,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 49,
+        "full_rows": 2506,
+        "patient_id": "tusz::aaaaagcs",
+        "sampled_positive_rows": 49,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1175,
+        "patient_id": "tusz::aaaaagdh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1189,
+        "patient_id": "tusz::aaaaagez",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1212,
+        "patient_id": "tusz::aaaaagfw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1380,
+        "patient_id": "tusz::aaaaaggi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1330,
+        "patient_id": "tusz::aaaaagje",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1310,
+        "patient_id": "tusz::aaaaagkw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1335,
+        "patient_id": "tusz::aaaaagmg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 67,
+        "full_rows": 3251,
+        "patient_id": "tusz::aaaaagoo",
+        "sampled_positive_rows": 67,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1628,
+        "full_rows": 24160,
+        "patient_id": "tusz::aaaaagpk",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5243,
+        "patient_id": "tusz::aaaaagqb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2713,
+        "patient_id": "tusz::aaaaagro",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 14,
+        "full_rows": 2949,
+        "patient_id": "tusz::aaaaagrz",
+        "sampled_positive_rows": 14,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1213,
+        "patient_id": "tusz::aaaaagsc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1337,
+        "patient_id": "tusz::aaaaagtc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 604,
+        "full_rows": 5055,
+        "patient_id": "tusz::aaaaagtt",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1262,
+        "patient_id": "tusz::aaaaaguu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1294,
+        "patient_id": "tusz::aaaaagxd",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 63359,
+        "patient_id": "tusz::aaaaagxr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1303,
+        "patient_id": "tusz::aaaaagym",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1535,
+        "patient_id": "tusz::aaaaagzn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1509,
+        "patient_id": "tusz::aaaaahao",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaahbb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1230,
+        "patient_id": "tusz::aaaaahbq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1263,
+        "patient_id": "tusz::aaaaahcp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaahcr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1254,
+        "patient_id": "tusz::aaaaahct",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1380,
+        "patient_id": "tusz::aaaaahea",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1211,
+        "patient_id": "tusz::aaaaahef",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1193,
+        "patient_id": "tusz::aaaaaheg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1205,
+        "patient_id": "tusz::aaaaahfd",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1481,
+        "full_rows": 1560,
+        "patient_id": "tusz::aaaaahge",
+        "sampled_positive_rows": 475,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1381,
+        "patient_id": "tusz::aaaaahhh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaahlh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2123,
+        "patient_id": "tusz::aaaaahlq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2172,
+        "patient_id": "tusz::aaaaahma",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaahnz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1602,
+        "patient_id": "tusz::aaaaahoa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1818,
+        "patient_id": "tusz::aaaaahof",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1248,
+        "patient_id": "tusz::aaaaahoh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1520,
+        "patient_id": "tusz::aaaaahpi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5530,
+        "patient_id": "tusz::aaaaahqv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaahrg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaahrj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1287,
+        "patient_id": "tusz::aaaaahth",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 569,
+        "full_rows": 5236,
+        "patient_id": "tusz::aaaaahun",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2775,
+        "patient_id": "tusz::aaaaahux",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1407,
+        "patient_id": "tusz::aaaaahvw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaahvx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaahwt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1329,
+        "patient_id": "tusz::aaaaahxq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 118,
+        "full_rows": 936,
+        "patient_id": "tusz::aaaaahxr",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3093,
+        "full_rows": 5805,
+        "patient_id": "tusz::aaaaahyp",
+        "sampled_positive_rows": 266,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2440,
+        "patient_id": "tusz::aaaaaiad",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 212,
+        "full_rows": 4796,
+        "patient_id": "tusz::aaaaaias",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 80,
+        "full_rows": 25650,
+        "patient_id": "tusz::aaaaaiat",
+        "sampled_positive_rows": 80,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 763,
+        "full_rows": 5457,
+        "patient_id": "tusz::aaaaaibs",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1706,
+        "patient_id": "tusz::aaaaaicj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 263,
+        "full_rows": 3075,
+        "patient_id": "tusz::aaaaaicq",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 37,
+        "full_rows": 1695,
+        "patient_id": "tusz::aaaaaiea",
+        "sampled_positive_rows": 37,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1479,
+        "patient_id": "tusz::aaaaaieo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6842,
+        "patient_id": "tusz::aaaaaiev",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4884,
+        "patient_id": "tusz::aaaaaifq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1239,
+        "patient_id": "tusz::aaaaaigl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1535,
+        "patient_id": "tusz::aaaaaihp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1071,
+        "full_rows": 3418,
+        "patient_id": "tusz::aaaaaiir",
+        "sampled_positive_rows": 157,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1239,
+        "patient_id": "tusz::aaaaaijs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 559,
+        "full_rows": 3820,
+        "patient_id": "tusz::aaaaaike",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 37384,
+        "patient_id": "tusz::aaaaaimu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1466,
+        "patient_id": "tusz::aaaaainq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6012,
+        "patient_id": "tusz::aaaaaint",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 904,
+        "full_rows": 2847,
+        "patient_id": "tusz::aaaaaipg",
+        "sampled_positive_rows": 159,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1236,
+        "patient_id": "tusz::aaaaaiui",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 25,
+        "full_rows": 2755,
+        "patient_id": "tusz::aaaaaiwu",
+        "sampled_positive_rows": 25,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 843,
+        "full_rows": 3631,
+        "patient_id": "tusz::aaaaaizz",
+        "sampled_positive_rows": 116,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2409,
+        "patient_id": "tusz::aaaaajad",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 96,
+        "full_rows": 6697,
+        "patient_id": "tusz::aaaaajat",
+        "sampled_positive_rows": 96,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 312,
+        "full_rows": 3522,
+        "patient_id": "tusz::aaaaajax",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2599,
+        "patient_id": "tusz::aaaaajby",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 81,
+        "full_rows": 1315,
+        "patient_id": "tusz::aaaaajcd",
+        "sampled_positive_rows": 81,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3255,
+        "full_rows": 5421,
+        "patient_id": "tusz::aaaaajdn",
+        "sampled_positive_rows": 300,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 471,
+        "full_rows": 22149,
+        "patient_id": "tusz::aaaaajfq",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1210,
+        "patient_id": "tusz::aaaaajfw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1163,
+        "patient_id": "tusz::aaaaajgl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1694,
+        "patient_id": "tusz::aaaaajkh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1583,
+        "patient_id": "tusz::aaaaajki",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1185,
+        "patient_id": "tusz::aaaaajmm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1023,
+        "full_rows": 5271,
+        "patient_id": "tusz::aaaaajmr",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 556,
+        "full_rows": 9330,
+        "patient_id": "tusz::aaaaajns",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 239,
+        "full_rows": 3122,
+        "patient_id": "tusz::aaaaajnw",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 38,
+        "full_rows": 1165,
+        "patient_id": "tusz::aaaaajoe",
+        "sampled_positive_rows": 38,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 145,
+        "full_rows": 20822,
+        "patient_id": "tusz::aaaaajoh",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1195,
+        "patient_id": "tusz::aaaaajpi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaajqb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 476,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaajqh",
+        "sampled_positive_rows": 198,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3436,
+        "full_rows": 70413,
+        "patient_id": "tusz::aaaaajqo",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1223,
+        "patient_id": "tusz::aaaaajqp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 194,
+        "full_rows": 4795,
+        "patient_id": "tusz::aaaaajqu",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3682,
+        "patient_id": "tusz::aaaaajrd",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 44,
+        "full_rows": 25329,
+        "patient_id": "tusz::aaaaajrj",
+        "sampled_positive_rows": 44,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1293,
+        "full_rows": 1307,
+        "patient_id": "tusz::aaaaajrs",
+        "sampled_positive_rows": 495,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 901,
+        "patient_id": "tusz::aaaaajsj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1227,
+        "patient_id": "tusz::aaaaajsk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 926,
+        "full_rows": 5750,
+        "patient_id": "tusz::aaaaajsl",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2130,
+        "patient_id": "tusz::aaaaajud",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3905,
+        "patient_id": "tusz::aaaaajvs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1182,
+        "patient_id": "tusz::aaaaajxq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1196,
+        "patient_id": "tusz::aaaaajxr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1273,
+        "patient_id": "tusz::aaaaakal",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4713,
+        "patient_id": "tusz::aaaaakao",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 236,
+        "full_rows": 9604,
+        "patient_id": "tusz::aaaaakbz",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1603,
+        "patient_id": "tusz::aaaaakea",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 8894,
+        "full_rows": 12755,
+        "patient_id": "tusz::aaaaakfo",
+        "sampled_positive_rows": 349,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1152,
+        "full_rows": 18932,
+        "patient_id": "tusz::aaaaakkm",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3197,
+        "patient_id": "tusz::aaaaakks",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1196,
+        "patient_id": "tusz::aaaaaklv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 52,
+        "full_rows": 6746,
+        "patient_id": "tusz::aaaaakmu",
+        "sampled_positive_rows": 52,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 695,
+        "patient_id": "tusz::aaaaakmw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 11,
+        "full_rows": 1279,
+        "patient_id": "tusz::aaaaakmx",
+        "sampled_positive_rows": 11,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1293,
+        "patient_id": "tusz::aaaaaknk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 11654,
+        "patient_id": "tusz::aaaaakny",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1183,
+        "full_rows": 9945,
+        "patient_id": "tusz::aaaaakoe",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2419,
+        "patient_id": "tusz::aaaaakog",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 138,
+        "full_rows": 7142,
+        "patient_id": "tusz::aaaaakpu",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 96,
+        "full_rows": 2733,
+        "patient_id": "tusz::aaaaakqu",
+        "sampled_positive_rows": 96,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2478,
+        "patient_id": "tusz::aaaaakro",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1524,
+        "patient_id": "tusz::aaaaakrt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1265,
+        "full_rows": 4555,
+        "patient_id": "tusz::aaaaaksg",
+        "sampled_positive_rows": 139,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1079,
+        "full_rows": 12498,
+        "patient_id": "tusz::aaaaaksh",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3293,
+        "patient_id": "tusz::aaaaaksy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaaktb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1659,
+        "patient_id": "tusz::aaaaaktk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1206,
+        "patient_id": "tusz::aaaaaktz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1590,
+        "patient_id": "tusz::aaaaakuq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3067,
+        "patient_id": "tusz::aaaaakvb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaakvh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1252,
+        "patient_id": "tusz::aaaaakxq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4738,
+        "patient_id": "tusz::aaaaakzv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 130,
+        "full_rows": 11415,
+        "patient_id": "tusz::aaaaalak",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 60,
+        "full_rows": 1558,
+        "patient_id": "tusz::aaaaalaw",
+        "sampled_positive_rows": 60,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1349,
+        "patient_id": "tusz::aaaaalbn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1444,
+        "patient_id": "tusz::aaaaalcq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3645,
+        "patient_id": "tusz::aaaaalep",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 793,
+        "full_rows": 7565,
+        "patient_id": "tusz::aaaaalfs",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5106,
+        "patient_id": "tusz::aaaaalgz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 217,
+        "full_rows": 1376,
+        "patient_id": "tusz::aaaaalhf",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1192,
+        "patient_id": "tusz::aaaaalim",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3602,
+        "patient_id": "tusz::aaaaaliv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1248,
+        "patient_id": "tusz::aaaaaljo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 64,
+        "full_rows": 5682,
+        "patient_id": "tusz::aaaaalmx",
+        "sampled_positive_rows": 64,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaalmy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 18437,
+        "patient_id": "tusz::aaaaalmz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1374,
+        "full_rows": 4250,
+        "patient_id": "tusz::aaaaalnt",
+        "sampled_positive_rows": 162,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 10090,
+        "patient_id": "tusz::aaaaalnv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 440,
+        "full_rows": 2768,
+        "patient_id": "tusz::aaaaalnx",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4923,
+        "patient_id": "tusz::aaaaaloc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 18119,
+        "patient_id": "tusz::aaaaalpc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 156,
+        "full_rows": 1503,
+        "patient_id": "tusz::aaaaalpj",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 215,
+        "full_rows": 4333,
+        "patient_id": "tusz::aaaaalpn",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1504,
+        "patient_id": "tusz::aaaaalrn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaalsg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1201,
+        "patient_id": "tusz::aaaaalsj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5046,
+        "patient_id": "tusz::aaaaalsz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 180,
+        "full_rows": 8121,
+        "patient_id": "tusz::aaaaaltg",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2411,
+        "patient_id": "tusz::aaaaalth",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 96,
+        "full_rows": 1274,
+        "patient_id": "tusz::aaaaaltw",
+        "sampled_positive_rows": 96,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4237,
+        "patient_id": "tusz::aaaaalwk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 10,
+        "full_rows": 7538,
+        "patient_id": "tusz::aaaaalwv",
+        "sampled_positive_rows": 10,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 9597,
+        "patient_id": "tusz::aaaaalxt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1273,
+        "patient_id": "tusz::aaaaalxw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 83,
+        "full_rows": 5153,
+        "patient_id": "tusz::aaaaalzg",
+        "sampled_positive_rows": 83,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1146,
+        "patient_id": "tusz::aaaaalzo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3692,
+        "patient_id": "tusz::aaaaambf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 30281,
+        "patient_id": "tusz::aaaaambs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 7230,
+        "patient_id": "tusz::aaaaamca",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1683,
+        "patient_id": "tusz::aaaaamcy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 53,
+        "full_rows": 1401,
+        "patient_id": "tusz::aaaaamdo",
+        "sampled_positive_rows": 53,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3288,
+        "patient_id": "tusz::aaaaamgy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 244,
+        "full_rows": 45353,
+        "patient_id": "tusz::aaaaamhb",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 405,
+        "full_rows": 15669,
+        "patient_id": "tusz::aaaaamhj",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 81,
+        "full_rows": 1444,
+        "patient_id": "tusz::aaaaamiz",
+        "sampled_positive_rows": 81,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1948,
+        "patient_id": "tusz::aaaaammq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 312,
+        "full_rows": 14495,
+        "patient_id": "tusz::aaaaammu",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1453,
+        "patient_id": "tusz::aaaaamnl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1228,
+        "patient_id": "tusz::aaaaamnv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1201,
+        "full_rows": 22742,
+        "patient_id": "tusz::aaaaamoa",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 22,
+        "full_rows": 23208,
+        "patient_id": "tusz::aaaaamoe",
+        "sampled_positive_rows": 22,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5273,
+        "patient_id": "tusz::aaaaamof",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1572,
+        "patient_id": "tusz::aaaaamol",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5106,
+        "patient_id": "tusz::aaaaamoq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 612,
+        "full_rows": 11083,
+        "patient_id": "tusz::aaaaampz",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 48,
+        "full_rows": 28575,
+        "patient_id": "tusz::aaaaamqy",
+        "sampled_positive_rows": 48,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3604,
+        "patient_id": "tusz::aaaaamrh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3248,
+        "patient_id": "tusz::aaaaamrt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaamru",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaamrz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1516,
+        "patient_id": "tusz::aaaaamtc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 13,
+        "full_rows": 3052,
+        "patient_id": "tusz::aaaaamtj",
+        "sampled_positive_rows": 13,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3337,
+        "patient_id": "tusz::aaaaamtk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1410,
+        "patient_id": "tusz::aaaaamtw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6435,
+        "patient_id": "tusz::aaaaamul",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6010,
+        "patient_id": "tusz::aaaaamvc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 65,
+        "full_rows": 3606,
+        "patient_id": "tusz::aaaaamww",
+        "sampled_positive_rows": 65,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1204,
+        "patient_id": "tusz::aaaaamxu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 21390,
+        "patient_id": "tusz::aaaaamyc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 19,
+        "full_rows": 1326,
+        "patient_id": "tusz::aaaaamyy",
+        "sampled_positive_rows": 19,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1347,
+        "patient_id": "tusz::aaaaanbj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3072,
+        "patient_id": "tusz::aaaaanbp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1449,
+        "patient_id": "tusz::aaaaanbv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1265,
+        "patient_id": "tusz::aaaaanct",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1203,
+        "patient_id": "tusz::aaaaands",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1416,
+        "patient_id": "tusz::aaaaandu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1211,
+        "patient_id": "tusz::aaaaanfx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1296,
+        "patient_id": "tusz::aaaaangj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1496,
+        "patient_id": "tusz::aaaaanhb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaanhk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1221,
+        "patient_id": "tusz::aaaaanji",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 41,
+        "full_rows": 1115,
+        "patient_id": "tusz::aaaaanjw",
+        "sampled_positive_rows": 41,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 158,
+        "full_rows": 6149,
+        "patient_id": "tusz::aaaaankc",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1246,
+        "patient_id": "tusz::aaaaanlx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 2068,
+        "full_rows": 83998,
+        "patient_id": "tusz::aaaaanme",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 632,
+        "full_rows": 1208,
+        "patient_id": "tusz::aaaaanmh",
+        "sampled_positive_rows": 262,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1506,
+        "patient_id": "tusz::aaaaanmk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4792,
+        "patient_id": "tusz::aaaaanoa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 157,
+        "full_rows": 19396,
+        "patient_id": "tusz::aaaaanog",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 17,
+        "full_rows": 10086,
+        "patient_id": "tusz::aaaaanok",
+        "sampled_positive_rows": 17,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 15787,
+        "patient_id": "tusz::aaaaanrb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 117,
+        "full_rows": 11585,
+        "patient_id": "tusz::aaaaanrc",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 30610,
+        "patient_id": "tusz::aaaaanrp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4149,
+        "patient_id": "tusz::aaaaantp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1202,
+        "patient_id": "tusz::aaaaantz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1698,
+        "patient_id": "tusz::aaaaanvn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3100,
+        "patient_id": "tusz::aaaaanvs",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 497,
+        "full_rows": 3604,
+        "patient_id": "tusz::aaaaanwk",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1296,
+        "patient_id": "tusz::aaaaanzg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2749,
+        "patient_id": "tusz::aaaaanzr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1280,
+        "patient_id": "tusz::aaaaaobu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1335,
+        "patient_id": "tusz::aaaaaocj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2633,
+        "patient_id": "tusz::aaaaaocm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1247,
+        "patient_id": "tusz::aaaaaocq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1121,
+        "full_rows": 5327,
+        "patient_id": "tusz::aaaaaocy",
+        "sampled_positive_rows": 105,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1340,
+        "patient_id": "tusz::aaaaaoee",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 248,
+        "full_rows": 32170,
+        "patient_id": "tusz::aaaaaogd",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 298,
+        "full_rows": 11149,
+        "patient_id": "tusz::aaaaaogk",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1262,
+        "patient_id": "tusz::aaaaaogm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2934,
+        "patient_id": "tusz::aaaaaohx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1215,
+        "patient_id": "tusz::aaaaaoiw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1213,
+        "patient_id": "tusz::aaaaaokk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1899,
+        "patient_id": "tusz::aaaaaolm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 332,
+        "full_rows": 9409,
+        "patient_id": "tusz::aaaaaooo",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 294,
+        "full_rows": 4875,
+        "patient_id": "tusz::aaaaaooy",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1391,
+        "patient_id": "tusz::aaaaaopa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 8078,
+        "patient_id": "tusz::aaaaaoqa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1359,
+        "patient_id": "tusz::aaaaaoqb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 265,
+        "full_rows": 1504,
+        "patient_id": "tusz::aaaaaoqf",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1555,
+        "patient_id": "tusz::aaaaaoqw",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2828,
+        "patient_id": "tusz::aaaaaora",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 28389,
+        "patient_id": "tusz::aaaaaosa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6855,
+        "patient_id": "tusz::aaaaaosc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2587,
+        "patient_id": "tusz::aaaaaota",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 65,
+        "full_rows": 15458,
+        "patient_id": "tusz::aaaaaouk",
+        "sampled_positive_rows": 65,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1093,
+        "full_rows": 3514,
+        "patient_id": "tusz::aaaaaovk",
+        "sampled_positive_rows": 156,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 3741,
+        "patient_id": "tusz::aaaaaovn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1327,
+        "patient_id": "tusz::aaaaaovz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1392,
+        "patient_id": "tusz::aaaaaowz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5106,
+        "patient_id": "tusz::aaaaaoxr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 68,
+        "full_rows": 44536,
+        "patient_id": "tusz::aaaaaoya",
+        "sampled_positive_rows": 68,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1322,
+        "patient_id": "tusz::aaaaaoyq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6215,
+        "patient_id": "tusz::aaaaaozv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1572,
+        "patient_id": "tusz::aaaaapai",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 666,
+        "full_rows": 11332,
+        "patient_id": "tusz::aaaaapas",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6432,
+        "patient_id": "tusz::aaaaapay",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1271,
+        "patient_id": "tusz::aaaaapcj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 18053,
+        "patient_id": "tusz::aaaaapcr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1490,
+        "patient_id": "tusz::aaaaapdq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1344,
+        "patient_id": "tusz::aaaaaped",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1506,
+        "patient_id": "tusz::aaaaapey",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1334,
+        "patient_id": "tusz::aaaaapff",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1234,
+        "patient_id": "tusz::aaaaapfv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1840,
+        "patient_id": "tusz::aaaaapgf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1363,
+        "patient_id": "tusz::aaaaapgz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1342,
+        "patient_id": "tusz::aaaaapiq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2489,
+        "patient_id": "tusz::aaaaapkm",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 4443,
+        "full_rows": 54648,
+        "patient_id": "tusz::aaaaapks",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1879,
+        "patient_id": "tusz::aaaaapkv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 21583,
+        "patient_id": "tusz::aaaaaplb",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1324,
+        "patient_id": "tusz::aaaaaplj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1238,
+        "patient_id": "tusz::aaaaaply",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1004,
+        "full_rows": 12891,
+        "patient_id": "tusz::aaaaapmd",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1270,
+        "patient_id": "tusz::aaaaapmj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 19450,
+        "patient_id": "tusz::aaaaapnc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 30,
+        "full_rows": 29004,
+        "patient_id": "tusz::aaaaapnl",
+        "sampled_positive_rows": 30,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1232,
+        "patient_id": "tusz::aaaaapon",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 12601,
+        "patient_id": "tusz::aaaaappt",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6160,
+        "patient_id": "tusz::aaaaappv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4546,
+        "patient_id": "tusz::aaaaappz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 8534,
+        "patient_id": "tusz::aaaaapqh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6388,
+        "patient_id": "tusz::aaaaaprc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 403,
+        "full_rows": 5632,
+        "patient_id": "tusz::aaaaaprf",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1364,
+        "full_rows": 18225,
+        "patient_id": "tusz::aaaaaprj",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 6014,
+        "patient_id": "tusz::aaaaaptz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1323,
+        "patient_id": "tusz::aaaaapus",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 8934,
+        "patient_id": "tusz::aaaaapwy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 174,
+        "full_rows": 12244,
+        "patient_id": "tusz::aaaaapxw",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1263,
+        "patient_id": "tusz::aaaaapzi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1051,
+        "full_rows": 4876,
+        "patient_id": "tusz::aaaaaqbb",
+        "sampled_positive_rows": 108,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2460,
+        "patient_id": "tusz::aaaaaqds",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4570,
+        "patient_id": "tusz::aaaaaqfx",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2468,
+        "patient_id": "tusz::aaaaaqjn",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3859,
+        "full_rows": 25054,
+        "patient_id": "tusz::aaaaaqkb",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 13694,
+        "patient_id": "tusz::aaaaaqkf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1232,
+        "full_rows": 12592,
+        "patient_id": "tusz::aaaaaqkh",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1739,
+        "patient_id": "tusz::aaaaaqmv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1305,
+        "patient_id": "tusz::aaaaaqnr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1385,
+        "patient_id": "tusz::aaaaaqqq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 51,
+        "full_rows": 22508,
+        "patient_id": "tusz::aaaaaqro",
+        "sampled_positive_rows": 51,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 88,
+        "full_rows": 100406,
+        "patient_id": "tusz::aaaaaqtl",
+        "sampled_positive_rows": 88,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 7907,
+        "patient_id": "tusz::aaaaaqtu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 6940,
+        "full_rows": 46100,
+        "patient_id": "tusz::aaaaaqtx",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 12377,
+        "patient_id": "tusz::aaaaaqvr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 42882,
+        "patient_id": "tusz::aaaaaqyo",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1291,
+        "patient_id": "tusz::aaaaaqyp",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1334,
+        "patient_id": "tusz::aaaaaqzc",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 16302,
+        "patient_id": "tusz::aaaaarcf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 331,
+        "full_rows": 13765,
+        "patient_id": "tusz::aaaaarcs",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3374,
+        "full_rows": 49462,
+        "patient_id": "tusz::aaaaardk",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 17222,
+        "patient_id": "tusz::aaaaarea",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1581,
+        "patient_id": "tusz::aaaaarew",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1528,
+        "patient_id": "tusz::aaaaarfa",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1383,
+        "patient_id": "tusz::aaaaarhk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2462,
+        "patient_id": "tusz::aaaaarne",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 1457,
+        "full_rows": 17540,
+        "patient_id": "tusz::aaaaaron",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 2331,
+        "full_rows": 68039,
+        "patient_id": "tusz::aaaaaroo",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1307,
+        "patient_id": "tusz::aaaaaror",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2697,
+        "patient_id": "tusz::aaaaarqg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 166,
+        "full_rows": 7845,
+        "patient_id": "tusz::aaaaarqh",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 665,
+        "full_rows": 3905,
+        "patient_id": "tusz::aaaaarqt",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 3539,
+        "full_rows": 20869,
+        "patient_id": "tusz::aaaaarsm",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4535,
+        "patient_id": "tusz::aaaaarso",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1397,
+        "patient_id": "tusz::aaaaarsv",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 326,
+        "full_rows": 13867,
+        "patient_id": "tusz::aaaaartn",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2464,
+        "patient_id": "tusz::aaaaarvi",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 2523,
+        "patient_id": "tusz::aaaaarwg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1290,
+        "patient_id": "tusz::aaaaasar",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1392,
+        "patient_id": "tusz::aaaaasby",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 16838,
+        "patient_id": "tusz::aaaaascj",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 47,
+        "full_rows": 19214,
+        "patient_id": "tusz::aaaaasdq",
+        "sampled_positive_rows": 47,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 27,
+        "full_rows": 1321,
+        "patient_id": "tusz::aaaaasjh",
+        "sampled_positive_rows": 27,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 7180,
+        "patient_id": "tusz::aaaaasjq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 113,
+        "full_rows": 11572,
+        "patient_id": "tusz::aaaaasme",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1288,
+        "patient_id": "tusz::aaaaasrf",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1313,
+        "patient_id": "tusz::aaaaassg",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 86,
+        "full_rows": 26613,
+        "patient_id": "tusz::aaaaastr",
+        "sampled_positive_rows": 86,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1310,
+        "patient_id": "tusz::aaaaasuh",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1686,
+        "patient_id": "tusz::aaaaasum",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 164,
+        "full_rows": 12132,
+        "patient_id": "tusz::aaaaasut",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1700,
+        "patient_id": "tusz::aaaaaswl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 229,
+        "full_rows": 2821,
+        "patient_id": "tusz::aaaaaswt",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1309,
+        "patient_id": "tusz::aaaaasxu",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1314,
+        "patient_id": "tusz::aaaaatbr",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 5121,
+        "full_rows": 18660,
+        "patient_id": "tusz::aaaaatds",
+        "sampled_positive_rows": 137,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5177,
+        "patient_id": "tusz::aaaaatej",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 32620,
+        "patient_id": "tusz::aaaaatem",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 5626,
+        "patient_id": "tusz::aaaaateq",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 2187,
+        "full_rows": 38924,
+        "patient_id": "tusz::aaaaates",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 2582,
+        "full_rows": 15651,
+        "patient_id": "tusz::aaaaatez",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1452,
+        "patient_id": "tusz::aaaaatfe",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1463,
+        "patient_id": "tusz::aaaaatgk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1281,
+        "patient_id": "tusz::aaaaatgl",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 2613,
+        "full_rows": 6963,
+        "patient_id": "tusz::aaaaatjh",
+        "sampled_positive_rows": 188,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 48,
+        "full_rows": 1332,
+        "patient_id": "tusz::aaaaatjr",
+        "sampled_positive_rows": 48,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1898,
+        "patient_id": "tusz::aaaaatjz",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 135382,
+        "patient_id": "tusz::aaaaatki",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 531,
+        "full_rows": 28059,
+        "patient_id": "tusz::aaaaatlp",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1305,
+        "patient_id": "tusz::aaaaatna",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1682,
+        "patient_id": "tusz::aaaaatsy",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 1289,
+        "patient_id": "tusz::aaaaatth",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 0,
+        "full_rows": 4390,
+        "patient_id": "tusz::aaaaatvk",
+        "sampled_positive_rows": 0,
+        "sampled_rows": 500
+      },
+      {
+        "full_positive_rows": 255,
+        "full_rows": 11910,
+        "patient_id": "tusz::aaaaatvr",
+        "sampled_positive_rows": 100,
+        "sampled_rows": 500
+      }
+    ],
+    "sampled_positive_rows": 17038,
+    "sampled_rows": 289500
+  },
+  "selection_grid": [
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.13076410491556398,
+          "mae": 0.13613940740480912,
+          "points": 1567972,
+          "rmse": 0.2560457260188081
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 2.392389660019439,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 1088,
+            "reference_sensitivity": 0.26744186046511625,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 1.3293604732737576,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 600,
+            "reference_sensitivity": 0.26582278481012656,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.18367674932970743,
+            "median_crossing_latency_seconds": 7.0,
+            "predicted_crossings": 81,
+            "reference_sensitivity": 0.1,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.05,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.06833704626910855,
+          "mae": 0.07855659052925264,
+          "points": 1567972,
+          "rmse": 0.18473117447865012
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.6094675160015612,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 747,
+            "reference_sensitivity": 0.26744186046511625,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.7507787128851792,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 340,
+            "reference_sensitivity": 0.16455696202531644,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.07806261846512566,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 34,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.075,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.053690881244052815,
+          "mae": 0.06562632948845175,
+          "points": 1567972,
+          "rmse": 0.1672023916337025
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.4280867260384753,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 667,
+            "reference_sensitivity": 0.2616279069767442,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.6153171102545199,
+            "median_crossing_latency_seconds": 3.0,
+            "predicted_crossings": 280,
+            "reference_sensitivity": 0.1518987341772152,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.05739898416553357,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 25,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.085,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.038998794905776374,
+          "mae": 0.05293627678725555,
+          "points": 1567972,
+          "rmse": 0.14950477053485953
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.1158362521779726,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 521,
+            "reference_sensitivity": 0.20348837209302326,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.4568959139576472,
+            "median_crossing_latency_seconds": 1.0,
+            "predicted_crossings": 208,
+            "reference_sensitivity": 0.11392405063291139,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.0482151466990482,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 21,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.1,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.02603368455941816,
+          "mae": 0.042058981250090346,
+          "points": 1567972,
+          "rmse": 0.13363433581267045
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.8678726405828676,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 410,
+            "reference_sensitivity": 0.18604651162790697,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.3329141081600947,
+            "median_crossing_latency_seconds": 4.0,
+            "predicted_crossings": 152,
+            "reference_sensitivity": 0.08860759493670886,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.04362322796580551,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 19,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.12,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.01411181137971001,
+          "mae": 0.03250239849393569,
+          "points": 1567972,
+          "rmse": 0.11866319159324289
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.6038373134214132,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 292,
+            "reference_sensitivity": 0.1686046511627907,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.22270805856227024,
+            "median_crossing_latency_seconds": 5.5,
+            "predicted_crossings": 103,
+            "reference_sensitivity": 0.0759493670886076,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.02295959366621343,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 10,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.15,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.0036926223465725146,
+          "mae": 0.024629522357116924,
+          "points": 1567972,
+          "rmse": 0.10533821935287863
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.2892908801942892,
+            "median_crossing_latency_seconds": 1.0,
+            "predicted_crossings": 151,
+            "reference_sensitivity": 0.14534883720930233,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.14923735883038727,
+            "median_crossing_latency_seconds": 6.0,
+            "predicted_crossings": 68,
+            "reference_sensitivity": 0.0379746835443038,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.020663634299592087,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 9,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.2,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": -0.00507617156896509,
+          "mae": 0.018976543553924006,
+          "points": 1567972,
+          "rmse": 0.09232100824189567
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016622380013456794,
+          "log_loss": 0.07739262052114922,
+          "mean_negative_probability": 0.0343246666750395,
+          "mean_positive_probability": 0.1444805649741032,
+          "mean_probability": 0.03618829308198436,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.19515654616281414,
+            "median_crossing_latency_seconds": 4.0,
+            "predicted_crossings": 92,
+            "reference_sensitivity": 0.040697674418604654,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.07806261846512566,
+            "median_crossing_latency_seconds": 9.0,
+            "predicted_crossings": 35,
+            "reference_sensitivity": 0.012658227848101266,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.009183837466485371,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 4,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.3,
+      "positive_weight_multiplier": 1.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.13655970585741753,
+          "mae": 0.14181964084307627,
+          "points": 1567972,
+          "rmse": 0.26176443302031205
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 2.392389660019439,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 1086,
+            "reference_sensitivity": 0.2558139534883721,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 1.432678644771718,
+            "median_crossing_latency_seconds": 2.0,
+            "predicted_crossings": 645,
+            "reference_sensitivity": 0.26582278481012656,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.19056462742957145,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 83,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.05,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.07225213743995429,
+          "mae": 0.08205454549996218,
+          "points": 1567972,
+          "rmse": 0.1896049534596544
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.7311533624324924,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 797,
+            "reference_sensitivity": 0.25,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.7691463878181498,
+            "median_crossing_latency_seconds": 1.5,
+            "predicted_crossings": 351,
+            "reference_sensitivity": 0.20253164556962025,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.080358577831747,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 35,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.075,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.05766617544573499,
+          "mae": 0.06912223141739775,
+          "points": 1567972,
+          "rmse": 0.17249669099415776
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.4648220759044168,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 685,
+            "reference_sensitivity": 0.27325581395348836,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.6290928664542479,
+            "median_crossing_latency_seconds": 3.5,
+            "predicted_crossings": 286,
+            "reference_sensitivity": 0.1518987341772152,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.06887878099864028,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 30,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.085,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.04184478110110809,
+          "mae": 0.0555370767768812,
+          "points": 1567972,
+          "rmse": 0.15336130521961447
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.1801231144433701,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 558,
+            "reference_sensitivity": 0.2558139534883721,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.4982231825568314,
+            "median_crossing_latency_seconds": 5.0,
+            "predicted_crossings": 226,
+            "reference_sensitivity": 0.11392405063291139,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.050511106065669546,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 22,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.1,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.027645649994175073,
+          "mae": 0.04365148731652521,
+          "points": 1567972,
+          "rmse": 0.13543303605508084
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.883944356149217,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 417,
+            "reference_sensitivity": 0.18604651162790697,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.3650575392927935,
+            "median_crossing_latency_seconds": 2.5,
+            "predicted_crossings": 167,
+            "reference_sensitivity": 0.10126582278481013,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.0321434311326988,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 14,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.12,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.014566345431763663,
+          "mae": 0.03301199493400817,
+          "points": 1567972,
+          "rmse": 0.11815212878917201
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.6267969070876266,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 303,
+            "reference_sensitivity": 0.1744186046511628,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.25944340842821173,
+            "median_crossing_latency_seconds": 6.5,
+            "predicted_crossings": 117,
+            "reference_sensitivity": 0.05063291139240506,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.02295959366621343,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 10,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.15,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.0028769360120376275,
+          "mae": 0.02412093387084293,
+          "points": 1567972,
+          "rmse": 0.10362680966373258
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.3260262300602307,
+            "median_crossing_latency_seconds": 1.5,
+            "predicted_crossings": 160,
+            "reference_sensitivity": 0.10465116279069768,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.14005352136390192,
+            "median_crossing_latency_seconds": 9.0,
+            "predicted_crossings": 66,
+            "reference_sensitivity": 0.06329113924050633,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.020663634299592087,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 9,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.2,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": -0.006196784692158616,
+          "mae": 0.018328678373508364,
+          "points": 1567972,
+          "rmse": 0.09306989124617021
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016637632086050964,
+          "log_loss": 0.07763926697730693,
+          "mean_negative_probability": 0.03451353549768571,
+          "mean_positive_probability": 0.1362813430812334,
+          "mean_probability": 0.03623525150670667,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.16990099312997936,
+            "median_crossing_latency_seconds": 4.0,
+            "predicted_crossings": 83,
+            "reference_sensitivity": 0.05232558139534884,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.05739898416553357,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 25,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.013775756199728057,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 6,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.3,
+      "positive_weight_multiplier": 3.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.14013884077394245,
+          "mae": 0.14498164074996242,
+          "points": 1567972,
+          "rmse": 0.2675349364051005
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 2.337286635220527,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 1062,
+            "reference_sensitivity": 0.2558139534883721,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 1.4648220759044168,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 659,
+            "reference_sensitivity": 0.26582278481012656,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.20204442426267819,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 88,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.05,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.07642830044966788,
+          "mae": 0.08552365498491044,
+          "points": 1567972,
+          "rmse": 0.19490395502963384
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.7311533624324924,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 801,
+            "reference_sensitivity": 0.27325581395348836,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.8403211281834115,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 381,
+            "reference_sensitivity": 0.189873417721519,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.08954241529823237,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 39,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.075,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": false
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.06164602117427265,
+          "mae": 0.07229930519252467,
+          "points": 1567972,
+          "rmse": 0.17744772416862803
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.4717099540042808,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 681,
+            "reference_sensitivity": 0.23255813953488372,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.7002676068195096,
+            "median_crossing_latency_seconds": 2.5,
+            "predicted_crossings": 319,
+            "reference_sensitivity": 0.17721518987341772,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.07347069973188297,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 32,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.085,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": true,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.04528972994798376,
+          "mae": 0.058095320677495094,
+          "points": 1567972,
+          "rmse": 0.1578382871357722
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 1.2237463424091757,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 577,
+            "reference_sensitivity": 0.2558139534883721,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.48674338572372466,
+            "median_crossing_latency_seconds": 4.0,
+            "predicted_crossings": 223,
+            "reference_sensitivity": 0.13924050632911392,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.052807065432290884,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 23,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.1,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.030326424905971962,
+          "mae": 0.045572924321352695,
+          "points": 1567972,
+          "rmse": 0.13941780248388577
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.9275675841150225,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 437,
+            "reference_sensitivity": 0.19186046511627908,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.3903130923256283,
+            "median_crossing_latency_seconds": 4.0,
+            "predicted_crossings": 177,
+            "reference_sensitivity": 0.08860759493670886,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.03903130923256283,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 17,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.12,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": false,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": true,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.016445131107358207,
+          "mae": 0.03432589628811399,
+          "points": 1567972,
+          "rmse": 0.12116217618341082
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.6543484194870827,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 315,
+            "reference_sensitivity": 0.1744186046511628,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.2571474490615904,
+            "median_crossing_latency_seconds": 7.0,
+            "predicted_crossings": 117,
+            "reference_sensitivity": 0.06329113924050633,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.025255553032834773,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 11,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.15,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": 0.00381383837168861,
+          "mae": 0.024737242980529418,
+          "points": 1567972,
+          "rmse": 0.10506803794092388
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.31913835196036666,
+            "median_crossing_latency_seconds": 0.5,
+            "predicted_crossings": 161,
+            "reference_sensitivity": 0.12790697674418605,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.14694139946376594,
+            "median_crossing_latency_seconds": 6.0,
+            "predicted_crossings": 68,
+            "reference_sensitivity": 0.05063291139240506,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.020663634299592087,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 9,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.2,
+      "positive_weight_multiplier": 10.0
+    },
+    {
+      "acceptance_checks": {
+        "absolute_burden_bias_at_most_0_015": true,
+        "burden_10pct_error_rate_at_most_1_5_per_hour": true,
+        "burden_10pct_sensitivity_at_least_0_25": false,
+        "burden_30pct_error_rate_at_most_0_65_per_hour": true,
+        "burden_30pct_sensitivity_at_least_0_061": false,
+        "burden_mae_at_most_0_060": true
+      },
+      "eligible": false,
+      "metrics": {
+        "burden_accuracy": {
+          "bias": -0.006230854178093315,
+          "mae": 0.01832532102869184,
+          "points": 1567972,
+          "rmse": 0.09333564175715478
+        },
+        "probability_diagnostics": {
+          "brier_score": 0.016531150176166978,
+          "log_loss": 0.07653715625491037,
+          "mean_negative_probability": 0.033805279785208184,
+          "mean_positive_probability": 0.1369738934143188,
+          "mean_probability": 0.03555069474433376,
+          "positive_rows": 26523,
+          "rows": 1567731
+        },
+        "tiers": {
+          "burden_10pct": {
+            "error_escalations_per_hour": 0.17449291186322205,
+            "median_crossing_latency_seconds": 0.0,
+            "predicted_crossings": 85,
+            "reference_sensitivity": 0.05232558139534884,
+            "truth_crossings": 172
+          },
+          "burden_30pct": {
+            "error_escalations_per_hour": 0.050511106065669546,
+            "median_crossing_latency_seconds": 10.0,
+            "predicted_crossings": 23,
+            "reference_sensitivity": 0.012658227848101266,
+            "truth_crossings": 79
+          },
+          "burden_90pct": {
+            "error_escalations_per_hour": 0.011479796833106714,
+            "median_crossing_latency_seconds": null,
+            "predicted_crossings": 5,
+            "reference_sensitivity": 0.0,
+            "truth_crossings": 10
+          }
+        }
+      },
+      "occupancy_threshold": 0.3,
+      "positive_weight_multiplier": 10.0
+    }
+  ],
+  "status": "rejected_on_dev; eval not loaded"
+}

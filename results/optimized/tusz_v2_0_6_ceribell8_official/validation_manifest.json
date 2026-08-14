@@ -1,0 +1,117 @@
+{
+  "created_at_utc": "2026-08-07T05:18:22.357936+00:00",
+  "event_table": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_integration_audit\\tusz_events.csv",
+    "sha256": "cb5a080cded50fb770d2fef94b060ad9befb3da6645533b892f2b9c23e4f0a22",
+    "size_bytes": 369625
+  },
+  "format_version": 1,
+  "input_dir": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official",
+  "passed": true,
+  "patient_overlaps": {
+    "dev__eval": [],
+    "train__dev": [],
+    "train__eval": []
+  },
+  "splits": {
+    "dev": {
+      "errors": [],
+      "event_count_note": "Separate source events can collapse into one contiguous segment after one-second windowization. Event evaluation must use the exact event CSV.",
+      "feature_dim": 80,
+      "feature_schema_id": "ceribell8_robust80_v1",
+      "files": {
+        "audit": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_audit.json",
+          "sha256": "fc9cd4bde4e3aa7832ae42506f88ebc5db813f8fea7a2c01f215979228f232a6",
+          "size_bytes": 2039537
+        },
+        "durations": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_durations.json",
+          "sha256": "06ac9c4e5dec0ffcb400fdb0d67e64bcfa07b578661b90cc1a613af2f16fb52c",
+          "size_bytes": 163471
+        },
+        "windows": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_dev_ceribell8_windows.npz",
+          "sha256": "4619d3b5f7ad096981c742a1e005a97bb639cd208a60b24533fca0a985946a0a",
+          "size_bytes": 459782118
+        }
+      },
+      "label_contiguous_events": 483,
+      "passed": true,
+      "patients": 53,
+      "positive_patients": 37,
+      "positive_windows": 26764,
+      "records": 2203,
+      "source_events": 492,
+      "split": "dev",
+      "window_seconds": 1.0,
+      "windows": 1567972
+    },
+    "eval": {
+      "errors": [],
+      "event_count_note": "Separate source events can collapse into one contiguous segment after one-second windowization. Event evaluation must use the exact event CSV.",
+      "feature_dim": 80,
+      "feature_schema_id": "ceribell8_robust80_v1",
+      "files": {
+        "audit": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_audit.json",
+          "sha256": "bb81141bfc6b2f107f437ead5b2bf6acb93e32bcfc887a9b134029a97924845e",
+          "size_bytes": 817762
+        },
+        "durations": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_durations.json",
+          "sha256": "5fd0c603245620848d75637cc913c2172b9709fdbf59d7000b4a8f1eb72eb4a0",
+          "size_bytes": 65264
+        },
+        "windows": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_eval_ceribell8_windows.npz",
+          "sha256": "4b28a70a56d9b28c8965327b03f13c7dcaf37dab97cab1e4e7d81b0075912b4e",
+          "size_bytes": 135001940
+        }
+      },
+      "label_contiguous_events": 360,
+      "passed": true,
+      "patients": 43,
+      "positive_patients": 30,
+      "positive_windows": 23905,
+      "records": 880,
+      "source_events": 360,
+      "split": "eval",
+      "window_seconds": 1.0,
+      "windows": 462818
+    },
+    "train": {
+      "errors": [],
+      "event_count_note": "Separate source events can collapse into one contiguous segment after one-second windowization. Event evaluation must use the exact event CSV.",
+      "feature_dim": 80,
+      "feature_schema_id": "ceribell8_robust80_v1",
+      "files": {
+        "audit": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_audit.json",
+          "sha256": "1e4a1062fc137953e8274cab6915eca7462db553b8945d58af943ca00a9aa1c8",
+          "size_bytes": 4708989
+        },
+        "durations": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_durations.json",
+          "sha256": "f41ea429ae61c01e499973fe7eada72af48c5e535fff50125f1701e87c89cc53",
+          "size_bytes": 377054
+        },
+        "windows": {
+          "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_windows.npz",
+          "sha256": "afa0f8dff987ca6d8aa9b9ccb6c6042082b7ef10c97652e8da20d39d522abe28",
+          "size_bytes": 958097084
+        }
+      },
+      "label_contiguous_events": 1811,
+      "passed": true,
+      "patients": 579,
+      "positive_patients": 171,
+      "positive_windows": 119405,
+      "records": 5057,
+      "source_events": 1811,
+      "split": "train",
+      "window_seconds": 1.0,
+      "windows": 3278444
+    }
+  }
+}

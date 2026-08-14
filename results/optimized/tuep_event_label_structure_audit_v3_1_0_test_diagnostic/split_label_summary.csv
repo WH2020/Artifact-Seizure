@@ -1,0 +1,2 @@
+﻿split,patients,records,windows,positive_windows,events,short_events,regular_events,near_full_record_events,short_positive_windows,regular_positive_windows,near_full_positive_windows,event_duration_p0_seconds,event_duration_p25_seconds,event_duration_p50_seconds,event_duration_p75_seconds,event_duration_p100_seconds
+test,40,348,292345,2199,26,7,16,3,63,333,1803,8.0,10.25,15.5,26.25,601.0

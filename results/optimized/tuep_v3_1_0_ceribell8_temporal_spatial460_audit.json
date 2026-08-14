@@ -1,0 +1,15 @@
+{
+  "finite": true,
+  "input_feature_dim": 80,
+  "input_schema_id": "ceribell8_robust80_v1",
+  "output_feature_dim": 460,
+  "output_schema_id": "ceribell8_temporal_spatial460_v1",
+  "patients": 200,
+  "records": 2808,
+  "spatial_feature_dim": 60,
+  "temporal_windows_seconds": [
+    2,
+    5
+  ],
+  "windows": 2256359
+}

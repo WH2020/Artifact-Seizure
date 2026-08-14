@@ -1,0 +1,79 @@
+{
+  "audit_type": "tuep_event_label_structure",
+  "audited_splits": [
+    "train",
+    "validation"
+  ],
+  "command": [
+    "C:\\Users\\99675\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "Artifact-Seizure\\Seizure_Detection\\audit_tuep_event_label_structure.py",
+    "--data",
+    "Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+    "--split-indices",
+    "Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "--output-dir",
+    "Artifact-Seizure\\results\\optimized\\tuep_event_label_structure_audit_v3_1_0_train_validation"
+  ],
+  "created_at_utc": "2026-08-06T11:56:34.207626+00:00",
+  "data_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_windows.npz",
+    "sha256": "a4a5c056cb83026d7b4dda42b5bb190e046549107b8b55bc6979ce67b6940ff1",
+    "size_bytes": 661966445
+  },
+  "feature_schema_id": "ceribell8_robust80_v1",
+  "format_version": 1,
+  "interpretation_limit": "near-full coverage is a structural flag, not proof of annotation error",
+  "near_full_events": [],
+  "split_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "sha256": "ffb04f0fe03bb673c6dafa95ed5dda275e2dbc1d84cbd54073eb0f36062f8c65",
+    "size_bytes": 3416637
+  },
+  "split_summaries": [
+    {
+      "event_duration_p0_seconds": 7.0,
+      "event_duration_p100_seconds": 201.0,
+      "event_duration_p25_seconds": 36.0,
+      "event_duration_p50_seconds": 55.0,
+      "event_duration_p75_seconds": 87.0,
+      "events": 188,
+      "near_full_positive_windows": 0,
+      "near_full_record_events": 0,
+      "patients": 120,
+      "positive_windows": 11228,
+      "records": 1925,
+      "regular_events": 185,
+      "regular_positive_windows": 11203,
+      "short_events": 3,
+      "short_positive_windows": 25,
+      "split": "train",
+      "windows": 1472442
+    },
+    {
+      "event_duration_p0_seconds": 2.0,
+      "event_duration_p100_seconds": 262.0,
+      "event_duration_p25_seconds": 16.0,
+      "event_duration_p50_seconds": 22.5,
+      "event_duration_p75_seconds": 50.25,
+      "events": 96,
+      "near_full_positive_windows": 0,
+      "near_full_record_events": 0,
+      "patients": 40,
+      "positive_windows": 3740,
+      "records": 535,
+      "regular_events": 88,
+      "regular_positive_windows": 3678,
+      "short_events": 8,
+      "short_positive_windows": 62,
+      "split": "validation",
+      "windows": 491572
+    }
+  ],
+  "test_policy": "test excluded; no test-derived tuning",
+  "thresholds": {
+    "near_full_coverage": 0.99,
+    "near_record_boundary_tolerance_seconds": 1.0,
+    "short_event_seconds": 10.0
+  },
+  "window_seconds": 1.0
+}

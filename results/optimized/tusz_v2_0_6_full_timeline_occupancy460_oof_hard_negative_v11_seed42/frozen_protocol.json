@@ -1,0 +1,264 @@
+{
+  "artifact_probability_stratification": {
+    "segments": 0,
+    "status": "diagnostic_only",
+    "strata_by_mean_calibrated_artifact_probability": {
+      "high_ge_0_67": 0,
+      "low_lt_0_33": 0,
+      "medium_0_33_to_0_67": 0
+    },
+    "used_for_selection_or_suppression": false
+  },
+  "burden_config": {
+    "burden_window_seconds": 300.0,
+    "epoch_seconds": 1.0,
+    "minimum_evidence_seconds": 1.0,
+    "minimum_history_seconds": 60.0,
+    "notification_cooldown_seconds": 300.0,
+    "notification_persistence_epochs": 1,
+    "notification_threshold": 0.1,
+    "reset_threshold": 0.08,
+    "step_seconds": 1.0
+  },
+  "calibrator": {
+    "fitted": true,
+    "intercept": -0.7886279431581618,
+    "slope": 0.9091313574582665
+  },
+  "cv_nesting": "five outer patient folds with five-fold patient OOF mining inside each outer training partition",
+  "dev_policy": "one-shot acceptance only; no tuning",
+  "eval_policy": "unsupported and never accessed",
+  "feature_dimension": 460,
+  "feature_schema_id": "full_timeline_occupancy460_v2",
+  "folds": 5,
+  "freeze_token": "850c7ecb4854f4f8d2fe87d948952f9fe01fc47c2d97bc487b3c46ac47f8c88c",
+  "frozen_artifacts": {
+    "burden_model.ubj": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_full_timeline_occupancy460_oof_hard_negative_v11_seed42\\burden_model.ubj",
+      "sha256": "1d2b94bf1c8a14f8d850b611fbaa1deb4a734d4bb36032f53110227efd2fffbf",
+      "size_bytes": 349418
+    },
+    "train_oof_hard_negatives.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_full_timeline_occupancy460_oof_hard_negative_v11_seed42\\train_oof_hard_negatives.npz",
+      "sha256": "65ae6be0c203446957370a76ee473c7a2f47b3c50a6b073ec25e7461a725a811",
+      "size_bytes": 38778992
+    },
+    "train_samples.npz": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_full_timeline_occupancy460_oof_hard_negative_v11_seed42\\train_samples.npz",
+      "sha256": "8e2f1791b8a1ce6946228f446f894160c023739cf0b35ac5b8de9ff0a57bd2c9",
+      "size_bytes": 1198356
+    }
+  },
+  "frozen_at_utc": "2026-08-10T12:55:21.802808+00:00",
+  "frozen_from_split": "train_patient_oof_only",
+  "hard_negative_row_audit": {
+    "maximum_patient_rows": 0,
+    "maximum_record_rows": 0,
+    "per_patient_rows": {},
+    "per_record_rows": {},
+    "rows": 0
+  },
+  "mining_policy": {
+    "label": 0,
+    "maximum_segment_seconds": 30.0,
+    "minimum_boundary_distance_seconds": 30.0,
+    "minimum_contiguous_seconds": 3.0,
+    "positive_weight_multiplier": 3.0,
+    "quota_unit": "segments, enforced per record and per patient"
+  },
+  "model_sha256": "1d2b94bf1c8a14f8d850b611fbaa1deb4a734d4bb36032f53110227efd2fffbf",
+  "selected": {
+    "hard_negative_config": {
+      "hard_negative_weight": 1.0,
+      "maximum_segments_per_patient": 0,
+      "maximum_segments_per_record": 0,
+      "score_threshold": 0.5
+    },
+    "hard_negative_rows": 0,
+    "hard_negative_segments": 0,
+    "metrics": {
+      "burden_accuracy": {
+        "bias": 0.13133650879512768,
+        "mae": 0.14809620678376686,
+        "points": 3278444,
+        "rmse": 0.28748569759993103
+      },
+      "probability_diagnostics": {
+        "brier_score": 0.0321508019427655,
+        "log_loss": 0.12954569231924393,
+        "mean_negative_probability": 0.03561937831300484,
+        "mean_positive_probability": 0.14084237374380193,
+        "mean_probability": 0.03941964954057975,
+        "positive_rows": 118368,
+        "rows": 3277407
+      },
+      "tiers": {
+        "burden_10pct": {
+          "error_escalations_per_hour": 2.4871554920565977,
+          "median_crossing_latency_seconds": 0.0,
+          "predicted_crossings": 2497,
+          "reference_sensitivity": 0.34626865671641793,
+          "truth_crossings": 670
+        },
+        "burden_30pct": {
+          "error_escalations_per_hour": 1.5878264200944106,
+          "median_crossing_latency_seconds": 0.0,
+          "predicted_crossings": 1525,
+          "reference_sensitivity": 0.2200557103064067,
+          "truth_crossings": 359
+        },
+        "burden_90pct": {
+          "error_escalations_per_hour": 0.32063991332473574,
+          "median_crossing_latency_seconds": 0.0,
+          "predicted_crossings": 312,
+          "reference_sensitivity": 0.29411764705882354,
+          "truth_crossings": 68
+        }
+      }
+    },
+    "nested_oof_hard_negative_rows_by_fold": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "nested_oof_hard_negative_segments_by_fold": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "occupancy_threshold": 0.05,
+    "train_oof_acceptance_checks": {
+      "absolute_burden_bias_at_most_0_015": false,
+      "burden_10pct_error_rate_at_most_1_5_per_hour": false,
+      "burden_10pct_sensitivity_at_least_0_25": true,
+      "burden_30pct_error_rate_at_most_0_65_per_hour": false,
+      "burden_30pct_sensitivity_at_least_0_061": true,
+      "burden_mae_at_most_0_060": false
+    },
+    "train_oof_eligible": false
+  },
+  "selection_source": "train patient-level OOF only",
+  "source": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_tusz_oof_hard_negatives.py",
+    "sha256": "bfa87877b0ff08dd3c40dbc7a4931983e6c7b0da964471210dc6ee1543ccdcf7",
+    "size_bytes": 53594
+  },
+  "source_dependencies": {
+    "optimized_pipeline/burden.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\burden.py",
+      "sha256": "ae2a199690df2466c7de897c1b69fd860fa620d2a2136407da3caba972f74251",
+      "size_bytes": 25891
+    },
+    "optimized_pipeline/calibration.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\calibration.py",
+      "sha256": "19998b6007d523fe32b9d52ae9c5b417d438cadd5a547ee2aab9e0815b6a6eae",
+      "size_bytes": 4799
+    },
+    "optimized_pipeline/contracts.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\contracts.py",
+      "sha256": "9484dbb90c1f920a66c05083f89559df30a44a3eac8a21d5b8dc168509bf91a0",
+      "size_bytes": 3770
+    },
+    "optimized_pipeline/enhanced_features.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\enhanced_features.py",
+      "sha256": "90fc466fb21b70603f1a193c1de8e3ec3f8e9f148c1f613aa29d393139e37652",
+      "size_bytes": 6029
+    },
+    "optimized_pipeline/modeling.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\optimized_pipeline\\modeling.py",
+      "sha256": "f6d05cdaddcaa1ffdc9a3b6af097691bb5ccfa3452828a89b1c6e81a71475c22",
+      "size_bytes": 5396
+    },
+    "train_tusz_burden_head.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_tusz_burden_head.py",
+      "sha256": "b1f48780cce17909c00a80d69b7e04b885f1df1f11778383fcb749ed5db9dbfd",
+      "size_bytes": 51689
+    },
+    "train_tusz_official_baseline.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_tusz_official_baseline.py",
+      "sha256": "c7ae2704b92e691dd41819b4dc84482e1e6c00f0ebe0f8d26b023f9bbde7ce15",
+      "size_bytes": 27041
+    },
+    "train_tusz_sequential_confirmation.py": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\Seizure_Detection\\train_tusz_sequential_confirmation.py",
+      "sha256": "a910653000fa0185c8bc05a00fa5222c963f556ccb7a7c35c2d87b0bb73ff962",
+      "size_bytes": 52339
+    }
+  },
+  "source_feature_schema_id": "candidate_sequential_causal_temporal_spatial460_v1",
+  "train_input_fingerprints": {
+    "artifact_model": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_tuar_v3_0_1_ceribell8_excluding_tuep_tusz_dev_eval_overlap_holdout_seed42\\artifact_model.ubj",
+      "sha256": "743284f9b0c03a2bcef3143b7b1d0933d33fc654a109ed7b47d0416d475cf8a2",
+      "size_bytes": 351642
+    },
+    "artifact_training_json": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\artifact_tuar_v3_0_1_ceribell8_excluding_tuep_tusz_dev_eval_overlap_holdout_seed42\\artifact_training.json",
+      "sha256": "8b3efe66f272e2d376bf99580bf0e444ac37198074db738b557b1f991a6f0d33",
+      "size_bytes": 8440
+    },
+    "train_data": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_windows.npz",
+      "sha256": "afa0f8dff987ca6d8aa9b9ccb6c6042082b7ef10c97652e8da20d39d522abe28",
+      "size_bytes": 958097084
+    },
+    "train_durations": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_ceribell8_official\\tusz_v2_0_6_train_ceribell8_durations.json",
+      "sha256": "f41ea429ae61c01e499973fe7eada72af48c5e535fff50125f1701e87c89cc53",
+      "size_bytes": 377054
+    },
+    "train_events_csv": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tusz_v2_0_6_integration_audit\\tusz_events_train.csv",
+      "sha256": "658c74269e23ba72be3459c7bec8d3befc1d7d4550c60b0bc45f2be1ecd67795",
+      "size_bytes": 287811
+    }
+  },
+  "training_config": {
+    "candidate_configurations": [
+      {
+        "hard_negative_weight": 1.0,
+        "maximum_segments_per_patient": 0,
+        "maximum_segments_per_record": 0,
+        "score_threshold": 0.5
+      },
+      {
+        "hard_negative_weight": 1.0,
+        "maximum_segments_per_patient": 5,
+        "maximum_segments_per_record": 1,
+        "score_threshold": 0.5
+      },
+      {
+        "hard_negative_weight": 1.0,
+        "maximum_segments_per_patient": 15,
+        "maximum_segments_per_record": 3,
+        "score_threshold": 0.5
+      },
+      {
+        "hard_negative_weight": 3.0,
+        "maximum_segments_per_patient": 15,
+        "maximum_segments_per_record": 3,
+        "score_threshold": 0.5
+      }
+    ],
+    "inference_chunk_rows": 25000,
+    "maximum_rows_per_patient": 500,
+    "minimum_positive_rows_per_patient": 100,
+    "n_estimators": 300,
+    "occupancy_thresholds": [
+      0.05,
+      0.075,
+      0.085,
+      0.1,
+      0.12,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "positive_weight_multiplier": 3.0,
+    "random_state": 42
+  }
+}

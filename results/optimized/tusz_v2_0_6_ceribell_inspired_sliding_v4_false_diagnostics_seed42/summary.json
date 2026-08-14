@@ -1,0 +1,142 @@
+{
+  "confirmation460/burden_10pct/short_event_ignore": {
+    "false_notifications": 200,
+    "patients_with_false_notifications": 27,
+    "scheme": "confirmation460",
+    "tier": "burden_10pct",
+    "top10_cumulative_fraction": 0.785,
+    "top1_cumulative_fraction": 0.165,
+    "top5_cumulative_fraction": 0.56,
+    "view": "short_event_ignore"
+  },
+  "confirmation460/burden_10pct/strict": {
+    "false_notifications": 201,
+    "patients_with_false_notifications": 27,
+    "scheme": "confirmation460",
+    "tier": "burden_10pct",
+    "top10_cumulative_fraction": 0.7810945273631841,
+    "top1_cumulative_fraction": 0.16417910447761194,
+    "top5_cumulative_fraction": 0.5572139303482587,
+    "view": "strict"
+  },
+  "confirmation460/burden_30pct/short_event_ignore": {
+    "false_notifications": 44,
+    "patients_with_false_notifications": 11,
+    "scheme": "confirmation460",
+    "tier": "burden_30pct",
+    "top10_cumulative_fraction": 0.9772727272727273,
+    "top1_cumulative_fraction": 0.3181818181818182,
+    "top5_cumulative_fraction": 0.7954545454545454,
+    "view": "short_event_ignore"
+  },
+  "confirmation460/burden_30pct/strict": {
+    "false_notifications": 44,
+    "patients_with_false_notifications": 11,
+    "scheme": "confirmation460",
+    "tier": "burden_30pct",
+    "top10_cumulative_fraction": 0.9772727272727273,
+    "top1_cumulative_fraction": 0.3181818181818182,
+    "top5_cumulative_fraction": 0.7954545454545454,
+    "view": "strict"
+  },
+  "confirmation460/event_marker/short_event_ignore": {
+    "false_notifications": 9782,
+    "patients_with_false_notifications": 43,
+    "scheme": "confirmation460",
+    "tier": "event_marker",
+    "top10_cumulative_fraction": 0.6395420159476589,
+    "top1_cumulative_fraction": 0.09905949703537109,
+    "top5_cumulative_fraction": 0.4277243917399305,
+    "view": "short_event_ignore"
+  },
+  "confirmation460/event_marker/strict": {
+    "false_notifications": 9838,
+    "patients_with_false_notifications": 43,
+    "scheme": "confirmation460",
+    "tier": "event_marker",
+    "top10_cumulative_fraction": 0.636308192722098,
+    "top1_cumulative_fraction": 0.09890221589754015,
+    "top5_cumulative_fraction": 0.42569627973165275,
+    "view": "strict"
+  },
+  "gate80/burden_10pct/short_event_ignore": {
+    "false_notifications": 119,
+    "patients_with_false_notifications": 19,
+    "scheme": "gate80",
+    "tier": "burden_10pct",
+    "top10_cumulative_fraction": 0.8823529411764706,
+    "top1_cumulative_fraction": 0.23529411764705882,
+    "top5_cumulative_fraction": 0.6638655462184874,
+    "view": "short_event_ignore"
+  },
+  "gate80/burden_10pct/strict": {
+    "false_notifications": 120,
+    "patients_with_false_notifications": 19,
+    "scheme": "gate80",
+    "tier": "burden_10pct",
+    "top10_cumulative_fraction": 0.875,
+    "top1_cumulative_fraction": 0.23333333333333334,
+    "top5_cumulative_fraction": 0.6583333333333333,
+    "view": "strict"
+  },
+  "gate80/burden_30pct/short_event_ignore": {
+    "false_notifications": 54,
+    "patients_with_false_notifications": 10,
+    "scheme": "gate80",
+    "tier": "burden_30pct",
+    "top10_cumulative_fraction": 1.0,
+    "top1_cumulative_fraction": 0.3333333333333333,
+    "top5_cumulative_fraction": 0.8148148148148148,
+    "view": "short_event_ignore"
+  },
+  "gate80/burden_30pct/strict": {
+    "false_notifications": 54,
+    "patients_with_false_notifications": 10,
+    "scheme": "gate80",
+    "tier": "burden_30pct",
+    "top10_cumulative_fraction": 1.0,
+    "top1_cumulative_fraction": 0.3333333333333333,
+    "top5_cumulative_fraction": 0.8148148148148148,
+    "view": "strict"
+  },
+  "gate80/burden_90pct/short_event_ignore": {
+    "false_notifications": 2,
+    "patients_with_false_notifications": 1,
+    "scheme": "gate80",
+    "tier": "burden_90pct",
+    "top10_cumulative_fraction": 1.0,
+    "top1_cumulative_fraction": 1.0,
+    "top5_cumulative_fraction": 1.0,
+    "view": "short_event_ignore"
+  },
+  "gate80/burden_90pct/strict": {
+    "false_notifications": 2,
+    "patients_with_false_notifications": 1,
+    "scheme": "gate80",
+    "tier": "burden_90pct",
+    "top10_cumulative_fraction": 1.0,
+    "top1_cumulative_fraction": 1.0,
+    "top5_cumulative_fraction": 1.0,
+    "view": "strict"
+  },
+  "gate80/event_marker/short_event_ignore": {
+    "false_notifications": 4386,
+    "patients_with_false_notifications": 34,
+    "scheme": "gate80",
+    "tier": "event_marker",
+    "top10_cumulative_fraction": 0.8561331509347925,
+    "top1_cumulative_fraction": 0.21568627450980393,
+    "top5_cumulative_fraction": 0.5964432284541724,
+    "view": "short_event_ignore"
+  },
+  "gate80/event_marker/strict": {
+    "false_notifications": 4437,
+    "patients_with_false_notifications": 34,
+    "scheme": "gate80",
+    "tier": "event_marker",
+    "top10_cumulative_fraction": 0.8467432950191571,
+    "top1_cumulative_fraction": 0.213657876943881,
+    "top5_cumulative_fraction": 0.5900383141762452,
+    "view": "strict"
+  }
+}

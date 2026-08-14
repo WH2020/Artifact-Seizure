@@ -1,0 +1,16 @@
+{
+  "accepted": false,
+  "burden_10pct_error_escalations_per_hour": 0.6378317178674986,
+  "burden_10pct_sensitivity": 0.0,
+  "burden_30pct_error_escalations_per_hour": 0.015556871167499967,
+  "burden_30pct_sensitivity": 0.0,
+  "burden_bias": -0.015464857543592309,
+  "burden_mae": 0.05206670565349284,
+  "burden_rmse": 0.12434881677572172,
+  "event_sensitivity": 0.9084967320261438,
+  "failed_acceptance_checks": [
+    "absolute_burden_bias_at_most_0_015",
+    "burden_10pct_sensitivity_at_least_0_25",
+    "burden_30pct_sensitivity_at_least_0_061"
+  ]
+}

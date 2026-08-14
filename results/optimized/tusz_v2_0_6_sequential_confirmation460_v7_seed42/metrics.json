@@ -1,0 +1,3119 @@
+{
+  "candidate_rows": {
+    "dev_all": {
+      "candidate_runs": 82725,
+      "ignored_short_event_rows": 221,
+      "negative_rows": 213990,
+      "patients": 53,
+      "positive_rows": 17202,
+      "rows": 231413
+    },
+    "eval_all": {
+      "candidate_runs": 27263,
+      "ignored_short_event_rows": 272,
+      "negative_rows": 65635,
+      "patients": 43,
+      "positive_rows": 14464,
+      "rows": 80371
+    },
+    "train_sampled": {
+      "candidate_runs": 24753,
+      "ignored_short_event_rows": 0,
+      "negative_rows": 20686,
+      "patients": 528,
+      "positive_rows": 26313,
+      "rows": 46999
+    }
+  },
+  "detector_type": "experimental TUSZ per-second sequential 460-D confirmation",
+  "dev_event_marker_constraint": {
+    "exact_event_comparison_view": {
+      "selected_metrics": {
+        "alarm_duty_cycle": 0.11204316042047183,
+        "censored_alarms": 3307,
+        "detected_events": 439,
+        "event_sensitivity": 0.9543478260869566,
+        "events": 460,
+        "false_alarms": 53710,
+        "false_alarms_per_hour": 125.45834720742425,
+        "ignored_alarms": 51,
+        "median_detection_latency_seconds": -12.97629999999998,
+        "missed_events": 21,
+        "nonseizure_hours": 428.11021502777777
+      },
+      "source_candidate_metrics": {
+        "alarm_duty_cycle": 0.13899959972671214,
+        "censored_alarms": 4041,
+        "detected_events": 448,
+        "event_sensitivity": 0.9739130434782609,
+        "events": 460,
+        "false_alarms": 78168,
+        "false_alarms_per_hour": 182.5884953362491,
+        "ignored_alarms": 68,
+        "median_detection_latency_seconds": -21.134850000000014,
+        "missed_events": 12,
+        "nonseizure_hours": 428.11021502777777
+      }
+    },
+    "false_alarms_per_hour_ceiling": 127.8119718715603,
+    "grid": [
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1389995677585483,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78168,
+          "false_alarms_per_hour": 182.58853124508616,
+          "ignored_alarms": 68,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.0,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1389995677585483,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78168,
+          "false_alarms_per_hour": 182.58853124508616,
+          "ignored_alarms": 68,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.001,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1389995677585483,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78168,
+          "false_alarms_per_hour": 182.58853124508616,
+          "ignored_alarms": 68,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.002,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1389956746792992,
+          "censored_alarms": 4048,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 78164,
+          "false_alarms_per_hour": 182.57918785488837,
+          "ignored_alarms": 68,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.005,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1386900679582467,
+          "censored_alarms": 4041,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 77856,
+          "false_alarms_per_hour": 181.85974680965904,
+          "ignored_alarms": 69,
+          "median_detection_latency_seconds": -21.083000000000027,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.01,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.13153302354012464,
+          "censored_alarms": 3865,
+          "detected_events": 441,
+          "event_sensitivity": 0.9756637168141593,
+          "events": 452,
+          "false_alarms": 71763,
+          "false_alarms_per_hour": 167.62742769088524,
+          "ignored_alarms": 65,
+          "median_detection_latency_seconds": -19.564200000000028,
+          "missed_events": 11,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.02,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.07790718565692849,
+          "censored_alarms": 2937,
+          "detected_events": 419,
+          "event_sensitivity": 0.9269911504424779,
+          "events": 452,
+          "false_alarms": 38368,
+          "false_alarms_per_hour": 89.62179877713983,
+          "ignored_alarms": 68,
+          "median_detection_latency_seconds": -5.414700000000039,
+          "missed_events": 33,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.05,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.030673684108117844,
+          "censored_alarms": 1756,
+          "detected_events": 343,
+          "event_sensitivity": 0.7588495575221239,
+          "events": 452,
+          "false_alarms": 15377,
+          "false_alarms_per_hour": 35.91832776782942,
+          "ignored_alarms": 77,
+          "median_detection_latency_seconds": 4.744800000000055,
+          "missed_events": 109,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.1,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00388934695400039,
+          "censored_alarms": 497,
+          "detected_events": 177,
+          "event_sensitivity": 0.3915929203539823,
+          "events": 452,
+          "false_alarms": 3070,
+          "false_alarms_per_hour": 7.171051976798876,
+          "ignored_alarms": 23,
+          "median_detection_latency_seconds": 11.030299999999897,
+          "missed_events": 275,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.2,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00030791142396795695,
+          "censored_alarms": 138,
+          "detected_events": 59,
+          "event_sensitivity": 0.13053097345132744,
+          "events": 452,
+          "false_alarms": 302,
+          "false_alarms_per_hour": 0.7054259599326581,
+          "ignored_alarms": 5,
+          "median_detection_latency_seconds": 15.409700000000043,
+          "missed_events": 393,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.3,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 2,
+          "event_sensitivity": 0.004424778761061947,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": 28.969750000000005,
+          "missed_events": 450,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.5,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.7,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.9,
+        "vote_window": 1,
+        "votes_required": 1
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.0,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.001,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.002,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737155562822463,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29628,
+          "false_alarms_per_hour": 69.20649119498276,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12270899807945383,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61227,
+          "false_alarms_per_hour": 143.01693790992337,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11776968421309084,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56424,
+          "false_alarms_per_hour": 131.79786212993477,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754064138393683,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56204,
+          "false_alarms_per_hour": 131.28397566905667,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278075707454693,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51500,
+          "false_alarms_per_hour": 120.29614879646323,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529371624806946,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44560,
+          "false_alarms_per_hour": 104.08536680330876,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.005,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08728655673128646,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29556,
+          "false_alarms_per_hour": 69.03831017142267,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12262464802905718,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61155,
+          "false_alarms_per_hour": 142.84875688636328,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11768468531615267,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56352,
+          "false_alarms_per_hour": 131.62968110637468,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11745564248699866,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56132,
+          "false_alarms_per_hour": 131.11579464549658,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11269575817760877,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51428,
+          "false_alarms_per_hour": 120.12796777290312,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10520871735113128,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44488,
+          "false_alarms_per_hour": 103.91718577974865,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.01,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08468659853296537,
+          "censored_alarms": 1983,
+          "detected_events": 422,
+          "event_sensitivity": 0.9336283185840708,
+          "events": 452,
+          "false_alarms": 27694,
+          "false_alarms_per_hour": 64.68896203435442,
+          "ignored_alarms": 43,
+          "median_detection_latency_seconds": -5.2390000000000025,
+          "missed_events": 30,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12033354078449612,
+          "censored_alarms": 3480,
+          "detected_events": 436,
+          "event_sensitivity": 0.9646017699115044,
+          "events": 452,
+          "false_alarms": 59629,
+          "false_alarms_per_hour": 139.28425352590884,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.190600000000046,
+          "missed_events": 16,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11524499221358521,
+          "censored_alarms": 3325,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 54654,
+          "false_alarms_per_hour": 127.66341196741556,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -12.993600000000015,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11501140745864062,
+          "censored_alarms": 3319,
+          "detected_events": 430,
+          "event_sensitivity": 0.9513274336283186,
+          "events": 452,
+          "false_alarms": 54428,
+          "false_alarms_per_hour": 127.13551042124078,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -13.000350000000026,
+          "missed_events": 22,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11016847079193708,
+          "censored_alarms": 3145,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 49640,
+          "false_alarms_per_hour": 115.95147235449387,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -11.418099999999981,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1026340641679292,
+          "censored_alarms": 2883,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 42652,
+          "false_alarms_per_hour": 99.628569678966,
+          "ignored_alarms": 47,
+          "median_detection_latency_seconds": -8.987199999999973,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.02,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.056811426607529525,
+          "censored_alarms": 1449,
+          "detected_events": 399,
+          "event_sensitivity": 0.8827433628318584,
+          "events": 452,
+          "false_alarms": 15466,
+          "false_alarms_per_hour": 36.1262181997301,
+          "ignored_alarms": 44,
+          "median_detection_latency_seconds": 1.9442,
+          "missed_events": 53,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.05,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.024754293575072688,
+          "censored_alarms": 713,
+          "detected_events": 290,
+          "event_sensitivity": 0.6415929203539823,
+          "events": 452,
+          "false_alarms": 6180,
+          "false_alarms_per_hour": 14.435537855575587,
+          "ignored_alarms": 48,
+          "median_detection_latency_seconds": 6.028099999999949,
+          "missed_events": 162,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.1,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0028287108633017373,
+          "censored_alarms": 160,
+          "detected_events": 125,
+          "event_sensitivity": 0.27654867256637167,
+          "events": 452,
+          "false_alarms": 1064,
+          "false_alarms_per_hour": 2.4853417926104244,
+          "ignored_alarms": 14,
+          "median_detection_latency_seconds": 12.086500000000001,
+          "missed_events": 327,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.2,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0002071299837540311,
+          "censored_alarms": 35,
+          "detected_events": 42,
+          "event_sensitivity": 0.09292035398230089,
+          "events": 452,
+          "false_alarms": 96,
+          "false_alarms_per_hour": 0.22424136474680523,
+          "ignored_alarms": 5,
+          "median_detection_latency_seconds": 25.3129,
+          "missed_events": 410,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.3,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 1,
+          "event_sensitivity": 0.0022123893805309734,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": 28.959100000000007,
+          "missed_events": 451,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.5,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.7,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.9,
+        "vote_window": 3,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06773558606208359,
+          "censored_alarms": 1282,
+          "detected_events": 395,
+          "event_sensitivity": 0.8738938053097345,
+          "events": 452,
+          "false_alarms": 16441,
+          "false_alarms_per_hour": 38.403669560439845,
+          "ignored_alarms": 36,
+          "median_detection_latency_seconds": -1.019599999999997,
+          "missed_events": 57,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11872785822126375,
+          "censored_alarms": 3497,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 59538,
+          "false_alarms_per_hour": 139.07169139890928,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.270100000000014,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.1120814267034485,
+          "censored_alarms": 3315,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 53741,
+          "false_alarms_per_hour": 125.53078315477146,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.984949999999998,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11176738497735635,
+          "censored_alarms": 3301,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53469,
+          "false_alarms_per_hour": 124.89543262132217,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.97629999999998,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10532095158164946,
+          "censored_alarms": 3089,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 47781,
+          "false_alarms_per_hour": 111.60913176007396,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.974800000000016,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09482882192506656,
+          "censored_alarms": 2777,
+          "detected_events": 423,
+          "event_sensitivity": 0.9358407079646017,
+          "events": 452,
+          "false_alarms": 38787,
+          "false_alarms_per_hour": 90.60051890035766,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -6.084,
+          "missed_events": 29,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.0,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06773558606208359,
+          "censored_alarms": 1282,
+          "detected_events": 395,
+          "event_sensitivity": 0.8738938053097345,
+          "events": 452,
+          "false_alarms": 16441,
+          "false_alarms_per_hour": 38.403669560439845,
+          "ignored_alarms": 36,
+          "median_detection_latency_seconds": -1.019599999999997,
+          "missed_events": 57,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11872785822126375,
+          "censored_alarms": 3497,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 59538,
+          "false_alarms_per_hour": 139.07169139890928,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.270100000000014,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.1120814267034485,
+          "censored_alarms": 3315,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 53741,
+          "false_alarms_per_hour": 125.53078315477146,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.984949999999998,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11176738497735635,
+          "censored_alarms": 3301,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53469,
+          "false_alarms_per_hour": 124.89543262132217,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.97629999999998,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10532095158164946,
+          "censored_alarms": 3089,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 47781,
+          "false_alarms_per_hour": 111.60913176007396,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.974800000000016,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09482882192506656,
+          "censored_alarms": 2777,
+          "detected_events": 423,
+          "event_sensitivity": 0.9358407079646017,
+          "events": 452,
+          "false_alarms": 38787,
+          "false_alarms_per_hour": 90.60051890035766,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -6.084,
+          "missed_events": 29,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.001,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06773558606208359,
+          "censored_alarms": 1282,
+          "detected_events": 395,
+          "event_sensitivity": 0.8738938053097345,
+          "events": 452,
+          "false_alarms": 16441,
+          "false_alarms_per_hour": 38.403669560439845,
+          "ignored_alarms": 36,
+          "median_detection_latency_seconds": -1.019599999999997,
+          "missed_events": 57,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11872785822126375,
+          "censored_alarms": 3497,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 59538,
+          "false_alarms_per_hour": 139.07169139890928,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.270100000000014,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.1120814267034485,
+          "censored_alarms": 3315,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 53741,
+          "false_alarms_per_hour": 125.53078315477146,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.984949999999998,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11176738497735635,
+          "censored_alarms": 3301,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53469,
+          "false_alarms_per_hour": 124.89543262132217,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.97629999999998,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10532095158164946,
+          "censored_alarms": 3089,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 47781,
+          "false_alarms_per_hour": 111.60913176007396,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.974800000000016,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09482882192506656,
+          "censored_alarms": 2777,
+          "detected_events": 423,
+          "event_sensitivity": 0.9358407079646017,
+          "events": 452,
+          "false_alarms": 38787,
+          "false_alarms_per_hour": 90.60051890035766,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -6.084,
+          "missed_events": 29,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.002,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06773558606208359,
+          "censored_alarms": 1282,
+          "detected_events": 395,
+          "event_sensitivity": 0.8738938053097345,
+          "events": 452,
+          "false_alarms": 16441,
+          "false_alarms_per_hour": 38.403669560439845,
+          "ignored_alarms": 36,
+          "median_detection_latency_seconds": -1.019599999999997,
+          "missed_events": 57,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11872785822126375,
+          "censored_alarms": 3497,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 59538,
+          "false_alarms_per_hour": 139.07169139890928,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.270100000000014,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.1120814267034485,
+          "censored_alarms": 3315,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 53741,
+          "false_alarms_per_hour": 125.53078315477146,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.984949999999998,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11176738497735635,
+          "censored_alarms": 3301,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53469,
+          "false_alarms_per_hour": 124.89543262132217,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.97629999999998,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10532095158164946,
+          "censored_alarms": 3089,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 47781,
+          "false_alarms_per_hour": 111.60913176007396,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.974800000000016,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09482882192506656,
+          "censored_alarms": 2777,
+          "detected_events": 423,
+          "event_sensitivity": 0.9358407079646017,
+          "events": 452,
+          "false_alarms": 38787,
+          "false_alarms_per_hour": 90.60051890035766,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -6.084,
+          "missed_events": 29,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.005,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06769405988342676,
+          "censored_alarms": 1281,
+          "detected_events": 395,
+          "event_sensitivity": 0.8738938053097345,
+          "events": 452,
+          "false_alarms": 16410,
+          "false_alarms_per_hour": 38.33125828640702,
+          "ignored_alarms": 36,
+          "median_detection_latency_seconds": -0.9887999999999693,
+          "missed_events": 57,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11869087396839752,
+          "censored_alarms": 3497,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 59509,
+          "false_alarms_per_hour": 139.00395181997533,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -15.111100000000079,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": true,
+        "metrics": {
+          "alarm_duty_cycle": 0.11204314475749926,
+          "censored_alarms": 3314,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 53710,
+          "false_alarms_per_hour": 125.45837188073864,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.547999999999988,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11172910303140708,
+          "censored_alarms": 3300,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53438,
+          "false_alarms_per_hour": 124.82302134728936,
+          "ignored_alarms": 51,
+          "median_detection_latency_seconds": -12.119699999999995,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10528007424953416,
+          "censored_alarms": 3088,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 47750,
+          "false_alarms_per_hour": 111.53672048604115,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09478794459295126,
+          "censored_alarms": 2776,
+          "detected_events": 423,
+          "event_sensitivity": 0.9358407079646017,
+          "events": 452,
+          "false_alarms": 38756,
+          "false_alarms_per_hour": 90.52810762632483,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -6.053900000000112,
+          "missed_events": 29,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.01,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.06629137875828942,
+          "censored_alarms": 1252,
+          "detected_events": 394,
+          "event_sensitivity": 0.8716814159292036,
+          "events": 452,
+          "false_alarms": 15648,
+          "false_alarms_per_hour": 36.551342453729255,
+          "ignored_alarms": 33,
+          "median_detection_latency_seconds": 0.3822499999999991,
+          "missed_events": 58,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11768258668689881,
+          "censored_alarms": 3483,
+          "detected_events": 436,
+          "event_sensitivity": 0.9646017699115044,
+          "events": 452,
+          "false_alarms": 59055,
+          "false_alarms_per_hour": 137.9434770325269,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -15.08585000000005,
+          "missed_events": 16,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1108902695508443,
+          "censored_alarms": 3293,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 53140,
+          "false_alarms_per_hour": 124.12693877755447,
+          "ignored_alarms": 48,
+          "median_detection_latency_seconds": -12.049200000000042,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11057168589896155,
+          "censored_alarms": 3279,
+          "detected_events": 430,
+          "event_sensitivity": 0.9513274336283186,
+          "events": 452,
+          "false_alarms": 52865,
+          "false_alarms_per_hour": 123.48458070145686,
+          "ignored_alarms": 48,
+          "median_detection_latency_seconds": -12.041350000000019,
+          "missed_events": 22,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10402857436856927,
+          "censored_alarms": 3065,
+          "detected_events": 425,
+          "event_sensitivity": 0.9402654867256637,
+          "events": 452,
+          "false_alarms": 47088,
+          "false_alarms_per_hour": 109.99038940830796,
+          "ignored_alarms": 47,
+          "median_detection_latency_seconds": -8.982799999999997,
+          "missed_events": 27,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.09343717119113491,
+          "censored_alarms": 2748,
+          "detected_events": 422,
+          "event_sensitivity": 0.9336283185840708,
+          "events": 452,
+          "false_alarms": 38031,
+          "false_alarms_per_hour": 88.83461815297656,
+          "ignored_alarms": 42,
+          "median_detection_latency_seconds": -5.2073500000000195,
+          "missed_events": 30,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.02,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.04730764264772314,
+          "censored_alarms": 922,
+          "detected_events": 368,
+          "event_sensitivity": 0.8141592920353983,
+          "events": 452,
+          "false_alarms": 9375,
+          "false_alarms_per_hour": 21.898570776055198,
+          "ignored_alarms": 35,
+          "median_detection_latency_seconds": 3.688600000000008,
+          "missed_events": 84,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.05,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.021789272576137372,
+          "censored_alarms": 427,
+          "detected_events": 255,
+          "event_sensitivity": 0.5641592920353983,
+          "events": 452,
+          "false_alarms": 3865,
+          "false_alarms_per_hour": 9.028050778608357,
+          "ignored_alarms": 35,
+          "median_detection_latency_seconds": 7.966199999999958,
+          "missed_events": 197,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.1,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0023345991038153636,
+          "censored_alarms": 90,
+          "detected_events": 106,
+          "event_sensitivity": 0.2345132743362832,
+          "events": 452,
+          "false_alarms": 634,
+          "false_alarms_per_hour": 1.480927346348693,
+          "ignored_alarms": 11,
+          "median_detection_latency_seconds": 13.989899999999977,
+          "missed_events": 346,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.2,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0001495383647293597,
+          "censored_alarms": 27,
+          "detected_events": 32,
+          "event_sensitivity": 0.07079646017699115,
+          "events": 452,
+          "false_alarms": 57,
+          "false_alarms_per_hour": 0.13314331031841561,
+          "ignored_alarms": 1,
+          "median_detection_latency_seconds": 26.3129,
+          "missed_events": 420,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.3,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.5,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.7,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.9,
+        "vote_window": 5,
+        "votes_required": 3
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.0,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.001,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737285332130766,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29630,
+          "false_alarms_per_hour": 69.21116289008165,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12271029577253685,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61229,
+          "false_alarms_per_hour": 143.02160960502226,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11777098190617385,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56426,
+          "false_alarms_per_hour": 131.80253382503366,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754193907701986,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56206,
+          "false_alarms_per_hour": 131.28864736415557,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278205476762997,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51502,
+          "false_alarms_per_hour": 120.3008204915621,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529501394115248,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44562,
+          "false_alarms_per_hour": 104.09003849840765,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.002,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08737155562822463,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29628,
+          "false_alarms_per_hour": 69.20649119498276,
+          "ignored_alarms": 45,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12270899807945383,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61227,
+          "false_alarms_per_hour": 143.01693790992337,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11776968421309084,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56424,
+          "false_alarms_per_hour": 131.79786212993477,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11754064138393683,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56204,
+          "false_alarms_per_hour": 131.28397566905667,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11278075707454693,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51500,
+          "false_alarms_per_hour": 120.29614879646323,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10529371624806946,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44560,
+          "false_alarms_per_hour": 104.08536680330876,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.005,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08726968672120713,
+          "censored_alarms": 2040,
+          "detected_events": 424,
+          "event_sensitivity": 0.9380530973451328,
+          "events": 452,
+          "false_alarms": 29553,
+          "false_alarms_per_hour": 69.03130262877433,
+          "ignored_alarms": 46,
+          "median_detection_latency_seconds": -7.078199999999995,
+          "missed_events": 28,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.12260842686551936,
+          "censored_alarms": 3516,
+          "detected_events": 437,
+          "event_sensitivity": 0.9668141592920354,
+          "events": 452,
+          "false_alarms": 61152,
+          "false_alarms_per_hour": 142.84174934371492,
+          "ignored_alarms": 55,
+          "median_detection_latency_seconds": -15.947799999999972,
+          "missed_events": 15,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11766846415261485,
+          "censored_alarms": 3373,
+          "detected_events": 433,
+          "event_sensitivity": 0.9579646017699115,
+          "events": 452,
+          "false_alarms": 56349,
+          "false_alarms_per_hour": 131.62267356372632,
+          "ignored_alarms": 55,
+          "median_detection_latency_seconds": -13.891500000000008,
+          "missed_events": 19,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11743942132346084,
+          "censored_alarms": 3367,
+          "detected_events": 432,
+          "event_sensitivity": 0.9557522123893806,
+          "events": 452,
+          "false_alarms": 56129,
+          "false_alarms_per_hour": 131.10878710284823,
+          "ignored_alarms": 55,
+          "median_detection_latency_seconds": -13.932700000000011,
+          "missed_events": 20,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11267888816752944,
+          "censored_alarms": 3195,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 51425,
+          "false_alarms_per_hour": 120.12096023025478,
+          "ignored_alarms": 54,
+          "median_detection_latency_seconds": -12.02249999999998,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10519184734105196,
+          "censored_alarms": 2940,
+          "detected_events": 428,
+          "event_sensitivity": 0.9469026548672567,
+          "events": 452,
+          "false_alarms": 44485,
+          "false_alarms_per_hour": 103.91017823710033,
+          "ignored_alarms": 50,
+          "median_detection_latency_seconds": -10.970350000000018,
+          "missed_events": 24,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.01,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.08415658752179948,
+          "censored_alarms": 1991,
+          "detected_events": 422,
+          "event_sensitivity": 0.9336283185840708,
+          "events": 452,
+          "false_alarms": 27728,
+          "false_alarms_per_hour": 64.76838085103557,
+          "ignored_alarms": 44,
+          "median_detection_latency_seconds": -5.017150000000015,
+          "missed_events": 30,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.1198976125218496,
+          "censored_alarms": 3490,
+          "detected_events": 436,
+          "event_sensitivity": 0.9646017699115044,
+          "events": 452,
+          "false_alarms": 59702,
+          "false_alarms_per_hour": 139.4547703970184,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -15.190600000000046,
+          "missed_events": 16,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11476688892574036,
+          "censored_alarms": 3333,
+          "detected_events": 431,
+          "event_sensitivity": 0.9535398230088495,
+          "events": 452,
+          "false_alarms": 54710,
+          "false_alarms_per_hour": 127.79421943018453,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -12.993600000000015,
+          "missed_events": 21,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.03475,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.11453330417079577,
+          "censored_alarms": 3327,
+          "detected_events": 430,
+          "event_sensitivity": 0.9513274336283186,
+          "events": 452,
+          "false_alarms": 54484,
+          "false_alarms_per_hour": 127.26631788400975,
+          "ignored_alarms": 53,
+          "median_detection_latency_seconds": -13.000350000000026,
+          "missed_events": 22,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.035,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10966441364243171,
+          "censored_alarms": 3153,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 49684,
+          "false_alarms_per_hour": 116.05424964666949,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": -10.974800000000016,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.04,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.10211054162217843,
+          "censored_alarms": 2891,
+          "detected_events": 426,
+          "event_sensitivity": 0.9424778761061947,
+          "events": 452,
+          "false_alarms": 42688,
+          "false_alarms_per_hour": 99.71266019074606,
+          "ignored_alarms": 48,
+          "median_detection_latency_seconds": -8.18744999999997,
+          "missed_events": 26,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": 0.05,
+        "threshold": 0.02,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.052504999020335806,
+          "censored_alarms": 1514,
+          "detected_events": 399,
+          "event_sensitivity": 0.8827433628318584,
+          "events": 452,
+          "false_alarms": 15920,
+          "false_alarms_per_hour": 37.18669298717853,
+          "ignored_alarms": 49,
+          "median_detection_latency_seconds": 1.9460999999998876,
+          "missed_events": 53,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.05,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.02046807794695502,
+          "censored_alarms": 786,
+          "detected_events": 283,
+          "event_sensitivity": 0.6261061946902655,
+          "events": 452,
+          "false_alarms": 6690,
+          "false_alarms_per_hour": 15.626820105792989,
+          "ignored_alarms": 52,
+          "median_detection_latency_seconds": 6.046800000000005,
+          "missed_events": 169,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.1,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0018535917086199975,
+          "censored_alarms": 189,
+          "detected_events": 119,
+          "event_sensitivity": 0.26327433628318586,
+          "events": 452,
+          "false_alarms": 1052,
+          "false_alarms_per_hour": 2.457311622017074,
+          "ignored_alarms": 13,
+          "median_detection_latency_seconds": 13.998199999999997,
+          "missed_events": 333,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.2,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.00011066207534808199,
+          "censored_alarms": 43,
+          "detected_events": 38,
+          "event_sensitivity": 0.084070796460177,
+          "events": 452,
+          "false_alarms": 92,
+          "false_alarms_per_hour": 0.21489797454902168,
+          "ignored_alarms": 5,
+          "median_detection_latency_seconds": 24.335149999999995,
+          "missed_events": 414,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.3,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 1,
+          "event_sensitivity": 0.0022123893805309734,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": 28.959100000000007,
+          "missed_events": 451,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.5,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.7,
+        "vote_window": 2,
+        "votes_required": 2
+      },
+      {
+        "eligible": false,
+        "metrics": {
+          "alarm_duty_cycle": 0.0,
+          "censored_alarms": 0,
+          "detected_events": 0,
+          "event_sensitivity": 0.0,
+          "events": 452,
+          "false_alarms": 0,
+          "false_alarms_per_hour": 0.0,
+          "ignored_alarms": 0,
+          "median_detection_latency_seconds": null,
+          "missed_events": 452,
+          "nonseizure_hours": 428.1101308333333
+        },
+        "override_threshold": null,
+        "threshold": 0.9,
+        "vote_window": 2,
+        "votes_required": 2
+      }
+    ],
+    "maximum_sensitivity_loss": 0.02,
+    "minimum_false_alarm_reduction": 0.3,
+    "scoring_view": "short_event_ignore",
+    "selected_metrics": {
+      "alarm_duty_cycle": 0.11204314475749926,
+      "censored_alarms": 3314,
+      "detected_events": 432,
+      "event_sensitivity": 0.9557522123893806,
+      "events": 452,
+      "false_alarms": 53710,
+      "false_alarms_per_hour": 125.45837188073864,
+      "ignored_alarms": 51,
+      "median_detection_latency_seconds": -12.547999999999988,
+      "missed_events": 20,
+      "nonseizure_hours": 428.1101308333333
+    },
+    "sensitivity_floor": 0.9556637168141593,
+    "source_candidate_metrics": {
+      "alarm_duty_cycle": 0.1389995677585483,
+      "censored_alarms": 4048,
+      "detected_events": 441,
+      "event_sensitivity": 0.9756637168141593,
+      "events": 452,
+      "false_alarms": 78168,
+      "false_alarms_per_hour": 182.58853124508616,
+      "ignored_alarms": 68,
+      "median_detection_latency_seconds": -21.083000000000027,
+      "missed_events": 11,
+      "nonseizure_hours": 428.1101308333333
+    },
+    "strict_view": {
+      "selected_metrics": {
+        "alarm_duty_cycle": 0.11214401245719019,
+        "censored_alarms": 3314,
+        "detected_events": 432,
+        "event_sensitivity": 0.9557522123893806,
+        "events": 452,
+        "false_alarms": 53761,
+        "false_alarms_per_hour": 125.55780720823324,
+        "ignored_alarms": 0,
+        "median_detection_latency_seconds": -12.547999999999988,
+        "missed_events": 20,
+        "nonseizure_hours": 428.1772770277778
+      },
+      "source_candidate_metrics": {
+        "alarm_duty_cycle": 0.13910593780249253,
+        "censored_alarms": 4048,
+        "detected_events": 441,
+        "event_sensitivity": 0.9756637168141593,
+        "events": 452,
+        "false_alarms": 78236,
+        "false_alarms_per_hour": 182.7187106776908,
+        "ignored_alarms": 0,
+        "median_detection_latency_seconds": -21.083000000000027,
+        "missed_events": 11,
+        "nonseizure_hours": 428.1772770277778
+      }
+    }
+  },
+  "eval": {
+    "confirmed_metrics": {
+      "alarm_duty_cycle": 0.11881587606540613,
+      "censored_alarms": 2218,
+      "detected_events": 278,
+      "event_sensitivity": 0.9084967320261438,
+      "events": 306,
+      "false_alarms": 16903,
+      "false_alarms_per_hour": 138.64201583609986,
+      "ignored_alarms": 69,
+      "median_detection_latency_seconds": -7.019149999999996,
+      "missed_events": 28,
+      "nonseizure_hours": 121.91830808333333
+    },
+    "exact_event_comparison_view": {
+      "confirmed_metrics": {
+        "alarm_duty_cycle": 0.11881587606540613,
+        "censored_alarms": 2218,
+        "detected_events": 278,
+        "event_sensitivity": 0.9084967320261438,
+        "events": 306,
+        "false_alarms": 16903,
+        "false_alarms_per_hour": 138.64201583609986,
+        "ignored_alarms": 69,
+        "median_detection_latency_seconds": -7.019149999999996,
+        "missed_events": 28,
+        "nonseizure_hours": 121.91830808333333
+      },
+      "source_candidate_metrics": {
+        "alarm_duty_cycle": 0.14987054773284667,
+        "censored_alarms": 2584,
+        "detected_events": 284,
+        "event_sensitivity": 0.9281045751633987,
+        "events": 306,
+        "false_alarms": 24292,
+        "false_alarms_per_hour": 199.24817184467477,
+        "ignored_alarms": 103,
+        "median_detection_latency_seconds": -12.49690000000001,
+        "missed_events": 22,
+        "nonseizure_hours": 121.91830808333333
+      }
+    },
+    "source_candidate_metrics": {
+      "alarm_duty_cycle": 0.14987054773284667,
+      "censored_alarms": 2584,
+      "detected_events": 284,
+      "event_sensitivity": 0.9281045751633987,
+      "events": 306,
+      "false_alarms": 24292,
+      "false_alarms_per_hour": 199.24817184467477,
+      "ignored_alarms": 103,
+      "median_detection_latency_seconds": -12.49690000000001,
+      "missed_events": 22,
+      "nonseizure_hours": 121.91830808333333
+    },
+    "strict_view": {
+      "confirmed_metrics": {
+        "alarm_duty_cycle": 0.11910277551477833,
+        "censored_alarms": 2218,
+        "detected_events": 278,
+        "event_sensitivity": 0.9084967320261438,
+        "events": 306,
+        "false_alarms": 16972,
+        "false_alarms_per_hour": 139.1094157745303,
+        "ignored_alarms": 0,
+        "median_detection_latency_seconds": -7.019149999999996,
+        "missed_events": 28,
+        "nonseizure_hours": 122.00468175
+      },
+      "source_candidate_metrics": {
+        "alarm_duty_cycle": 0.15030757347692247,
+        "censored_alarms": 2584,
+        "detected_events": 284,
+        "event_sensitivity": 0.9281045751633987,
+        "events": 306,
+        "false_alarms": 24395,
+        "false_alarms_per_hour": 199.951343260645,
+        "ignored_alarms": 0,
+        "median_detection_latency_seconds": -12.49690000000001,
+        "missed_events": 22,
+        "nonseizure_hours": 122.00468175
+      }
+    },
+    "zero_tolerance_view": {
+      "confirmed_metrics": {
+        "alarm_duty_cycle": 0.11881587606540613,
+        "censored_alarms": 1791,
+        "detected_events": 271,
+        "event_sensitivity": 0.8856209150326797,
+        "events": 306,
+        "false_alarms": 17352,
+        "false_alarms_per_hour": 142.32480972537448,
+        "ignored_alarms": 54,
+        "median_detection_latency_seconds": 5.135199999999941,
+        "missed_events": 35,
+        "nonseizure_hours": 121.91830808333333
+      },
+      "source_candidate_metrics": {
+        "alarm_duty_cycle": 0.14987054773284667,
+        "censored_alarms": 1979,
+        "detected_events": 275,
+        "event_sensitivity": 0.8986928104575164,
+        "events": 306,
+        "false_alarms": 24952,
+        "false_alarms_per_hour": 204.6616327955016,
+        "ignored_alarms": 57,
+        "median_detection_latency_seconds": 3.990000000000009,
+        "missed_events": 31,
+        "nonseizure_hours": 121.91830808333333
+      }
+    }
+  },
+  "feature_dim": 460,
+  "feature_schema_id": "candidate_sequential_causal_temporal_spatial460_v1",
+  "format_version": 1,
+  "frozen_settings": {
+    "calibrator": {
+      "fitted": true,
+      "intercept": -2.746682540015891,
+      "slope": 0.6265827478766178
+    },
+    "confirmation_threshold": 0.01,
+    "early_detection_tolerance_seconds": 30.0,
+    "frozen_at_utc": "2026-08-07T10:39:56.969662+00:00",
+    "override_threshold": 0.03475,
+    "short_event_policy": "ignore merged events with duration <= threshold",
+    "vote_window": 5,
+    "votes_required": 3
+  },
+  "sampling": {
+    "ignored_rows": 890,
+    "negative_patients": 525,
+    "negative_rows": 20686,
+    "negative_rows_per_patient_cap": 50,
+    "negative_rows_per_patient_max": 50,
+    "negative_rows_per_patient_min": 1,
+    "positive_events": 1561,
+    "positive_rows": 26313,
+    "positive_rows_per_event_cap": 20,
+    "positive_rows_per_event_max": 20,
+    "positive_rows_per_event_min": 1
+  },
+  "scoring_policy": {
+    "early_detection_tolerance_seconds": 30.0,
+    "exact_event_comparison_view": "unmerged official annotation rows",
+    "false_alarm_denominator": "recording time excluding target and ignored event durations",
+    "primary_view": "short_event_ignore",
+    "strict_view": "short-event alarms count false",
+    "zero_tolerance_view": "reported separately for eval"
+  },
+  "target_policy": {
+    "episode_normalization": "annotations separated by <=1 second merged per record before duration classification",
+    "ignored": "merged event duration <= 10s",
+    "positive": "merged event duration > 10s"
+  },
+  "training_weight_sums": {
+    "negative": 23499.5,
+    "positive": 23499.499999999996
+  }
+}

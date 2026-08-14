@@ -1,0 +1,118 @@
+{
+  "accepted": false,
+  "continuous_display_contract": "v12 regressor only; no tier hard fusion",
+  "dev": {
+    "benchmark_role": "iterative development benchmark; previous dev results informed v15 design",
+    "continuous_burden": {
+      "bias": 0.015319841323028351,
+      "mae": 0.033286454723588633,
+      "points": 1567972,
+      "rmse": 0.0774067550676754,
+      "source": "unchanged v12 direct continuous regressor; tier heads are not fused"
+    },
+    "ordinal_projection": {
+      "constraint": "p90 <= p30 <= p10",
+      "maximum_absolute_adjustment": 0.41260906060536706,
+      "method": "row-wise L2 isotonic projection (PAVA)",
+      "projected_rows": 740146,
+      "raw_violation_rows": 740146,
+      "rows": 1567972
+    },
+    "tiers": {
+      "tier10": {
+        "detected_reference_notifications": 46,
+        "false_escalations_per_hour": 1.0400695930794683,
+        "false_predicted_notifications": 453,
+        "median_crossing_latency_seconds": 0.0,
+        "missed_reference_notifications": 126,
+        "persistence_seconds": 15,
+        "reference_notifications": 172,
+        "reference_sensitivity": 0.26744186046511625,
+        "threshold": 0.77
+      },
+      "tier30": {
+        "detected_reference_notifications": 4,
+        "false_escalations_per_hour": 0.47755954825723934,
+        "false_predicted_notifications": 208,
+        "median_crossing_latency_seconds": -4.0,
+        "missed_reference_notifications": 75,
+        "persistence_seconds": 75,
+        "reference_notifications": 79,
+        "reference_sensitivity": 0.05063291139240506,
+        "threshold": 0.82
+      },
+      "tier90": {
+        "detected_reference_notifications": 0,
+        "false_escalations_per_hour": 0.4660797514241326,
+        "false_predicted_notifications": 203,
+        "median_crossing_latency_seconds": null,
+        "missed_reference_notifications": 10,
+        "persistence_seconds": 1,
+        "reference_notifications": 10,
+        "reference_sensitivity": 0.0,
+        "threshold": 0.85
+      }
+    },
+    "used_for_model_or_threshold_selection": false
+  },
+  "dev_acceptance_checks": {
+    "absolute_continuous_bias_at_most_0_015": false,
+    "continuous_mae_at_most_0_060": true,
+    "tier10_error_rate_at_most_1_5_per_hour": true,
+    "tier10_sensitivity_at_least_0_25": true,
+    "tier30_error_rate_at_most_0_65_per_hour": true,
+    "tier30_sensitivity_at_least_0_061": false
+  },
+  "eval_loaded": false,
+  "format_version": 1,
+  "status": "rejected_on_iterative_development_benchmark",
+  "train_oof_selection": {
+    "false_escalation_ceilings_per_hour": {
+      "tier10": 1.5,
+      "tier30": 0.65
+    },
+    "feasible_combinations": 376,
+    "minimum_sensitivity": {
+      "tier10": 0.25,
+      "tier30": 0.061
+    },
+    "probability_order_constraint": "p10 >= p30 >= p90",
+    "selection_objective": "meet tier10/tier30 OOF gates; maximize minimum and summed sensitivity, then tier90 sensitivity and lower false rate",
+    "threshold_order_constraint": "t10 <= t30 <= t90",
+    "tiers": {
+      "tier10": {
+        "detected_reference_notifications": 189,
+        "false_escalations_per_hour": 1.3155021101473747,
+        "false_predicted_notifications": 1198,
+        "median_crossing_latency_seconds": 0.0,
+        "missed_reference_notifications": 481,
+        "persistence_seconds": 15,
+        "reference_notifications": 670,
+        "reference_sensitivity": 0.282089552238806,
+        "threshold": 0.77
+      },
+      "tier30": {
+        "detected_reference_notifications": 24,
+        "false_escalations_per_hour": 0.6379855809646283,
+        "false_predicted_notifications": 581,
+        "median_crossing_latency_seconds": 0.0,
+        "missed_reference_notifications": 335,
+        "persistence_seconds": 75,
+        "reference_notifications": 359,
+        "reference_sensitivity": 0.06685236768802229,
+        "threshold": 0.82
+      },
+      "tier90": {
+        "detected_reference_notifications": 1,
+        "false_escalations_per_hour": 0.5347658828395422,
+        "false_predicted_notifications": 487,
+        "median_crossing_latency_seconds": -10.0,
+        "missed_reference_notifications": 67,
+        "persistence_seconds": 1,
+        "reference_notifications": 68,
+        "reference_sensitivity": 0.014705882352941176,
+        "threshold": 0.85
+      }
+    }
+  }
+}

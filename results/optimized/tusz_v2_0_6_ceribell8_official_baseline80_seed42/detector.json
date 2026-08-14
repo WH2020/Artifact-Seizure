@@ -1,0 +1,25 @@
+{
+  "alarm_config": {
+    "artifact_suppression": 0.0,
+    "merge_gap_seconds": 0.0,
+    "min_alarm_seconds": 2.0,
+    "refractory_seconds": 30.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.05,
+    "vote_window": 3,
+    "votes_required": 2
+  },
+  "artifact_calibrator": {
+    "fitted": false,
+    "intercept": 0.0,
+    "slope": 1.0
+  },
+  "artifact_model_available": false,
+  "feature_schema_id": "ceribell8_robust80_v1",
+  "format_version": 1,
+  "seizure_calibrator": {
+    "fitted": true,
+    "intercept": -3.96791404486608,
+    "slope": 1.18815979730946
+  }
+}

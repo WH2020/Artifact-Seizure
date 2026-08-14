@@ -1,0 +1,687 @@
+{
+  "alarm_config": {
+    "gated": {
+      "artifact_suppression": 0.0,
+      "merge_gap_seconds": 0.0,
+      "min_alarm_seconds": 1.0,
+      "refractory_seconds": 60.0,
+      "seizure_override_threshold": 0.9,
+      "seizure_threshold": 0.005,
+      "vote_window": 3,
+      "votes_required": 2
+    },
+    "ungated": {
+      "artifact_suppression": 0.0,
+      "merge_gap_seconds": 0.0,
+      "min_alarm_seconds": 1.0,
+      "refractory_seconds": 60.0,
+      "seizure_override_threshold": 0.9,
+      "seizure_threshold": 0.005,
+      "vote_window": 3,
+      "votes_required": 2
+    }
+  },
+  "dataset_counts": {
+    "artifact": {
+      "patients": 213,
+      "positive_windows": 124379,
+      "records": 310,
+      "windows": 350157
+    },
+    "seizure": {
+      "patients": 23,
+      "positive_windows": 11611,
+      "records": 683,
+      "windows": 3506167
+    }
+  },
+  "experiment": {
+    "artifact_positive_class_weight": 1.7993361041383757,
+    "early_detection_tolerance_seconds": 30.0,
+    "event_matching_policy": "alarm onset from tolerance before onset through event end",
+    "interpretation": "TUAR test measures source-domain artifact discrimination; CHB-MIT gated versus ungated measures alarm impact without artifact ground truth",
+    "maximum_alarm_duty_cycle": 0.1,
+    "minimum_event_sensitivity": 0.8,
+    "random_state": 42,
+    "seizure_positive_class_weight": 4.20896092208696,
+    "selection_policy": "gated and ungated alarm settings selected on CHB-MIT validation only",
+    "split_unit": "patient",
+    "target_domain_artifact_truth_available": false,
+    "test_group_policy": "sorted group IDs plus fixed random seed; labels excluded",
+    "train_validation_policy": "label-aware balance within development groups only"
+  },
+  "seizure_only_baseline_comparison": {
+    "baseline_metrics": {
+      "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\seizure_only_chbmit_optimized_holdout\\metrics.json",
+      "sha256": "0e7bee4b207acea7e09593362eb6cfbea198a3f4ff0a399914921f4454a74ccd",
+      "size_bytes": 5628
+    },
+    "baseline_test_event": {
+      "alarm_duty_cycle": 0.008633637937558045,
+      "censored_alarms": 11,
+      "detected_events": 26,
+      "event_sensitivity": 0.9285714285714286,
+      "events": 28,
+      "false_alarms": 1331,
+      "false_alarms_per_hour": 10.987766146508134,
+      "median_detection_latency_seconds": 4.0,
+      "missed_events": 2,
+      "nonseizure_hours": 121.13472222222222
+    },
+    "baseline_test_window": {
+      "f1": 0.11863153028201573,
+      "false_negatives": 587,
+      "false_positives": 18477,
+      "precision": 0.06492914979757085,
+      "sensitivity": 0.686096256684492,
+      "specificity": 0.9576298198745657,
+      "true_negatives": 417608,
+      "true_positives": 1283
+    },
+    "gated_minus_baseline": {
+      "event": {
+        "alarm_duty_cycle": -0.0023367004139101316,
+        "detected_events": -2.0,
+        "event_sensitivity": -0.07142857142857151,
+        "false_alarms": -405.0,
+        "false_alarms_per_hour": -3.3433848905603263,
+        "median_detection_latency_seconds": 1.0,
+        "missed_events": 2.0
+      },
+      "window": {
+        "f1": 0.014552114246464548,
+        "precision": 0.009934673770915933,
+        "sensitivity": -0.0834224598930482,
+        "specificity": 0.010433745714711562
+      }
+    },
+    "test_patients_match": true,
+    "ungated_minus_baseline": {
+      "event": {
+        "alarm_duty_cycle": -0.0023367004139101316,
+        "detected_events": -2.0,
+        "event_sensitivity": -0.07142857142857151,
+        "false_alarms": -405.0,
+        "false_alarms_per_hour": -3.3433848905603263,
+        "median_detection_latency_seconds": 1.0,
+        "missed_events": 2.0
+      },
+      "window": {
+        "f1": 0.014552114246464548,
+        "precision": 0.009934673770915933,
+        "sensitivity": -0.0834224598930482,
+        "specificity": 0.010433745714711562
+      }
+    }
+  },
+  "split_patients": {
+    "artifact": {
+      "test": [
+        "tuar::aaaaabiw",
+        "tuar::aaaaabnn",
+        "tuar::aaaaadsm",
+        "tuar::aaaaaenq",
+        "tuar::aaaaaezj",
+        "tuar::aaaaaezn",
+        "tuar::aaaaagxr",
+        "tuar::aaaaahte",
+        "tuar::aaaaaicc",
+        "tuar::aaaaaiue",
+        "tuar::aaaaajam",
+        "tuar::aaaaajrj",
+        "tuar::aaaaakck",
+        "tuar::aaaaakdo",
+        "tuar::aaaaakeq",
+        "tuar::aaaaakqr",
+        "tuar::aaaaakxz",
+        "tuar::aaaaalfj",
+        "tuar::aaaaalox",
+        "tuar::aaaaalqa",
+        "tuar::aaaaalqs",
+        "tuar::aaaaalsq",
+        "tuar::aaaaalvw",
+        "tuar::aaaaamdu",
+        "tuar::aaaaanhb",
+        "tuar::aaaaankf",
+        "tuar::aaaaanum",
+        "tuar::aaaaanvb",
+        "tuar::aaaaanxl",
+        "tuar::aaaaanyf",
+        "tuar::aaaaanyw",
+        "tuar::aaaaaobl",
+        "tuar::aaaaaoby",
+        "tuar::aaaaaoda",
+        "tuar::aaaaaosh",
+        "tuar::aaaaaouk",
+        "tuar::aaaaaovn",
+        "tuar::aaaaapks",
+        "tuar::aaaaapmb",
+        "tuar::aaaaapnl",
+        "tuar::aaaaapqh",
+        "tuar::aaaaapre"
+      ],
+      "train": [
+        "tuar::aaaaaaju",
+        "tuar::aaaaaall",
+        "tuar::aaaaaarq",
+        "tuar::aaaaaayx",
+        "tuar::aaaaabbn",
+        "tuar::aaaaabms",
+        "tuar::aaaaabsk",
+        "tuar::aaaaabuv",
+        "tuar::aaaaacad",
+        "tuar::aaaaacby",
+        "tuar::aaaaacyf",
+        "tuar::aaaaadao",
+        "tuar::aaaaadmi",
+        "tuar::aaaaaeab",
+        "tuar::aaaaaelb",
+        "tuar::aaaaafdh",
+        "tuar::aaaaafhl",
+        "tuar::aaaaafsb",
+        "tuar::aaaaafwz",
+        "tuar::aaaaagqb",
+        "tuar::aaaaaguk",
+        "tuar::aaaaahzm",
+        "tuar::aaaaahzs",
+        "tuar::aaaaaiae",
+        "tuar::aaaaaiat",
+        "tuar::aaaaaibx",
+        "tuar::aaaaaiby",
+        "tuar::aaaaaike",
+        "tuar::aaaaaimu",
+        "tuar::aaaaaiyu",
+        "tuar::aaaaaizu",
+        "tuar::aaaaajah",
+        "tuar::aaaaajfk",
+        "tuar::aaaaajjb",
+        "tuar::aaaaajns",
+        "tuar::aaaaajoa",
+        "tuar::aaaaajoe",
+        "tuar::aaaaajoo",
+        "tuar::aaaaajpf",
+        "tuar::aaaaajqb",
+        "tuar::aaaaajqh",
+        "tuar::aaaaajqk",
+        "tuar::aaaaajqo",
+        "tuar::aaaaajqu",
+        "tuar::aaaaajrf",
+        "tuar::aaaaajso",
+        "tuar::aaaaajuh",
+        "tuar::aaaaajzm",
+        "tuar::aaaaakbz",
+        "tuar::aaaaakcv",
+        "tuar::aaaaakcx",
+        "tuar::aaaaakcy",
+        "tuar::aaaaakdj",
+        "tuar::aaaaakev",
+        "tuar::aaaaakfq",
+        "tuar::aaaaakft",
+        "tuar::aaaaakgp",
+        "tuar::aaaaakka",
+        "tuar::aaaaakmg",
+        "tuar::aaaaakqg",
+        "tuar::aaaaaksu",
+        "tuar::aaaaakxo",
+        "tuar::aaaaalaf",
+        "tuar::aaaaalbt",
+        "tuar::aaaaalid",
+        "tuar::aaaaaljj",
+        "tuar::aaaaallc",
+        "tuar::aaaaalnt",
+        "tuar::aaaaaloy",
+        "tuar::aaaaalxk",
+        "tuar::aaaaalzg",
+        "tuar::aaaaambs",
+        "tuar::aaaaamdq",
+        "tuar::aaaaamhb",
+        "tuar::aaaaamhj",
+        "tuar::aaaaammu",
+        "tuar::aaaaamnq",
+        "tuar::aaaaamoa",
+        "tuar::aaaaamob",
+        "tuar::aaaaampz",
+        "tuar::aaaaamqc",
+        "tuar::aaaaamrj",
+        "tuar::aaaaamxn",
+        "tuar::aaaaamyb",
+        "tuar::aaaaamyc",
+        "tuar::aaaaamyy",
+        "tuar::aaaaamzf",
+        "tuar::aaaaamzi",
+        "tuar::aaaaamzv",
+        "tuar::aaaaanbq",
+        "tuar::aaaaangp",
+        "tuar::aaaaanji",
+        "tuar::aaaaankc",
+        "tuar::aaaaanlp",
+        "tuar::aaaaanpr",
+        "tuar::aaaaanqe",
+        "tuar::aaaaanrc",
+        "tuar::aaaaanro",
+        "tuar::aaaaansj",
+        "tuar::aaaaanta",
+        "tuar::aaaaanvg",
+        "tuar::aaaaanwj",
+        "tuar::aaaaanyt",
+        "tuar::aaaaanzh",
+        "tuar::aaaaanzu",
+        "tuar::aaaaaoav",
+        "tuar::aaaaaobi",
+        "tuar::aaaaaoeg",
+        "tuar::aaaaaofj",
+        "tuar::aaaaaogk",
+        "tuar::aaaaaohr",
+        "tuar::aaaaaohw",
+        "tuar::aaaaaomy",
+        "tuar::aaaaaora",
+        "tuar::aaaaaout",
+        "tuar::aaaaaovl",
+        "tuar::aaaaaowf",
+        "tuar::aaaaaoxr",
+        "tuar::aaaaaozv",
+        "tuar::aaaaapar",
+        "tuar::aaaaapcu",
+        "tuar::aaaaapex",
+        "tuar::aaaaaphs",
+        "tuar::aaaaapkx",
+        "tuar::aaaaapmp",
+        "tuar::aaaaappv",
+        "tuar::aaaaaprj",
+        "tuar::aaaaapxk"
+      ],
+      "validation": [
+        "tuar::aaaaaayg",
+        "tuar::aaaaabdo",
+        "tuar::aaaaachj",
+        "tuar::aaaaadeu",
+        "tuar::aaaaadjk",
+        "tuar::aaaaaels",
+        "tuar::aaaaafcf",
+        "tuar::aaaaagcs",
+        "tuar::aaaaagsc",
+        "tuar::aaaaagvx",
+        "tuar::aaaaahuy",
+        "tuar::aaaaaijh",
+        "tuar::aaaaajtu",
+        "tuar::aaaaajys",
+        "tuar::aaaaaksb",
+        "tuar::aaaaaktz",
+        "tuar::aaaaalco",
+        "tuar::aaaaalmh",
+        "tuar::aaaaalth",
+        "tuar::aaaaaltw",
+        "tuar::aaaaaluz",
+        "tuar::aaaaamcr",
+        "tuar::aaaaamon",
+        "tuar::aaaaamsc",
+        "tuar::aaaaamtj",
+        "tuar::aaaaamuc",
+        "tuar::aaaaamzl",
+        "tuar::aaaaanbp",
+        "tuar::aaaaanoz",
+        "tuar::aaaaanvw",
+        "tuar::aaaaanwc",
+        "tuar::aaaaanxz",
+        "tuar::aaaaanyb",
+        "tuar::aaaaanyc",
+        "tuar::aaaaaogd",
+        "tuar::aaaaaoiv",
+        "tuar::aaaaaons",
+        "tuar::aaaaaosa",
+        "tuar::aaaaaovo",
+        "tuar::aaaaapas",
+        "tuar::aaaaapcr",
+        "tuar::aaaaapkv",
+        "tuar::aaaaatjz"
+      ]
+    },
+    "seizure": {
+      "test": [
+        "chbmit::chb11",
+        "chbmit::chb18",
+        "chbmit::chb19",
+        "chbmit::chb24"
+      ],
+      "train": [
+        "chbmit::chb02",
+        "chbmit::chb03",
+        "chbmit::chb04",
+        "chbmit::chb05",
+        "chbmit::chb06",
+        "chbmit::chb07",
+        "chbmit::chb10",
+        "chbmit::chb12",
+        "chbmit::chb13",
+        "chbmit::chb15",
+        "chbmit::chb16",
+        "chbmit::chb17",
+        "chbmit::chb20",
+        "chbmit::chb22"
+      ],
+      "validation": [
+        "chbmit::chb01",
+        "chbmit::chb08",
+        "chbmit::chb09",
+        "chbmit::chb14",
+        "chbmit::chb23"
+      ]
+    }
+  },
+  "test": {
+    "artifact_probability": {
+      "average_precision": 0.8833194601875481,
+      "brier_score": 0.10013494846076729,
+      "negative_windows": 51031,
+      "positive_windows": 27174,
+      "roc_auc": 0.9298730180729371,
+      "threshold": 0.5,
+      "threshold_metrics": {
+        "f1": 0.8034663846053927,
+        "false_negatives": 5525,
+        "false_positives": 5066,
+        "precision": 0.8103687067190717,
+        "sensitivity": 0.7966806506219181,
+        "specificity": 0.9007270090729165,
+        "true_negatives": 45965,
+        "true_positives": 21649
+      },
+      "windows": 78205
+    },
+    "gated": {
+      "event": {
+        "alarm_duty_cycle": 0.006296937523647913,
+        "censored_alarms": 8,
+        "detected_events": 24,
+        "event_sensitivity": 0.8571428571428571,
+        "events": 28,
+        "false_alarms": 926,
+        "false_alarms_per_hour": 7.644381255947808,
+        "median_detection_latency_seconds": 5.0,
+        "missed_events": 4,
+        "nonseizure_hours": 121.13472222222222
+      },
+      "window": {
+        "f1": 0.13318364452848028,
+        "false_negatives": 743,
+        "false_positives": 13927,
+        "precision": 0.07486382356848678,
+        "sensitivity": 0.6026737967914438,
+        "specificity": 0.9680635655892773,
+        "true_negatives": 422158,
+        "true_positives": 1127
+      }
+    },
+    "ungated": {
+      "event": {
+        "alarm_duty_cycle": 0.006296937523647913,
+        "censored_alarms": 8,
+        "detected_events": 24,
+        "event_sensitivity": 0.8571428571428571,
+        "events": 28,
+        "false_alarms": 926,
+        "false_alarms_per_hour": 7.644381255947808,
+        "median_detection_latency_seconds": 5.0,
+        "missed_events": 4,
+        "nonseizure_hours": 121.13472222222222
+      },
+      "window": {
+        "f1": 0.13318364452848028,
+        "false_negatives": 743,
+        "false_positives": 13927,
+        "precision": 0.07486382356848678,
+        "sensitivity": 0.6026737967914438,
+        "specificity": 0.9680635655892773,
+        "true_negatives": 422158,
+        "true_positives": 1127
+      }
+    }
+  },
+  "test_per_patient": {
+    "chbmit::chb11": {
+      "gated": {
+        "event": {
+          "alarm_duty_cycle": 0.010494090043470924,
+          "censored_alarms": 6,
+          "detected_events": 3,
+          "event_sensitivity": 1.0,
+          "events": 3,
+          "false_alarms": 368,
+          "false_alarms_per_hour": 10.645153514234517,
+          "median_detection_latency_seconds": -10.0,
+          "missed_events": 0,
+          "nonseizure_hours": 34.569722222222225
+        },
+        "window": {
+          "f1": 0.14442309865521527,
+          "false_negatives": 167,
+          "false_positives": 7404,
+          "precision": 0.0794479671764267,
+          "sensitivity": 0.792803970223325,
+          "specificity": 0.9405067054503379,
+          "true_negatives": 117047,
+          "true_positives": 639
+        }
+      },
+      "ungated": {
+        "event": {
+          "alarm_duty_cycle": 0.010494090043470924,
+          "censored_alarms": 6,
+          "detected_events": 3,
+          "event_sensitivity": 1.0,
+          "events": 3,
+          "false_alarms": 368,
+          "false_alarms_per_hour": 10.645153514234517,
+          "median_detection_latency_seconds": -10.0,
+          "missed_events": 0,
+          "nonseizure_hours": 34.569722222222225
+        },
+        "window": {
+          "f1": 0.14442309865521527,
+          "false_negatives": 167,
+          "false_positives": 7404,
+          "precision": 0.0794479671764267,
+          "sensitivity": 0.792803970223325,
+          "specificity": 0.9405067054503379,
+          "true_negatives": 117047,
+          "true_positives": 639
+        }
+      }
+    },
+    "chbmit::chb18": {
+      "gated": {
+        "event": {
+          "alarm_duty_cycle": 0.00843960990247562,
+          "censored_alarms": 1,
+          "detected_events": 4,
+          "event_sensitivity": 0.6666666666666666,
+          "events": 6,
+          "false_alarms": 413,
+          "false_alarms_per_hour": 11.618529632408102,
+          "median_detection_latency_seconds": 14.0,
+          "missed_events": 2,
+          "nonseizure_hours": 35.54666666666667
+        },
+        "window": {
+          "f1": 0.01461769115442279,
+          "false_negatives": 278,
+          "false_positives": 4980,
+          "precision": 0.007770472205618649,
+          "sensitivity": 0.12302839116719243,
+          "specificity": 0.9610840210052514,
+          "true_negatives": 122988,
+          "true_positives": 39
+        }
+      },
+      "ungated": {
+        "event": {
+          "alarm_duty_cycle": 0.00843960990247562,
+          "censored_alarms": 1,
+          "detected_events": 4,
+          "event_sensitivity": 0.6666666666666666,
+          "events": 6,
+          "false_alarms": 413,
+          "false_alarms_per_hour": 11.618529632408102,
+          "median_detection_latency_seconds": 14.0,
+          "missed_events": 2,
+          "nonseizure_hours": 35.54666666666667
+        },
+        "window": {
+          "f1": 0.01461769115442279,
+          "false_negatives": 278,
+          "false_positives": 4980,
+          "precision": 0.007770472205618649,
+          "sensitivity": 0.12302839116719243,
+          "specificity": 0.9610840210052514,
+          "true_negatives": 122988,
+          "true_positives": 39
+        }
+      }
+    },
+    "chbmit::chb19": {
+      "gated": {
+        "event": {
+          "alarm_duty_cycle": 0.0008743372709515394,
+          "censored_alarms": 1,
+          "detected_events": 3,
+          "event_sensitivity": 1.0,
+          "events": 3,
+          "false_alarms": 48,
+          "false_alarms_per_hour": 1.607292344898149,
+          "median_detection_latency_seconds": 20.0,
+          "missed_events": 0,
+          "nonseizure_hours": 29.863888888888887
+        },
+        "window": {
+          "f1": 0.3446808510638298,
+          "false_negatives": 74,
+          "false_positives": 542,
+          "precision": 0.23011363636363635,
+          "sensitivity": 0.6864406779661016,
+          "specificity": 0.9949586085015347,
+          "true_negatives": 106968,
+          "true_positives": 162
+        }
+      },
+      "ungated": {
+        "event": {
+          "alarm_duty_cycle": 0.0008743372709515394,
+          "censored_alarms": 1,
+          "detected_events": 3,
+          "event_sensitivity": 1.0,
+          "events": 3,
+          "false_alarms": 48,
+          "false_alarms_per_hour": 1.607292344898149,
+          "median_detection_latency_seconds": 20.0,
+          "missed_events": 0,
+          "nonseizure_hours": 29.863888888888887
+        },
+        "window": {
+          "f1": 0.3446808510638298,
+          "false_negatives": 74,
+          "false_positives": 542,
+          "precision": 0.23011363636363635,
+          "sensitivity": 0.6864406779661016,
+          "specificity": 0.9949586085015347,
+          "true_negatives": 106968,
+          "true_positives": 162
+        }
+      }
+    },
+    "chbmit::chb24": {
+      "gated": {
+        "event": {
+          "alarm_duty_cycle": 0.0034928305058038764,
+          "censored_alarms": 0,
+          "detected_events": 14,
+          "event_sensitivity": 0.875,
+          "events": 16,
+          "false_alarms": 97,
+          "false_alarms_per_hour": 4.5853248594989235,
+          "median_detection_latency_seconds": 5.0,
+          "missed_events": 2,
+          "nonseizure_hours": 21.154444444444444
+        },
+        "window": {
+          "f1": 0.31906614785992216,
+          "false_negatives": 224,
+          "false_positives": 1001,
+          "precision": 0.22282608695652173,
+          "sensitivity": 0.5616438356164384,
+          "specificity": 0.9868559273071065,
+          "true_negatives": 75155,
+          "true_positives": 287
+        }
+      },
+      "ungated": {
+        "event": {
+          "alarm_duty_cycle": 0.0034928305058038764,
+          "censored_alarms": 0,
+          "detected_events": 14,
+          "event_sensitivity": 0.875,
+          "events": 16,
+          "false_alarms": 97,
+          "false_alarms_per_hour": 4.5853248594989235,
+          "median_detection_latency_seconds": 5.0,
+          "missed_events": 2,
+          "nonseizure_hours": 21.154444444444444
+        },
+        "window": {
+          "f1": 0.31906614785992216,
+          "false_negatives": 224,
+          "false_positives": 1001,
+          "precision": 0.22282608695652173,
+          "sensitivity": 0.5616438356164384,
+          "specificity": 0.9868559273071065,
+          "true_negatives": 75155,
+          "true_positives": 287
+        }
+      }
+    }
+  },
+  "validation": {
+    "artifact_probability": {
+      "average_precision": 0.8574153801775075,
+      "brier_score": 0.11617109582840328,
+      "negative_windows": 43570,
+      "positive_windows": 24302,
+      "roc_auc": 0.8963482733064375,
+      "threshold": 0.5,
+      "threshold_metrics": {
+        "f1": 0.7662053896576839,
+        "false_negatives": 6418,
+        "false_positives": 4496,
+        "precision": 0.799106344950849,
+        "sensitivity": 0.7359065097522838,
+        "specificity": 0.8968097314666055,
+        "true_negatives": 39074,
+        "true_positives": 17884
+      },
+      "windows": 67872
+    },
+    "gated_event": {
+      "alarm_duty_cycle": 0.0635141982849713,
+      "censored_alarms": 10,
+      "detected_events": 28,
+      "event_sensitivity": 0.8,
+      "events": 35,
+      "false_alarms": 3233,
+      "false_alarms_per_hour": 15.239636567899973,
+      "median_detection_latency_seconds": 7.5,
+      "missed_events": 7,
+      "nonseizure_hours": 212.14416666666668
+    },
+    "ungated_event": {
+      "alarm_duty_cycle": 0.0635141982849713,
+      "censored_alarms": 10,
+      "detected_events": 28,
+      "event_sensitivity": 0.8,
+      "events": 35,
+      "false_alarms": 3233,
+      "false_alarms_per_hour": 15.239636567899973,
+      "median_detection_latency_seconds": 7.5,
+      "missed_events": 7,
+      "nonseizure_hours": 212.14416666666668
+    }
+  }
+}

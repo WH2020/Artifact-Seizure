@@ -1,0 +1,20 @@
+{
+  "artifact_gate_allowed_for_independent_test": false,
+  "artifact_patients": 213,
+  "overlap_patient_count": 7,
+  "overlap_patients": [
+    "aaaaagxr",
+    "aaaaajqo",
+    "aaaaakfq",
+    "aaaaalzg",
+    "aaaaamhb",
+    "aaaaamoa",
+    "aaaaapre"
+  ],
+  "required_action": "exclude every overlapping raw patient token from artifact training before enabling the gate",
+  "seizure_patients": 200,
+  "test_overlap_patient_count": 1,
+  "test_overlap_patients": [
+    "aaaaapre"
+  ]
+}

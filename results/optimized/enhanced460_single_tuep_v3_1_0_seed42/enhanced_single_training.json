@@ -1,0 +1,108 @@
+{
+  "calibrator": {
+    "fitted": true,
+    "intercept": -2.8531336533252216,
+    "slope": 0.8689419574393916
+  },
+  "command": [
+    "E:\\WorkSpace\\Epilepsy Detection\\.worktrees\\chbmit-dwt-benchmark\\CHB-MIT\\dwt_xgboost_benchmark\\.venv\\Scripts\\python.exe",
+    "Artifact-Seizure\\Seizure_Detection\\train_enhanced_single.py",
+    "--data",
+    "Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_temporal_spatial460_windows.npz",
+    "--split-indices",
+    "Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "--output-dir",
+    "Artifact-Seizure\\results\\optimized\\enhanced460_single_tuep_v3_1_0_seed42",
+    "--negative-ratio",
+    "3",
+    "--random-state",
+    "42"
+  ],
+  "created_at_utc": "2026-08-06T07:00:50.131860+00:00",
+  "data_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\tuep_v3_1_0_ceribell8_temporal_spatial460_windows.npz",
+    "sha256": "3751686d44491c62c5e1d3c97351ec025951a57ecabf81dc9cb1720576a5b18b",
+    "size_bytes": 3696129581
+  },
+  "detector_type": "enhanced460_seizure_single_diagnostic",
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.11.9"
+  },
+  "feature_dim": 460,
+  "feature_schema_id": "ceribell8_temporal_spatial460_v1",
+  "format_version": 1,
+  "negative_ratio": 3.0,
+  "positive_class_weight": 3.0,
+  "probability_quantiles": {
+    "test": [
+      0.004147742560883532,
+      0.06093126374711114,
+      0.2957861190698502,
+      0.5621261579355696
+    ],
+    "test_positive": [
+      0.001943669061911463,
+      0.14642458461710658,
+      0.23875940740256965
+    ],
+    "validation": [
+      0.001967049083583353,
+      0.014965856720823009,
+      0.11126999713641961,
+      0.2789300110393263
+    ],
+    "validation_positive": [
+      0.004361091242109708,
+      0.027877825542486783,
+      0.18402692750313512
+    ]
+  },
+  "random_state": 42,
+  "split_fingerprint": {
+    "path": "E:\\WorkSpace\\Epilepsy Detection\\Artifact-Seizure\\results\\optimized\\cascade_tuep_v3_1_0_ceribell8_temporal_spatial460_v2\\cascade_split_indices.npz",
+    "sha256": "ffb04f0fe03bb673c6dafa95ed5dda275e2dbc1d84cbd54073eb0f36062f8c65",
+    "size_bytes": 3416637
+  },
+  "test_metrics": {
+    "average_precision": 0.06996192731109487,
+    "brier_score": 0.00915964343536029,
+    "negative_windows": 290146,
+    "positive_windows": 2199,
+    "roc_auc": 0.8636420391224406,
+    "threshold": 0.5,
+    "threshold_metrics": {
+      "f1": 0.0,
+      "false_negatives": 2199,
+      "false_positives": 556,
+      "precision": 0.0,
+      "sensitivity": 0.0,
+      "specificity": 0.9980837233668567,
+      "true_negatives": 289590,
+      "true_positives": 0
+    },
+    "windows": 292345
+  },
+  "training_negative_rows": 33684,
+  "training_positive_rows": 11228,
+  "training_rows": 44912,
+  "validation_metrics": {
+    "average_precision": 0.09583901196773346,
+    "brier_score": 0.0071754310421243825,
+    "negative_windows": 487832,
+    "positive_windows": 3740,
+    "roc_auc": 0.8965503767054723,
+    "threshold": 0.5,
+    "threshold_metrics": {
+      "f1": 0.0026476039184537992,
+      "false_negatives": 3735,
+      "false_positives": 32,
+      "precision": 0.13513513513513514,
+      "sensitivity": 0.001336898395721925,
+      "specificity": 0.9999344036471572,
+      "true_negatives": 487800,
+      "true_positives": 5
+    },
+    "windows": 491572
+  }
+}

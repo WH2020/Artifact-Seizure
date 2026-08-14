@@ -1,0 +1,1227 @@
+{
+  "alarm_config": {
+    "artifact_suppression": 0.0,
+    "merge_gap_seconds": 0.0,
+    "min_alarm_seconds": 1.0,
+    "refractory_seconds": 30.0,
+    "seizure_override_threshold": 0.9,
+    "seizure_threshold": 0.015,
+    "vote_window": 1,
+    "votes_required": 1
+  },
+  "experiment": {
+    "early_detection_tolerance_seconds": 30.0,
+    "event_matching_policy": "alarm onset from tolerance before onset through event end",
+    "maximum_alarm_duty_cycle": 0.1,
+    "minimum_event_sensitivity": 0.8,
+    "positive_class_weight": 3.37755830808676,
+    "random_state": 42,
+    "split_unit": "patient",
+    "test_group_policy": "sorted group IDs plus fixed random seed; labels excluded",
+    "train_validation_policy": "label-aware balance within development groups only"
+  },
+  "split_patients": {
+    "test": [
+      "tuep::aaaaaebo",
+      "tuep::aaaaaeph",
+      "tuep::aaaaaifn",
+      "tuep::aaaaaimz",
+      "tuep::aaaaaint",
+      "tuep::aaaaaiud",
+      "tuep::aaaaajud",
+      "tuep::aaaaajus",
+      "tuep::aaaaakgb",
+      "tuep::aaaaakkb",
+      "tuep::aaaaakkg",
+      "tuep::aaaaakpl",
+      "tuep::aaaaallk",
+      "tuep::aaaaalqk",
+      "tuep::aaaaaluq",
+      "tuep::aaaaamhx",
+      "tuep::aaaaamlk",
+      "tuep::aaaaamor",
+      "tuep::aaaaamrw",
+      "tuep::aaaaanca",
+      "tuep::aaaaanhr",
+      "tuep::aaaaannz",
+      "tuep::aaaaanuz",
+      "tuep::aaaaaoay",
+      "tuep::aaaaaoep",
+      "tuep::aaaaaohu",
+      "tuep::aaaaaoie",
+      "tuep::aaaaaokb",
+      "tuep::aaaaaoom",
+      "tuep::aaaaaooo",
+      "tuep::aaaaaosn",
+      "tuep::aaaaaowq",
+      "tuep::aaaaapap",
+      "tuep::aaaaaphz",
+      "tuep::aaaaapkm",
+      "tuep::aaaaappj",
+      "tuep::aaaaapre",
+      "tuep::aaaaapri",
+      "tuep::aaaaapvx",
+      "tuep::aaaaapwd"
+    ],
+    "train": [
+      "tuep::aaaaaanr",
+      "tuep::aaaaaawu",
+      "tuep::aaaaabdn",
+      "tuep::aaaaabhz",
+      "tuep::aaaaabju",
+      "tuep::aaaaacrz",
+      "tuep::aaaaadkv",
+      "tuep::aaaaaelp",
+      "tuep::aaaaaeqq",
+      "tuep::aaaaaewf",
+      "tuep::aaaaafif",
+      "tuep::aaaaaflb",
+      "tuep::aaaaaibz",
+      "tuep::aaaaaicb",
+      "tuep::aaaaaiek",
+      "tuep::aaaaaifp",
+      "tuep::aaaaaigj",
+      "tuep::aaaaaiiz",
+      "tuep::aaaaajat",
+      "tuep::aaaaajgj",
+      "tuep::aaaaajgn",
+      "tuep::aaaaajoz",
+      "tuep::aaaaajpt",
+      "tuep::aaaaajrm",
+      "tuep::aaaaajsp",
+      "tuep::aaaaajxf",
+      "tuep::aaaaajxm",
+      "tuep::aaaaakbp",
+      "tuep::aaaaakcd",
+      "tuep::aaaaakfe",
+      "tuep::aaaaakfq",
+      "tuep::aaaaakgy",
+      "tuep::aaaaakim",
+      "tuep::aaaaaklt",
+      "tuep::aaaaakoq",
+      "tuep::aaaaakqa",
+      "tuep::aaaaakqq",
+      "tuep::aaaaaktn",
+      "tuep::aaaaakvr",
+      "tuep::aaaaakvz",
+      "tuep::aaaaakyc",
+      "tuep::aaaaalfg",
+      "tuep::aaaaalgi",
+      "tuep::aaaaalhr",
+      "tuep::aaaaalib",
+      "tuep::aaaaalim",
+      "tuep::aaaaaljb",
+      "tuep::aaaaalon",
+      "tuep::aaaaalpi",
+      "tuep::aaaaalsc",
+      "tuep::aaaaalug",
+      "tuep::aaaaalyg",
+      "tuep::aaaaalze",
+      "tuep::aaaaamas",
+      "tuep::aaaaamaw",
+      "tuep::aaaaamde",
+      "tuep::aaaaamey",
+      "tuep::aaaaamfh",
+      "tuep::aaaaamgc",
+      "tuep::aaaaamhb",
+      "tuep::aaaaamic",
+      "tuep::aaaaamkx",
+      "tuep::aaaaammn",
+      "tuep::aaaaammt",
+      "tuep::aaaaamnj",
+      "tuep::aaaaamoa",
+      "tuep::aaaaamsw",
+      "tuep::aaaaamtl",
+      "tuep::aaaaamum",
+      "tuep::aaaaamuy",
+      "tuep::aaaaamwa",
+      "tuep::aaaaamwl",
+      "tuep::aaaaandb",
+      "tuep::aaaaandx",
+      "tuep::aaaaanfk",
+      "tuep::aaaaanfl",
+      "tuep::aaaaangg",
+      "tuep::aaaaanig",
+      "tuep::aaaaanjh",
+      "tuep::aaaaankd",
+      "tuep::aaaaanky",
+      "tuep::aaaaankz",
+      "tuep::aaaaanla",
+      "tuep::aaaaanmf",
+      "tuep::aaaaanon",
+      "tuep::aaaaanvy",
+      "tuep::aaaaanwp",
+      "tuep::aaaaanzp",
+      "tuep::aaaaaock",
+      "tuep::aaaaaocl",
+      "tuep::aaaaaocx",
+      "tuep::aaaaaods",
+      "tuep::aaaaaojm",
+      "tuep::aaaaaooz",
+      "tuep::aaaaaore",
+      "tuep::aaaaaoti",
+      "tuep::aaaaaotl",
+      "tuep::aaaaaott",
+      "tuep::aaaaaovm",
+      "tuep::aaaaaoxn",
+      "tuep::aaaaaoxx",
+      "tuep::aaaaaoyn",
+      "tuep::aaaaaoyt",
+      "tuep::aaaaapfa",
+      "tuep::aaaaapfw",
+      "tuep::aaaaapge",
+      "tuep::aaaaapgp",
+      "tuep::aaaaapkt",
+      "tuep::aaaaapkw",
+      "tuep::aaaaapld",
+      "tuep::aaaaaplq",
+      "tuep::aaaaapls",
+      "tuep::aaaaapmi",
+      "tuep::aaaaapmu",
+      "tuep::aaaaapnx",
+      "tuep::aaaaappo",
+      "tuep::aaaaapsj",
+      "tuep::aaaaapsm",
+      "tuep::aaaaapsq",
+      "tuep::aaaaapwy"
+    ],
+    "validation": [
+      "tuep::aaaaafiy",
+      "tuep::aaaaagnh",
+      "tuep::aaaaagxr",
+      "tuep::aaaaajbn",
+      "tuep::aaaaajqo",
+      "tuep::aaaaajrh",
+      "tuep::aaaaakbt",
+      "tuep::aaaaakgl",
+      "tuep::aaaaaklv",
+      "tuep::aaaaakmb",
+      "tuep::aaaaaliw",
+      "tuep::aaaaalof",
+      "tuep::aaaaalpw",
+      "tuep::aaaaalqm",
+      "tuep::aaaaalxd",
+      "tuep::aaaaalzg",
+      "tuep::aaaaamba",
+      "tuep::aaaaamlf",
+      "tuep::aaaaamlm",
+      "tuep::aaaaammw",
+      "tuep::aaaaamnf",
+      "tuep::aaaaamrq",
+      "tuep::aaaaamys",
+      "tuep::aaaaanag",
+      "tuep::aaaaannv",
+      "tuep::aaaaanog",
+      "tuep::aaaaanwn",
+      "tuep::aaaaaodl",
+      "tuep::aaaaaofk",
+      "tuep::aaaaaogc",
+      "tuep::aaaaaokm",
+      "tuep::aaaaaoou",
+      "tuep::aaaaaoui",
+      "tuep::aaaaaovh",
+      "tuep::aaaaaoyh",
+      "tuep::aaaaaozy",
+      "tuep::aaaaapjn",
+      "tuep::aaaaapuc",
+      "tuep::aaaaapuo",
+      "tuep::aaaaaqaw"
+    ]
+  },
+  "test_event": {
+    "alarm_duty_cycle": 0.09409745438503374,
+    "censored_alarms": 8,
+    "detected_events": 13,
+    "event_sensitivity": 0.5,
+    "events": 26,
+    "false_alarms": 5120,
+    "false_alarms_per_hour": 63.52663831312511,
+    "median_detection_latency_seconds": 0.0,
+    "missed_events": 13,
+    "nonseizure_hours": 80.59611111111111
+  },
+  "test_per_patient": {
+    "tuep::aaaaaebo": {
+      "event": {
+        "alarm_duty_cycle": 0.005077430820005078,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 14,
+        "false_alarms_per_hour": 12.795125666412794,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 1.0941666666666667
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 46,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9883219091139883,
+        "true_negatives": 3893,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaeph": {
+      "event": {
+        "alarm_duty_cycle": 0.46041264356133754,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 185,
+        "false_alarms_per_hour": 67.68980587458076,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 2.7330555555555556
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 7182,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.2700477690822238,
+        "true_negatives": 2657,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaifn": {
+      "event": {
+        "alarm_duty_cycle": 0.056723450525552735,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 143,
+        "false_alarms_per_hour": 46.6473359913012,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 3.0655555555555556
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 1491,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8648967017035157,
+        "true_negatives": 9545,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaimz": {
+      "event": {
+        "alarm_duty_cycle": 0.1864569345866104,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 128,
+        "false_alarms_per_hour": 88.39439861883751,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 1.4480555555555557
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 2916,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.44062919624016883,
+        "true_negatives": 2297,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaint": {
+      "event": {
+        "alarm_duty_cycle": 0.052540798726283665,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 199,
+        "false_alarms_per_hour": 95.051081332095,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 2.093611111111111
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 2292,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.6959002255539339,
+        "true_negatives": 5245,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaiud": {
+      "event": {
+        "alarm_duty_cycle": 0.025818989450305387,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 59,
+        "false_alarms_per_hour": 58.96724042198778,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 1.0005555555555556
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 654,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8184342032204331,
+        "true_negatives": 2948,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaajud": {
+      "event": {
+        "alarm_duty_cycle": 0.05165193113075849,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 393,
+        "false_alarms_per_hour": 65.83527221963705,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 5.969444444444444
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 5067,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.7642159143787808,
+        "true_negatives": 16423,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaajus": {
+      "event": {
+        "alarm_duty_cycle": 0.012494320763289414,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 44,
+        "false_alarms_per_hour": 35.98364379827351,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 1.2227777777777777
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 145,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9670604270786006,
+        "true_negatives": 4257,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaakgb": {
+      "event": {
+        "alarm_duty_cycle": 0.007993605115907274,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 9,
+        "false_alarms_per_hour": 25.89928057553957,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3475
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 30,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9760191846522782,
+        "true_negatives": 1221,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaakkb": {
+      "event": {
+        "alarm_duty_cycle": 0.0007401924500370096,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 1,
+        "false_alarms_per_hour": 2.6646928201332347,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.37527777777777777
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 1,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.999259807549963,
+        "true_negatives": 1350,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaakkg": {
+      "event": {
+        "alarm_duty_cycle": 0.037906880922950144,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 52,
+        "false_alarms_per_hour": 77.13226205191594,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.6741666666666667
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 517,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.7869798104655954,
+        "true_negatives": 1910,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaakpl": {
+      "event": {
+        "alarm_duty_cycle": 0.0008481764206955047,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 1,
+        "false_alarms_per_hour": 3.0534351145038165,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3275
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 3,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9974554707379135,
+        "true_negatives": 1176,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaallk": {
+      "event": {
+        "alarm_duty_cycle": 0.02474864655839134,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 56,
+        "false_alarms_per_hour": 77.9582366589327,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.7183333333333334
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 281,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.891337973704563,
+        "true_negatives": 2305,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaalqk": {
+      "event": {
+        "alarm_duty_cycle": 0.02404809619238477,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 49,
+        "false_alarms_per_hour": 70.70140280561122,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.6930555555555555
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 160,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.935871743486974,
+        "true_negatives": 2335,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaluq": {
+      "event": {
+        "alarm_duty_cycle": 0.015806988352745424,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 35,
+        "false_alarms_per_hour": 52.412645590682196,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.6677777777777778
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 195,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9188851913477537,
+        "true_negatives": 2209,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaamhx": {
+      "event": {
+        "alarm_duty_cycle": 0.029118136439267885,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 28,
+        "false_alarms_per_hour": 83.86023294509151,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3338888888888889
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 249,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.7928452579034941,
+        "true_negatives": 953,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaamlk": {
+      "event": {
+        "alarm_duty_cycle": 0.011705685618729096,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 14,
+        "false_alarms_per_hour": 42.140468227424755,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3322222222222222
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 23,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9807692307692307,
+        "true_negatives": 1173,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaamor": {
+      "event": {
+        "alarm_duty_cycle": 0.024855012427506214,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 25,
+        "false_alarms_per_hour": 74.56503728251865,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3352777777777778
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 129,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8931234465617233,
+        "true_negatives": 1078,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaamrw": {
+      "event": {
+        "alarm_duty_cycle": 0.003286770747740345,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 3,
+        "false_alarms_per_hour": 8.874281018898932,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.33805555555555555
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 5,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9958915365653246,
+        "true_negatives": 1212,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaanca": {
+      "event": {
+        "alarm_duty_cycle": 0.019551934826883912,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 40,
+        "false_alarms_per_hour": 58.65580448065173,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.6819444444444445
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 125,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9490835030549898,
+        "true_negatives": 2330,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaanhr": {
+      "event": {
+        "alarm_duty_cycle": 0.02431372549019608,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 22,
+        "false_alarms_per_hour": 62.11764705882353,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3541666666666667
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 99,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9223529411764706,
+        "true_negatives": 1176,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaannz": {
+      "event": {
+        "alarm_duty_cycle": 0.24302774205401434,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 376,
+        "false_alarms_per_hour": 49.73727723681793,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 7.559722222222222
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 13765,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.49421275032151385,
+        "true_negatives": 13450,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaanuz": {
+      "event": {
+        "alarm_duty_cycle": 0.026455026455026454,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 33,
+        "false_alarms_per_hour": 89.79591836734694,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3675
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 134,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8987150415721844,
+        "true_negatives": 1189,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaoay": {
+      "event": {
+        "alarm_duty_cycle": 0.029529130087789304,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 20,
+        "false_alarms_per_hour": 57.46209098164405,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.34805555555555556
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 109,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9130087789305666,
+        "true_negatives": 1144,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaoep": {
+      "event": {
+        "alarm_duty_cycle": 0.18902439024390244,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 38,
+        "false_alarms_per_hour": 92.6829268292683,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.41
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 874,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.4078590785907859,
+        "true_negatives": 602,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaohu": {
+      "event": {
+        "alarm_duty_cycle": 0.412972972972973,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 19,
+        "false_alarms_per_hour": 73.94594594594595,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.2569444444444444
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 842,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.08972972972972973,
+        "true_negatives": 83,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaoie": {
+      "event": {
+        "alarm_duty_cycle": 0.005930087390761548,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 51,
+        "false_alarms_per_hour": 11.46067415730337,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 4.45
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 416,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9740324594257178,
+        "true_negatives": 15604,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaokb": {
+      "event": {
+        "alarm_duty_cycle": 0.01598781880472021,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 34,
+        "false_alarms_per_hour": 46.59307194518462,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.7297222222222223
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 178,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9322421012561858,
+        "true_negatives": 2449,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaoom": {
+      "event": {
+        "alarm_duty_cycle": 0.1903549422009472,
+        "censored_alarms": 7,
+        "detected_events": 4,
+        "event_sensitivity": 1.0,
+        "events": 4,
+        "false_alarms": 1026,
+        "false_alarms_per_hour": 94.04695218210522,
+        "median_detection_latency_seconds": 0.0,
+        "missed_events": 0,
+        "nonseizure_hours": 10.909444444444444
+      },
+      "window": {
+        "f1": 0.11995217853347505,
+        "false_negatives": 8,
+        "false_positives": 26492,
+        "precision": 0.06382076471835466,
+        "sensitivity": 0.9955898566703418,
+        "specificity": 0.32545704537352954,
+        "true_negatives": 12782,
+        "true_positives": 1806
+      }
+    },
+    "tuep::aaaaaooo": {
+      "event": {
+        "alarm_duty_cycle": 0.016129032258064516,
+        "censored_alarms": 1,
+        "detected_events": 8,
+        "event_sensitivity": 0.38095238095238093,
+        "events": 21,
+        "false_alarms": 431,
+        "false_alarms_per_hour": 46.08804134735341,
+        "median_detection_latency_seconds": -4.0,
+        "missed_events": 13,
+        "nonseizure_hours": 9.351666666666667
+      },
+      "window": {
+        "f1": 0.04459524963645177,
+        "false_negatives": 329,
+        "false_positives": 1642,
+        "precision": 0.027251184834123223,
+        "sensitivity": 0.12266666666666666,
+        "specificity": 0.9512267569654844,
+        "true_negatives": 32024,
+        "true_positives": 46
+      }
+    },
+    "tuep::aaaaaosn": {
+      "event": {
+        "alarm_duty_cycle": 0.09778085991678225,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 42,
+        "false_alarms_per_hour": 104.85436893203884,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.40055555555555555
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 693,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.5194174757281553,
+        "true_negatives": 749,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaowq": {
+      "event": {
+        "alarm_duty_cycle": 0.03927598015235167,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 593,
+        "false_alarms_per_hour": 74.59640785519603,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 7.9494444444444445
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 4801,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8322384513243414,
+        "true_negatives": 23817,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapap": {
+      "event": {
+        "alarm_duty_cycle": 0.02798134576948701,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 33,
+        "false_alarms_per_hour": 79.14723517654896,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.41694444444444445
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 136,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9093937375083277,
+        "true_negatives": 1365,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaaphz": {
+      "event": {
+        "alarm_duty_cycle": 0.022099447513812154,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 23,
+        "false_alarms_per_hour": 65.35122336227309,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.35194444444444445
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 81,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.936069455406472,
+        "true_negatives": 1186,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapkm": {
+      "event": {
+        "alarm_duty_cycle": 0.0676226001847986,
+        "censored_alarms": 0,
+        "detected_events": 1,
+        "event_sensitivity": 1.0,
+        "events": 1,
+        "false_alarms": 704,
+        "false_alarms_per_hour": 86.73214469046235,
+        "median_detection_latency_seconds": 5.0,
+        "missed_events": 0,
+        "nonseizure_hours": 8.116944444444444
+      },
+      "window": {
+        "f1": 0.0004214519018017069,
+        "false_negatives": 8,
+        "false_positives": 9479,
+        "precision": 0.00021094821221390148,
+        "sensitivity": 0.2,
+        "specificity": 0.6756100065021731,
+        "true_negatives": 19742,
+        "true_positives": 2
+      }
+    },
+    "tuep::aaaaappj": {
+      "event": {
+        "alarm_duty_cycle": 0.0018354236769654328,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 10,
+        "false_alarms_per_hour": 5.506271030896299,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 1.816111111111111
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 12,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9981645763230346,
+        "true_negatives": 6526,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapre": {
+      "event": {
+        "alarm_duty_cycle": 0.03097667638483965,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 72,
+        "false_alarms_per_hour": 94.4606413994169,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.7622222222222222
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 372,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.8644314868804664,
+        "true_negatives": 2372,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapri": {
+      "event": {
+        "alarm_duty_cycle": 0.018629407850964737,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 47,
+        "false_alarms_per_hour": 56.2874251497006,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.835
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 202,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.9328010645375915,
+        "true_negatives": 2804,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapvx": {
+      "event": {
+        "alarm_duty_cycle": 0.041428571428571426,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 31,
+        "false_alarms_per_hour": 79.71428571428571,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3888888888888889
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 301,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.785,
+        "true_negatives": 1099,
+        "true_positives": 0
+      }
+    },
+    "tuep::aaaaapwd": {
+      "event": {
+        "alarm_duty_cycle": 0.03541823662396383,
+        "censored_alarms": 0,
+        "detected_events": 0,
+        "event_sensitivity": 0.0,
+        "events": 0,
+        "false_alarms": 37,
+        "false_alarms_per_hour": 100.37678975131877,
+        "median_detection_latency_seconds": NaN,
+        "missed_events": 0,
+        "nonseizure_hours": 0.3686111111111111
+      },
+      "window": {
+        "f1": 0.0,
+        "false_negatives": 0,
+        "false_positives": 307,
+        "precision": 0.0,
+        "sensitivity": 0.0,
+        "specificity": 0.7686510926902789,
+        "true_negatives": 1020,
+        "true_positives": 0
+      }
+    }
+  },
+  "test_window": {
+    "f1": 0.04286754760170638,
+    "false_negatives": 345,
+    "false_positives": 82446,
+    "precision": 0.02199288256227758,
+    "sensitivity": 0.8431105047748977,
+    "specificity": 0.7158465048630689,
+    "true_negatives": 207700,
+    "true_positives": 1854
+  },
+  "validation_event": {
+    "alarm_duty_cycle": 0.027579166598337132,
+    "censored_alarms": 44,
+    "detected_events": 79,
+    "event_sensitivity": 0.8229166666666666,
+    "events": 96,
+    "false_alarms": 6407,
+    "false_alarms_per_hour": 47.28103117466669,
+    "median_detection_latency_seconds": 1.0,
+    "missed_events": 17,
+    "nonseizure_hours": 135.5088888888889
+  }
+}
